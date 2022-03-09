@@ -18,4 +18,10 @@ Please ask any clarifying questions on the issue, either on the issue itself, or
 
 We will soon be adding additional pages to the Wiki to cover development environments.  As for the GitHub process, it is recommended to fork the repository initially, and later to open a pull request to merge your changes.  While most of the starter tasks should result in fairly small change sets, please note that breaking your work down into smaller units, and requesting a pull request as each is ready, will result in faster feedback and a quicker review than if you submit larger pull requests.
 
-For the most part we have been using Visual Studio Code for development of the C# parts of the project (thus far the majority), with the Godot editor (version 3.4.x, perhaps 3.5.x by the time you read this) for Godot-focused tasks and launching the project.  However, we've also had team members using [Rider](https://forums.civfanatics.com/threads/jetbrains-rider-impressions.675190/) and Visual Studio 2019.
+We are currently working on pull request guidelines, but are aiming to have feedback on small PRs within one week, especially for new contributors.  This project isn't anyone's day job, so please be patient, and post that you have a PR ready for review in one of the channels above so it's more visible.
+
+For the most part we have been using Visual Studio Code for development of the C# parts of the project (thus far the majority), with the Godot editor (version 3.4.x, perhaps 3.5.x by the time you read this) for Godot-focused tasks and launching the project.  However, we've also had team members using [Rider](https://forums.civfanatics.com/threads/jetbrains-rider-impressions.675190/) and [Visual Studio 2019](https://forums.civfanatics.com/threads/visual-studio-2019-impressions.675739/).  Both of these offer a more full-featured IDE experience, at the cost of some initial setup time.  For your first issue, Visual Studio Code + Godot is likely the way to go.
+
+# Team Integration
+
+Once you have a contribution or two completed, we'll add you to the team on GitHub, which will allow you to move issues on the Project board, create branchs, review other people's pull requests, and so forth.  Asking questions and being engaged along the way is encouraged.
