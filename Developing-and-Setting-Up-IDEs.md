@@ -26,4 +26,18 @@ TODO: [CFC Post to be Migrated](https://forums.civfanatics.com/threads/visual-st
 
 ## JetBrains Rider
 
-TODO: [CFC post to be migrated](https://forums.civfanatics.com/threads/jetbrains-rider-impressions.675190/)
+Rider is arguably the best IDE for developing with C# and Godot.  It has strong C# support, including refactoring, and supports debugging Godot projects with very little manual setup.  Rider (and other JetBrains products) also have, IMO, the best Git merge resolution tool in the industry.
+
+If you want to debug with Rider, you'll also need to [install DotTrace](https://www.jetbrains.com/profiler/), which is JetBrains' C# profiler/debugger.
+
+The downside is that Rider and DotTrace are commercial products, and if you are just trying out C7, it's probably not worth the cost.  But there is a 30-day free trial for both Rider and DotTrace, which is enough time to try out Rider and C7 development.  You can [download Rider here](https://www.jetbrains.com/rider/download).
+
+Once you have Rider and DotTrace installed, open C7.sln, which lives in the C7 folder of the Prototype repository.
+
+Then, set your Run/Debug configurations to be equivalent to the following, making sure the paths are correct locally.  These will likely default to the correct values:
+
+![image](https://user-images.githubusercontent.com/5287977/159544448-9863a7ba-a22c-4a10-b4ea-ad8fc9d4528f.png)
+
+You can optionally rename the "Player" configuration, but it is the one you will want to launch.  You should now be able to debug C7 from Rider.
+
+For additional discussion of Rider, please see [thread about it](https://forums.civfanatics.com/threads/jetbrains-rider-impressions.675190/) at CFC.
