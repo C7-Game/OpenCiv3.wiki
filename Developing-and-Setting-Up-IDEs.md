@@ -16,7 +16,14 @@ Technically you _can_ do all your work in the Godot IDE, but its C# editing and 
 
 ## Visual Studio Code
 
-Outline: Download it, open it to the directory, install some Godot plugins to make things better (TODO: Write-up).  You'll have to run Godot from the Godot IDE, rather than from VSCode, so one of the disadvantages is switching back and forth more often.
+Once VSCode is installed, open the "Prototype" folder to which you downloaded this repository.
+
+Next, you'll need to install a few plugins from the marketplace:
+
+1. [C# for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp).  This gives you syntax highlighting, IntelliSense, Find References, and other nice IDE-like features for C#.
+2. [C# Tools for Godot](https://marketplace.visualstudio.com/items?itemName=neikeq.godot-csharp-vscode).  This gives you the ability to launch C7 from VS Code, and lets you debug it.
+
+It _should_ be possible to follow [this guide](https://github.com/godotengine/godot-csharp-vscode) to set up debugging, but we've had mixed experiences with that, so we're still figuring out exactly what the steps are.
 
 ## Visual Studio 2019 Community Edition
 
