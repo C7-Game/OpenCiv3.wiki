@@ -31,6 +31,14 @@ It's important that you use Visual Studio **2019**, as you cannot run/debug Godo
 
 TODO: [CFC Post to be Migrated](https://forums.civfanatics.com/threads/visual-studio-2019-impressions.675739/)
 
+You'll also want to set up Visual Studio's whitespace configuration, specifically using tabs for indentation.  This can be done via Tools -> Options, with this setting:
+
+![image](https://user-images.githubusercontent.com/5287977/161607473-cd29d102-1110-49eb-a08a-a38b1ea33271.png)
+
+It may also be useful to turn on the "View Whitespace" option:
+
+![image](https://user-images.githubusercontent.com/5287977/161607509-e5daa26a-bf5d-45d7-ab18-98232cbe423f.png)
+
 ## JetBrains Rider
 
 Rider is arguably the best IDE for developing with C# and Godot.  It has strong C# support, including refactoring, and supports debugging Godot projects with very little manual setup.  Rider (and other JetBrains products) also have, IMO, the best Git merge resolution tool in the industry.
