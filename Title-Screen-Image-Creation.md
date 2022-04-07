@@ -37,3 +37,7 @@ Then do a File -> Save to save the Krita file locally, and then File -> Export t
 # How do I make it the right size?
 
 C7 will automatically resize the image.  So as long as it's approximately the right aspect ratio, it will be fine.
+
+However, you may need to tweak where the main menu buttons appear.  This can be done by opening MainMenu.cs, and tweaking the MENU_OFFSET_FROM_TOP and MENU_OFFSET_FROM_LEFT values, and then restarting C7 to see how it looks.
+
+As of this point (April 2022), there will still be some unavoidable issues due to the menu button position being absolute, and the image text dimensions being relative to the screen size.  When in doubt, optimize for the default main menu size.  At some point in the future we will likely enhance either the button positioning or the text positioning to adjust more intelligently, and fix that scaling issue.
