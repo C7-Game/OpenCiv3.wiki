@@ -36,4 +36,4 @@ Then do a File -> Save to save the Krita file locally, and then File -> Export t
 
 # How do I make it the right size?
 
-C7 will automatically resize the image.  So as long as it's approximately the right dimensions, it will be fine.
+C7 will automatically resize the image.  So as long as it's approximately the right aspect ratio, it will be fine.
