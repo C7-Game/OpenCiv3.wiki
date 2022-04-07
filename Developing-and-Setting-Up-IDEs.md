@@ -56,3 +56,16 @@ Then, set your Run/Debug configurations to be equivalent to the following, makin
 You can optionally rename the "Player" configuration, but it is the one you will want to launch.  You should now be able to debug C7 from Rider.
 
 For additional discussion of Rider, please see [thread about it](https://forums.civfanatics.com/threads/jetbrains-rider-impressions.675190/) at CFC.
+
+# Command Line Development
+
+## Building the Project
+The project can be built from the Godot editor or from the command line. It is important to note that, an initial build from the Godot editor is required (ie. when first cloning the project) in order to build from the command line. This is because building from the command line will only build and update C# scripts, but will not include changes made via the Godot editor. Similarly, the project should be built via the editor after making changes in the editor. When only doing C# development however, the project can be build by invoking either `msbuild` in the `C7` folder. The [msbuild documentation](https://docs.microsoft.com/en-us/visualstudio/msbuild/msbuild-command-line-reference?view=vs-2019) provides details on optional arguments including the `-m` flag which will build the project using multiple cores.
+
+One caveat of `msbuild` is that it is provided by Visual Studio. If you do not have Visual Studio installed, you can also install the .NET SDK version that C7 currently targets, and invoke the equivalent `dotnet build` command instead.
+
+## Running the Project
+Running C7 can be done by invoking `Godot` from the command line. You must first add the folder where Godot is installed to your system path. Then, invoking `Godot` in the `C7` folder will run the application.
+
+## Running xUnit Tests
+In the project folder containing an xUnit project, run the command `dotnet test --logger "console;verbosity=detailed"`. The `--logger` value ensures that the status and name of each test being run is logged to the console.
