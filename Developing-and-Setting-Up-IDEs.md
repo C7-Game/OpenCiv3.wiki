@@ -69,6 +69,8 @@ For additional discussion of Rider, please see [thread about it](https://forums.
 
 You may run into an error, "[MSB4236] The SDK 'Microsoft.NET.Sdk' specified could not be found. D:\Development\Civ Related Projects\Prototype\C7Engine\C7Engine.csproj at (0:0)" when you open C7.sln in Rider.
 
+We believe the solution to this is in the "Build, Execution, Deployment" -> "Toolset and Build" section of the Rider settings, but need to do some comparisons of working and non-working installs to have any certainty of how to fix it.
+
 # Command Line Development
 
 ## Building the Project
