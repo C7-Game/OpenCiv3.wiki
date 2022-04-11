@@ -29,7 +29,13 @@ It _should_ be possible to follow [this guide](https://github.com/godotengine/go
 
 It's important that you use Visual Studio **2019**, as you cannot run/debug Godot from Visual Studio 2022 yet, and 2019 was the first version to be supported.  The lack of 2022 support is due to changes made in Visual Studio, and Godot hopes to eventually support it, but for now 2019 is your friend.
 
-TODO: [CFC Post to be Migrated](https://forums.civfanatics.com/threads/visual-studio-2019-impressions.675739/)
+In the Visual Studio Installer, open the Visual Studio Build Tools, and make sure that ".NET Desktop Build Tools", including ".NET Framework 4.7.1 development tools", are installed.
+
+![image](https://user-images.githubusercontent.com/5287977/162809062-9dbd6ed1-ed43-4459-b95a-2b721af0fc3d.png)
+
+Then, go to Visual Studio 2019, and ensure that ".NET Desktop Development" (with .NET 4.7.1) and "Mobile Development with .NET" are installed, although you can uncheck the optional Android sub-component of the latter.
+
+![image](https://user-images.githubusercontent.com/5287977/162809387-849398a3-67a1-4f3a-b223-05d2950d1329.png)
 
 You'll also want to set up Visual Studio's whitespace configuration, specifically using tabs for indentation.  This can be done via Tools -> Options, with this setting:
 
@@ -38,6 +44,8 @@ You'll also want to set up Visual Studio's whitespace configuration, specificall
 It may also be useful to turn on the "View Whitespace" option:
 
 ![image](https://user-images.githubusercontent.com/5287977/161607509-e5daa26a-bf5d-45d7-ab18-98232cbe423f.png)
+
+For additional questions, see the [Visual Studio Community 2019 thread at CFC](https://forums.civfanatics.com/threads/dev-visual-studio-2019-impressions.675739/).
 
 ## JetBrains Rider
 
@@ -56,6 +64,10 @@ Then, set your Run/Debug configurations to be equivalent to the following, makin
 You can optionally rename the "Player" configuration, but it is the one you will want to launch.  You should now be able to debug C7 from Rider.
 
 For additional discussion of Rider, please see [thread about it](https://forums.civfanatics.com/threads/jetbrains-rider-impressions.675190/) at CFC.
+
+### Issues and How to Fix Them
+
+You may run into an error, "[MSB4236] The SDK 'Microsoft.NET.Sdk' specified could not be found. D:\Development\Civ Related Projects\Prototype\C7Engine\C7Engine.csproj at (0:0)" when you open C7.sln in Rider.
 
 # Command Line Development
 
