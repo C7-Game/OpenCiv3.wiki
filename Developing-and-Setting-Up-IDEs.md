@@ -43,6 +43,14 @@ You can optionally rename the "Player" configuration, but it is the one you will
 
 For additional discussion of Rider, please see [thread about it](https://forums.civfanatics.com/threads/jetbrains-rider-impressions.675190/) at CFC.
 
+### Issues and How to Fix Them
+
+If Rider fails to load the projects, you most likely forgot to install .NET 6.0.  If you did, make sure you restarted after installing it.
+
+You may run into an error, "[MSB4236] The SDK 'Microsoft.NET.Sdk' specified could not be found. D:\Development\Civ Related Projects\Prototype\C7Engine\C7Engine.csproj at (0:0)" when you open C7.sln in Rider.
+
+We believe the solution to this is in the "Build, Execution, Deployment" -> "Toolset and Build" section of the Rider settings, but need to do some comparisons of working and non-working installs to have any certainty of how to fix it.
+
 ## Visual Studio 2019 Community Edition (No Longer Supported)
 
 **We no longer support VS 2019 as of May 2019.  The files required to debug from VS2019 caused project cross-platform compilation problems due to relying on the old C# project structure and the Windows-only .NET 4.7 framework.  We expect there to eventually be proper Godot support in Visual Studio 2022, which will fix this problem, but for now you should use VSCode or Rider.**
@@ -68,12 +76,6 @@ It may also be useful to turn on the "View Whitespace" option:
 ![image](https://user-images.githubusercontent.com/5287977/161607509-e5daa26a-bf5d-45d7-ab18-98232cbe423f.png)
 
 For additional questions, see the [Visual Studio Community 2019 thread at CFC](https://forums.civfanatics.com/threads/dev-visual-studio-2019-impressions.675739/).
-
-### Issues and How to Fix Them
-
-You may run into an error, "[MSB4236] The SDK 'Microsoft.NET.Sdk' specified could not be found. D:\Development\Civ Related Projects\Prototype\C7Engine\C7Engine.csproj at (0:0)" when you open C7.sln in Rider.
-
-We believe the solution to this is in the "Build, Execution, Deployment" -> "Toolset and Build" section of the Rider settings, but need to do some comparisons of working and non-working installs to have any certainty of how to fix it.
 
 # Command Line Development
 
