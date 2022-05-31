@@ -6,7 +6,7 @@ The tl;dr of the below is that if you have a Rider license, it is recommended as
 
 # Required Items, Regardless of IDE
 
-First, you'll probably need to install the [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet).  Version 6.0 should work.  We're still collating data on the exact requirements, and 5.0 probably works too, but that one is working for several of us.
+First, you'll need to install the [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet), version 6.0 or higher.
 
 Then you'll will need to download the Godot IDE, which is [available here](https://godotengine.org/download).  Be sure to download the Mono version (C# support).  Either 64-bit or 32-bit will work, and contrary to Godot's website, the 32-bit version does work on 64-bit Windows.
 
