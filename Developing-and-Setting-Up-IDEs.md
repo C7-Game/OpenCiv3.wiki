@@ -92,27 +92,18 @@ In the project folder containing an xUnit project, run the command `dotnet test 
 
 # Adding Logs Locally
 
-By default, only "Information" level and higher logs are enabled.  But let's say you are investigating a particular part of the program, and wanted just the logs for that, and want more detail.  Open LogManager.cs, and find this section:
+Logs are configured in the LogManager class, which is part of the C7 project.  There is a section that explains how this works; the code looks like this:
 
 ```
 		Log.Logger = new LoggerConfiguration()
 			.WriteTo.GodotSink(formatter: consoleTemplate)
-			.MinimumLevel.Information()
-			.CreateLogger();
-```
-
-Change the MiniumumLevel and add a Filter expression, such as:
-
-```
-		Log.Logger = new LoggerConfiguration()
-			.WriteTo.GodotSink(formatter: consoleTemplate)
-			.Filter.ByIncludingOnly("SourceContext like 'C7Engine.AI.%'")
+			.Filter.ByIncludingOnly("(@l = 'Fatal' OR @l = 'Error' OR @l = 'Warning' OR @l = 'Information')")	//suggested:  OR SourceContext like 'C7Engine.AI.%' (insert the namespace you need to debug)
 			.MinimumLevel.Debug()
 			.CreateLogger();
 ```
 
-This allows Debug and higher level logs, but only enables logs for the AI part of the engine.
+Above the code, you'll see details on how to configure it.  By default, it is configured to show 'Information' level or higher logs, and also to show debug or higher logs for any namespace you add as an approved filter for all log levels to the `Filter.ByIncludingOnly` line.
 
-Eventually, we hope to learn enough about Serilog to figure out how to enable the option of Info level in general, but Debug level for certain areas.
+You can configure this to show debug or verbose logs for only the module you are debugging, to show only warnings and higher for other modules but debug or higher for your module, or any number of other ways.
 
-Also note that while this _should_ work hierarchically (e.g. C7Engine% does everything in the engine, C7Engine.AI% does all of the AI, C7Engine.AI.Pathing% does all the Pathing AI), due to not all the classes being in the correct namespace, it may not work exactly as you'd expect right now.  Fixing these cases as the encountered is appreciated; at some point we'll round up all the IDE warnings about this and fix them in one go.
+Please note that our knowledge of Serilog is evolving, so there may be more up-to-date comments about the recommended way to configure logs in LogManager than what you are reading here.
