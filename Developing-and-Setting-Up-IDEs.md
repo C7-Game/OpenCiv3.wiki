@@ -89,3 +89,30 @@ Running C7 can be done by invoking `Godot` from the command line. You must first
 
 ## Running xUnit Tests
 In the project folder containing an xUnit project, run the command `dotnet test --logger "console;verbosity=detailed"`. The `--logger` value ensures that the status and name of each test being run is logged to the console.
+
+# Adding Logs Locally
+
+By default, only "Information" level and higher logs are enabled.  But let's say you are investigating a particular part of the program, and wanted just the logs for that, and want more detail.  Open LogManager.cs, and find this section:
+
+```
+		Log.Logger = new LoggerConfiguration()
+			.WriteTo.GodotSink(formatter: consoleTemplate)
+			.MinimumLevel.Information()
+			.CreateLogger();
+```
+
+Change the MiniumumLevel and add a Filter expression, such as:
+
+```
+		Log.Logger = new LoggerConfiguration()
+			.WriteTo.GodotSink(formatter: consoleTemplate)
+			.Filter.ByIncludingOnly("SourceContext like 'C7Engine.AI.%'")
+			.MinimumLevel.Debug()
+			.CreateLogger();
+```
+
+This allows Debug and higher level logs, but only enables logs for the AI part of the engine.
+
+Eventually, we hope to learn enough about Serilog to figure out how to enable the option of Info level in general, but Debug level for certain areas.
+
+Also note that while this _should_ work hierarchically (e.g. C7Engine% does everything in the engine, C7Engine.AI% does all of the AI, C7Engine.AI.Pathing% does all the Pathing AI), due to not all the classes being in the correct namespace, it may not work exactly as you'd expect right now.  Fixing these cases as the encountered is appreciated; at some point we'll round up all the IDE warnings about this and fix them in one go.
