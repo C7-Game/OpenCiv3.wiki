@@ -92,6 +92,8 @@ In the project folder containing an xUnit project, run the command `dotnet test 
 
 # Adding Logs Locally
 
+Please note that this will change after #259 is completed.
+
 Logs are configured in the LogManager class, which is part of the C7 project.  There is a section that explains how this works; the code looks like this:
 
 ```
