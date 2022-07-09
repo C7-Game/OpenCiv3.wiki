@@ -2,7 +2,7 @@ Although C7 uses Godot, an estimated 90% of the development is in C#, either usi
 
 The team has tried out three different IDE setups, each of which have their advantages and disadvantages.  This post is being expanded to explain how to get started with each, and why you might choose one or another.
 
-The tl;dr of the below is that if you have a Rider license, it is recommended as the best all-around IDE.  If you don't, Visual Studio 2019 offers debugging support; VS Code has a subjectively better interface and is slightly easier to set up.
+The tl;dr of the below is that if you have a Rider license, it is recommended as the best all-around IDE.  If you don't, we recommend starting with VS Code.
 
 # Required Items, Regardless of IDE
 
@@ -47,15 +47,18 @@ For additional discussion of Rider, please see [thread about it](https://forums.
 
 If Rider fails to load the projects, you most likely forgot to install .NET 6.0.  If you did, make sure you restarted after installing it.
 
-You may run into an error, "[MSB4236] The SDK 'Microsoft.NET.Sdk' specified could not be found. D:\Development\Civ Related Projects\Prototype\C7Engine\C7Engine.csproj at (0:0)" when you open C7.sln in Rider.
+You may run into an error: `[MSB4236] The SDK 'Microsoft.NET.Sdk' specified could not be found. D:\Development\Civ Related Projects\Prototype\C7Engine\C7Engine.csproj at (0:0)` when you open C7.sln in Rider.
 
 We believe the solution to this is in the "Build, Execution, Deployment" -> "Toolset and Build" section of the Rider settings, but need to do some comparisons of working and non-working installs to have any certainty of how to fix it.
 
 ## Visual Studio 2019 Community Edition (No Longer Supported)
 
-**We no longer support VS 2019 as of May 2019.  The files required to debug from VS2019 caused project cross-platform compilation problems due to relying on the old C# project structure and the Windows-only .NET 4.7 framework.  We expect there to eventually be proper Godot support in Visual Studio 2022, which will fix this problem, but for now you should use VSCode or Rider.**
+**We no longer support VS 2019 as of May 2022.  The files required to debug from VS2019 caused project cross-platform compilation problems due to relying on the old C# project structure and the Windows-only .NET 4.7 framework.  We expect there to eventually be proper Godot support in Visual Studio 2022, which will fix this problem, but for now you should use VSCode or Rider.**
 
 **If you want to experiment with VS2019, you will need to locally re-add the files in [this old folder](https://github.com/C7-Game/Prototype/tree/3989674543de5cc92be2c088b48481f88d93c9f2/C7/VSStub).  Do not re-commit them, however, as they will break the project for others.**
+
+<details>
+<summary>VS2019 instructions</summary>
 
 It's important that you use Visual Studio **2019**, as you cannot run/debug Godot from Visual Studio 2022 yet, and 2019 was the first version to be supported.  The lack of 2022 support is due to changes made in Visual Studio, and Godot hopes to eventually support it, but for now 2019 is your friend.
 
@@ -76,25 +79,26 @@ It may also be useful to turn on the "View Whitespace" option:
 ![image](https://user-images.githubusercontent.com/5287977/161607509-e5daa26a-bf5d-45d7-ab18-98232cbe423f.png)
 
 For additional questions, see the [Visual Studio Community 2019 thread at CFC](https://forums.civfanatics.com/threads/dev-visual-studio-2019-impressions.675739/).
+</details>
 
 # Command Line Development
 
 ## Building the Project
 The project can be built from the Godot editor or from the command line. It is important to note that, an initial build from the Godot editor is required (ie. when first cloning the project) in order to build from the command line. This is because building from the command line will only build and update C# scripts, but will not include changes made via the Godot editor. Similarly, the project should be built via the editor after making changes in the editor. When only doing C# development however, the project can be build by invoking either `msbuild` in the `C7` folder. The [msbuild documentation](https://docs.microsoft.com/en-us/visualstudio/msbuild/msbuild-command-line-reference?view=vs-2019) provides details on optional arguments including the `-m` flag which will build the project using multiple cores.
 
-One caveat of `msbuild` is that it is provided by Visual Studio. If you do not have Visual Studio installed, you can also install the .NET SDK version that C7 currently targets, and invoke the equivalent `dotnet build` command instead.
+One caveat of `msbuild` is that it is provided by Visual Studio. If you do not have Visual Studio installed, you can also install the [.NET SDK 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0), and invoke the equivalent `dotnet build` command instead.
 
 ## Running the Project
-Running C7 can be done by invoking `Godot` from the command line. You must first add the folder where Godot is installed to your system path. Then, invoking `Godot` in the `C7` folder will run the application.
+Running C7 can be done by invoking `Godot` from the command line. You must first add the folder where Godot is installed to your system path. Then, invoking `godot` in the `C7` folder will run the application: `cd C7 && godot MainMenu.tscn`
 
 ## Running xUnit Tests
 In the project folder containing an xUnit project, run the command `dotnet test --logger "console;verbosity=detailed"`. The `--logger` value ensures that the status and name of each test being run is logged to the console.
 
 # Adding Logs Locally
 
-Please note that this will change after #259 is completed.
+Please note that this will change after [#259](/C7-Game/Prototype/issues/259) is completed.
 
-Logs are configured in the LogManager class, which is part of the C7 project.  There is a section that explains how this works; the code looks like this:
+Logs are configured in the [LogManager](https://github.com/C7-Game/Prototype/blob/Development/C7/LogManager.cs) class, which is part of the C7 project.  There is a section that explains how this works; the code looks like this:
 
 ```
 		Log.Logger = new LoggerConfiguration()
