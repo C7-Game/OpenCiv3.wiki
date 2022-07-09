@@ -8,9 +8,15 @@ The tl;dr of the below is that if you have a Rider license, it is recommended as
 
 First, you'll need to install the [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet), version 6.0 or higher.
 
-Then you'll will need to download the Godot IDE, which is [available here](https://godotengine.org/download).  Be sure to download the Mono version (C# support).  Either 64-bit or 32-bit will work, and contrary to Godot's website, the 32-bit version does work on 64-bit Windows.
+Then you'll will need to download the Godot Editor, which is [available here](https://godotengine.org/download).  Be sure to download the Mono version (C# support) of the latest stable 3.x release.  Either 64-bit or 32-bit will work, and contrary to Godot's website, the 32-bit version does work on 64-bit Windows.
 
-Technically you _can_ do all your work in the Godot IDE, but its C# editing and refactoring capabilities are poor, so it's recommended that you choose a more full-fledged C# IDE as well.  You will use the Godot IDE for tasks such as wiring up Godot events on the front end and updating Godot themes, but that is an estimated 10% of the work.
+Technically you _can_ do all your work in the Godot Editor, but its C# editing and refactoring capabilities are poor, so it's recommended that you choose a more full-fledged C# IDE as well.  You will use the Godot Editor for tasks such as wiring up Godot events on the front end and creating UI elements, but that is a small minority of the work.
+
+# Godot Editor
+
+For any work done directly in Godot, you will need to use the Godot Editor. You can also build, run, and debug from the Editor.
+
+The first time you check out C7 you will need to add it to Godot. From the Project Manager click Import and select the location of `C7/project.godot`. The open `Editor > Editor Settings... > Mono > Builds` (this will only be available in the Mono version) and make sure `Build Tool` is set to `dotnet CLI`. Now back on the main screen, expand the `MSBuild` tab at the bottom and select `Build` or the play button at the top right.
 
 # C# IDEs
 
