@@ -16,7 +16,7 @@ Technically you _can_ do all your work in the Godot Editor, but its C# editing a
 
 For any work done directly in Godot, you will need to use the Godot Editor. You can also build, run, and debug from the Editor.
 
-The first time you check out C7 you will need to add it to Godot. From the Project Manager click Import and select the location of `C7/project.godot`. The open `Editor > Editor Settings... > Mono > Builds` (this will only be available in the Mono version) and make sure `Build Tool` is set to `dotnet CLI`. Now back on the main screen, expand the `MSBuild` tab at the bottom and select `Build` or the play button at the top right.
+The first time you check out C7 you will need to add it to Godot. From the Project Manager click Import and select the location of `C7/project.godot`. Then open `Editor > Editor Settings... > Mono > Builds` (this will only be available in the Mono version) and make sure `Build Tool` is set to `dotnet CLI`. Now back on the main screen, expand the `MSBuild` tab at the bottom and select `Build` or the play button at the top right.
 
 # C# IDEs
 
