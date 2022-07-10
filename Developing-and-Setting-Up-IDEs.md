@@ -31,6 +31,39 @@ Next, you'll need to install a few plugins from the marketplace:
 
 It _should_ be possible to follow [this guide](https://github.com/godotengine/godot-csharp-vscode) to set up debugging, but we've had mixed experiences with that, so we're still figuring out exactly what the steps are.
 
+### Code formatting
+
+Finally, set up code formatting. For Visual Studio Code, formatting is done with OmniSharp and configured by the `.editorconfig` file. In order to configure OmniSharp, do the following:
+1. In your home directory, create `~/.omnisharp/omnisharp.json` with the following contents
+```
+{
+  "RoslynExtensionsOptions": {
+    "enableAnalyzersSupport": true,
+  },
+  "FormattingOptions": {
+    "enableEditorConfigSupport": true,
+  }
+}
+```
+2. Add the following options to your VS Code `settings.json` (either workspace settings or your user level settings)
+```
+"omnisharp.enableMsBuildLoadProjectsOnDemand": true,
+"omnisharp.enableEditorConfigSupport": true,
+"omnisharp.enableRoslynAnalyzers": true,
+```
+3. Optionally but recommended, add this option to your VS Code `settings.json` to enable formatting on save
+```
+"[csharp]": {
+  "editor.formatOnSave": true,
+}
+```
+
+### Troubleshooting
+- Linting or IntelliSense are completely broken
+  - try adding `"omnisharp.useGlobalMono": "always"` to `settings.json`
+  - you may need to rebuild the entire project through the Godot IDE
+
+
 ## JetBrains Rider
 
 Rider is arguably the best IDE for developing with C# and Godot.  It has strong C# support, including refactoring, and supports debugging Godot projects with very little manual setup.  Rider (and other JetBrains products) also have, IMO, the best Git merge resolution tool in the industry.
@@ -49,7 +82,7 @@ You can optionally rename the "Player" configuration, but it is the one you will
 
 For additional discussion of Rider, please see [thread about it](https://forums.civfanatics.com/threads/jetbrains-rider-impressions.675190/) at CFC.
 
-### Issues and How to Fix Them
+### Troubleshooting
 
 If Rider fails to load the projects, you most likely forgot to install .NET 6.0.  If you did, make sure you restarted after installing it.
 
