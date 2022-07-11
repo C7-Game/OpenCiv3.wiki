@@ -68,6 +68,8 @@ Finally, set up code formatting. For Visual Studio Code, formatting is done with
 
 Rider is arguably the best IDE for developing with C# and Godot.  It has strong C# support, including refactoring, and supports debugging Godot projects with very little manual setup.  Rider (and other JetBrains products) also have, IMO, the best Git merge resolution tool in the industry.
 
+Once Rider is installed, go to the Plugins area, and install the "Godot Support" plugin (the GDScript plugin is not required, nor is the Godot Theme plugin).  This will let you run Godot projects from Rider, and even better it will auto-detect the correct configuration so long as Godot is also installed.
+
 If you want to debug with Rider, you'll also need to [install DotTrace](https://www.jetbrains.com/profiler/), which is JetBrains' C# profiler/debugger.
 
 The downside is that Rider and DotTrace are commercial products, and if you are just trying out C7, it's probably not worth the cost.  But there is a 30-day free trial for both Rider and DotTrace, which is enough time to try out Rider and C7 development.  You can [download Rider here](https://www.jetbrains.com/rider/download).
