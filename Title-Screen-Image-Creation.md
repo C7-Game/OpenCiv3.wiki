@@ -10,7 +10,15 @@ This is a task that can be done by a non-technical person.  If there are multipl
 
 The background screen lives at https://github.com/C7-Game/Prototype/blob/Development/C7/Title_Screen.jpg .  But we haven't just been creating it from scratch each time.
 
-Instead, we have a [Krita](https://krita.org/en/) template file.  Krita is an image editing program that supports layers, runs on Linux/Windows/Mac, is free, and has a friendlier user interface than GIMP.  The template (which includes the Babylon image) can be [downloaded here](https://ajtjp.com/software/C7/Title_Screen.kra) (57 MB).
+Instead, we have a [Krita](https://krita.org/en/) template file.  Krita is an image editing program that supports layers, runs on Linux/Windows/Mac, is free, and has a friendlier user interface than GIMP.  The large-scale template (which includes the Babylon image) can be [downloaded here](https://ajtjp.com/software/C7/Title_Screen.kra) (57 MB), and a smaller-scale template (which includes the Carthage Preview image) is located within the repo, at https://github.com/C7-Game/Prototype/blob/Development/C7/Title_Screen.kra.  The Babylon one uses a high-rest (close to 4K image), whereas the Carthage one uses a roughly 720p image.  Choose the one that more closely matches the resolution for your release's image to have less scaling work.
+
+## Updating Text Only
+
+If you only need to update the text, e.g. changing Preview 2 to Preview 3, you can simply open the Krita template, double-click on where it says Preview 2, and change the text.   Then go to File -> Export to create the JPG; choose JPG from the long list of exportable formats.  The default 80% quality has been a decent compromise between file size and quality.
+
+Saving and re-uploading the Krita template is not necessary in this case as it won't save anyone any time in the future, but make sure to commit the new JPG.
+
+## Updating the Background Image
 
 Once you've got Krita installed and the template downloaded, you'll see two layers on the right side, middle of the screen:
 
@@ -18,7 +26,7 @@ Once you've got Krita installed and the template downloaded, you'll see two laye
 
 "Title" contains the text and should always be the topmost layer.  The other layer is the background image.
 
-If you open the new background in another program, such as Microsoft Paint, and copy the whole thing, and paste it in Krita, it will automatically create a new layer for it.  It will ask about color mode; select Web.  Give it a sensible name, such as "[Milestone] Background".
+If you open a new background image in another program, such as Microsoft Paint, and copy the whole thing, and paste it in Krita, it will automatically create a new layer for it.  It will ask about color mode; select Web.  Give it a sensible name, such as "[Milestone] Background".
 
 Next, hide the existing background image.  Then click on the "Title" layer, make sure the arrow tool (upper-leftmost on the left side panel) is selected, which it should be by default, drag a very large selection area around all the text, and drag it so it overlaps the upper-left area of the background.  It will probably be too big or too small, but that's okay, that can be fixed.
 
