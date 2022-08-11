@@ -2,9 +2,9 @@ This page describes how to set up and use `c7dev-jammy`, a virtual machine image
 
 To use the VM:
 
-Download c7dev-jammy.ova (*** GB, sha256sum ****) and import it into [VMWare Workstation](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) or other virtualization software that supports OVA appliances. Some additional steps may be required with VirtualBox or other software.
+Download [c7dev-jammy.ova](https://drive.proton.me/urls/F6F9S9ZKH8#wG7QDN3oPAga) (10 Gb, sha256sum 92483a4edbc9de893842fc711f1f0f1d322ba741a40c8184716cb1a51fb65f4d) and import it into [VMWare Workstation](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) or other virtualization software that supports OVA appliances. Some additional steps may be required with VirtualBox or other software.
 
-Before starting up, adjust virtual hardware settings as needed for your system. The appliance is set to allocate 8Gb of RAM and 4 CPU cores, with 20Gb of storage.
+Before starting up, adjust virtual hardware settings as needed for your system. The appliance is set to allocate 8Gb of RAM and 4 CPU cores, with 20Gb of virtual storage and using around 30Gb on disk.
 
 Log in as user `c7dev` "C7 Developer" with password `c7dev`.
 
