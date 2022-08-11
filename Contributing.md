@@ -20,7 +20,9 @@ Please ask any clarifying questions about the issue, either on the issue itself,
 
 # Developing
 
-See [Developing and Setting Up IDEs](Developing-and-Setting-Up-IDEs) to set up your development environment. As for the process, fork the repository first to do the work, and then open a Pull Request to merge your changes. While most of the starter tasks should result in fairly small change sets, please note that breaking your work down into smaller changes, and submitting a pull request as each is ready, will result in faster feedback and a quicker review than if you submit larger PRs.
+We recommend the [C7 Development VM](C7-Development-VM) for new developers, as it simplifies the setup process and provides a standardized environment. Otherwise, see [Developing and Setting Up IDEs](Developing-and-Setting-Up-IDEs) to set up your development environment.
+
+As for the process, fork the repository first to do the work, and then open a Pull Request to merge your changes. While most of the starter tasks should result in fairly small change sets, please note that breaking your work down into smaller changes, and submitting a pull request as each is ready, will result in faster feedback and a quicker review than if you submit larger PRs.
 
 We are currently working on Pull Request guidelines, but are aiming to have feedback on small PRs within one week, especially for new contributors. This project isn't anyone's day job, so please be patient, and post that you have a PR ready for review in one of the channels above so it's more visible.
 
