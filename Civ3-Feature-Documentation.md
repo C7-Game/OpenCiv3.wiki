@@ -2,6 +2,10 @@ This section is to document or provide links to documentation of how Civ3 works,
 
 Can we nest pages here like we can on Confluence?  That would be swell.  Nope, we can't.  So there will be sections here.
 
+# City Growth
+
+In between turns, a city grows first and has its new citizen placed before it produces anything.  You get the production from that new citizen.
+
 # Tile Visibility
 
 Please see [this post](https://github.com/C7-Game/Prototype/issues/103#issuecomment-1251493570) for experimental results around tile visibility.
