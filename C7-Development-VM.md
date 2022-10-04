@@ -2,30 +2,32 @@ This page describes how to set up and use `c7dev-jammy`, a virtual machine image
 
 To use the VM:
 
-Download [c7dev-jammy.ova](https://drive.proton.me/urls/F6F9S9ZKH8#wG7QDN3oPAga) (10 Gb, sha256sum 92483a4edbc9de893842fc711f1f0f1d322ba741a40c8184716cb1a51fb65f4d) and import it into [VMWare Workstation](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) or other virtualization software that supports OVA appliances. Some additional steps may be required with VirtualBox or other software.
+Download [c7dev-jammy-v2.ova](https://drive.proton.me/urls/VS6ETTCKDG#cVk2hCOAjU7P) (10 Gb, sha256sum 2583881b57a97b8f454fe626d00dfe11da3a8c37fb12ab50c848d9c560c4b0b2) and import it into [VMWare Workstation](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) or other virtualization software that supports OVA appliances. Some additional configuration may be required with VirtualBox or other software.
 
-Before starting up, adjust virtual hardware settings as needed for your system. The appliance is set to allocate 8Gb of RAM and 4 CPU cores, with 20Gb of virtual storage and using around 30Gb on disk.
+Before starting up, adjust virtual hardware settings as needed for your system. The appliance is set to allocate 8Gb of RAM and 4 CPU cores, with 20Gb of virtual storage.
 
 Log in as user `c7dev` "C7 Developer" with password `c7dev`.
 
 Follow the steps below, also included in the file `README` on the desktop, to complete setup:
 
 > 1. Use 'passwd' to change the password for user c7dev.
->
-> 2. Log in to GitKraken by linking the GitHub account you use to contribue to C7, and open '~/workspace/Prototype'
->
+
+> 2. Log in to GitKraken by linking the GitHub account you use to contribue to C7, and open '~/workspace/Prototype' in GitKraken.
+
 > OR:
->
+
 > If you prefer to use git via the command line or another tool, create a new SSH key, add it to your GitHub account, and configure git with the name and email address you use on GitHub. Clone the Prototype repo using SSH to a new location.
->
-> 3. Copy Civ3 files onto this VM, mount an external drive where Civ3 is installed, or install Steam and Civ3 Complete.
->
-> 4. Edit '~/.profile' (not '.bashrc') to add the path to Civ3 to CIV3_HOME on the last line. This should be the top-level game directory, e.g. 'Sid Meier's Civilization III Complete'.
->
+
+> 3. Copy Civ3 files onto this VM, mount a drive or folder where Civ3 is installed, or install Steam and Civ3 Complete. To share a folder with VMware, open Virtual Machine Settings > Options tab > Shared folders. Choose "Always enabled", and then follow the "Add..." wizard to select your Civ3 installation. This directory will be mounted under /mnt/hgfs/. Shared folders are space efficient but not the most reliable option, so installing or copying Civ3 into the VM is recommended.
+
+> 4. Edit '~/.profile' (not '.bashrc') to add the path to Civ3 to CIV3_HOME on the last line. This should be the top-level game directory, e.g. 'Sid Meier's Civilization III Complete'. Just open the file from the file explorer or run Text Editor from the applications menu. After saving the file, log out and back in to refresh your user profile.
+
 > 5. Open the Prototype directory in Visual Studio Code or your IDE of choice. If using VS Code, follow the instructions on the wiki to set up debugging. If you checked out Prototype to a new location, copy the directory '~/workspace/Prototype/.vscode' into your location.
->
+
 > 6. Run the Godot Editor and open C7. If you checked out Prototype to a new location, import 'Prototype/C7/project.godot' and remove the other one from the project manager. With the project open, go to Editor menu > Editor Settings... > Mono > Build Tool and make sure that Build Tool is set to 'dotnet CLI'.
->
+
 > 7. C7 should build and run as-is from Godot. If you are using the provided copy of Prototype, it is checked out to Carthage Preview 2. There may be additional steps required to run/debug from VS Code or other IDE. For the latest debug setup instructions, see the wiki: https://github.com/C7-Game/Prototype/wiki/Developing-and-Setting-Up-IDEs
->
+
 > 8. Post a screenshot in Discord to show that you successfully built C7 from source :)
+
+
