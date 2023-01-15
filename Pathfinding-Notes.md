@@ -31,6 +31,12 @@ In addition to linear distance based heuristics, we can use landmark heuristics.
 
 Whether that would be a net savings after the precomputation is debatable and likely depends on how often the cost of navigating between those landmarks changes.  Road and rail construction could invalidate the cache frequently, so it might not be a net savings, and if we try to restrict the precomputation to nearby cities and only recalculate if nearby infrastructure changes - probably necessary to avoid the slowdowns Civ3 has late-game - then we risk being unaware of a newly-enabled circuitous but quick route.  In other words, to avoid precomputation being too expensive, we may have to apply heuristics that themselves have a chance of being inaccurate.
 
+# Potential of Different Data Structures within Dijkstra's
+
+Our current Dijkstra's uses a binary heap.  This is pretty good.  However, a D-ary heap would be the optimal structure, where D is calculated based on the ratio of edges to vertices.  The Fibonacci heap is also (theoretically) faster than the binary.
+
+How much of a difference this makes and whether it's worth the effort are debatable.  We shouldn't just replace what we have because of theoretical improvements, but if and when we do so, make detailed comparisons.  To so this we likely need the game to evolve first, so at most we could introduce alternatives (pluggable heaps?) without removing what we have now prior to that point.
+
 # Near Future Considerations
 
 At this point in time, pathing is not currently a major problem; there are other things such as gameplay features that are more important.
