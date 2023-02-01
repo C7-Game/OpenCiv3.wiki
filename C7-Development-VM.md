@@ -18,7 +18,15 @@ Follow the steps below, also included in the file `README` on the desktop, to co
 
 > If you prefer to use git via the command line or another tool, create a new SSH key, add it to your GitHub account, and configure git with the name and email address you use on GitHub. Clone the Prototype repo using SSH to a new location.
 
-> 3. Copy Civ3 files onto this VM, mount a drive or folder where Civ3 is installed, or install Steam and Civ3 Complete. To share a folder with VMware, open Virtual Machine Settings > Options tab > Shared folders. Choose "Always enabled", and then follow the "Add..." wizard to select your Civ3 installation. This directory will be mounted under /mnt/hgfs/. Shared folders are space efficient but not the most reliable option, so installing or copying Civ3 into the VM is recommended.
+> 3. Copy Civ3 files onto this VM, mount a drive or folder where Civ3 is installed, or install Steam and Civ3 Complete. To share a folder with VMware, open Virtual Machine Settings > Options tab > Shared folders. Choose "Always enabled", and then follow the "Add..." wizard to select your Civ3 installation. This directory will be mounted under /mnt/hgfs/. Shared folders are space efficient but not the most reliable option (they tend to stop working forever as soon as you restart), so installing or copying Civ3 into the VM is recommended.
+>
+> You may also use a network share to access Civ3.  With a Windows host for your Civ3 install, this involves sharing the Civ3 folder on your local network, and then using the "Connect to Server" option in Ubuntu's file manager:
+>
+>![image](https://user-images.githubusercontent.com/5287977/216035138-9f00683c-4c9e-484f-b3ec-d552f7f0fe70.png)
+>
+>Where the connection always start with smb://, "Alpha15" is replaced with the name of your Windows computer, and "Civ3" is the name of the network file share on your Windows PC.  When you click Connect, enter your Windows credentials to authenticate yourself to the network file share (this seems to be necessary even if you're given "everyone" read access in Windows), and if prompted about a keyring, enter the C7 VM password to give Ubuntu the okay to save your credentials for connecting.
+>
+>Once this is connected, you may use the "..." menu to the left of the magnifying class to bookmark the location so it always shows up, and like with the less-reliable shared folders, may copy your Civ3 files to the VM.
 
 > 4. Edit '~/.profile' (not '.bashrc') to add the path to Civ3 to CIV3_HOME on the last line. This should be the top-level game directory, e.g. 'Sid Meier's Civilization III Complete'. Just open the file from the file explorer or run Text Editor from the applications menu. After saving the file, log out and back in to refresh your user profile.
 
