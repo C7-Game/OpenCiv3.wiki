@@ -18,6 +18,16 @@ Polymorphism would allow object-oriented development to continue, but is not nat
 
 # UML Diagram
 
-On February 5, 2023, Quintillus decided to create a UML diagram showing the relationships between the classes in C7DataFormat, to help reason through the question of how the format should be serialized.
+On February 5, 2023, Quintillus decided to create a UML diagram showing the relationships between the classes in C7DataFormat, to help reason through the question of how the format should be serialized.  The UML diagram only shows object references, not primitive types (int, string, double, etc.), thus focusing on the more complex parts of the problem.
 
-(to be inserted here, the Internet is slow right now so I'll add it later after saving what I've written)
+The UML diagram lives [https://github.com/C7-Game/Prototype/blob/Newtonsoft-Serialization/C7GameData/UML%20Diagram.graphml](here) (you may need to switch to the Development branch in the future), and the PNG equivalent is reproduced below.  Blue represents classes storing AI-related data.
+
+![UML Diagram](https://user-images.githubusercontent.com/5287977/216840197-61c48ae6-afe8-4f07-bb01-5b088958b173.png)
+
+As you can see, there are a few loops in the diagram.  The good news is that by storing references using item IDs, we can load the data despite the loops, and then use the IDs to link to the actual objects as a secondary step.
+
+Still, care has to be taken with the loops and bidirectional references.  Consider the case of Tile's _personWorkingTile_, which is a CityResident, and CityResident's _tileWorked_, which is a Tile.  If one of these were modified in a text editor, but the other was not, we would have an inconsistent state.  To achieve Quintillus's principle of _e pluribus unum_, and avoid this inconsistency, we must only store this once in the save file.  That is why some of the properties are listed as _generated_.
+
+# Plans
+
+The next step is likely formalizing the identifiers for the various classes.  A goal is to have these be human-understandable, and thus GUIDs are not preferred, at least for anything that someone may want to understand at a glance from reading a reference elsewhere in the save file.  Keep an eye on this page for updates!
