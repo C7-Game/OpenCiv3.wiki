@@ -20,7 +20,7 @@ Polymorphism would allow object-oriented development to continue, but is not nat
 
 On February 5, 2023, Quintillus decided to create a UML diagram showing the relationships between the classes in C7DataFormat, to help reason through the question of how the format should be serialized.  The UML diagram only shows object references, not primitive types (int, string, double, etc.), thus focusing on the more complex parts of the problem.
 
-The UML diagram lives [https://github.com/C7-Game/Prototype/blob/Newtonsoft-Serialization/C7GameData/UML%20Diagram.graphml](here) (you may need to switch to the Development branch in the future), and the PNG equivalent is reproduced below.  Blue represents classes storing AI-related data.
+The UML diagram lives [https://github.com/C7-Game/Prototype/blob/Newtonsoft-Serialization/C7GameData/UML%20Diagram.graphml](here) (you may need to switch to the Development branch in the future), and the PNG equivalent is reproduced below.  Blue represents classes storing AI-related data.  Right-click and open in a new tab for the full-resolution version.
 
 ![UML Diagram](https://user-images.githubusercontent.com/5287977/216840197-61c48ae6-afe8-4f07-bb01-5b088958b173.png)
 
