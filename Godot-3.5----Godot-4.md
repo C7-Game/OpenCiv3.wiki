@@ -1,0 +1,1 @@
+- CanvasItem.Update is now CanvasItem.QueueRedraw: https://godotengine.org/qa/139959/godot-4-0-update-command-in-_process
