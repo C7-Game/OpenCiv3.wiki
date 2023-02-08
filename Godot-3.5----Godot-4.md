@@ -1,1 +1,2 @@
 - CanvasItem.Update is now CanvasItem.QueueRedraw: https://godotengine.org/qa/139959/godot-4-0-update-command-in-_process
+- SetInputHandled is now a method of ViewPort: https://www.reddit.com/r/godot/comments/xn2tmg/has_something_changed_with_set_input_as_handled/
