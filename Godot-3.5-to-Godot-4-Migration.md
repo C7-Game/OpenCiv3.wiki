@@ -1,2 +1,3 @@
 - CanvasItem.Update is now CanvasItem.QueueRedraw: https://godotengine.org/qa/139959/godot-4-0-update-command-in-_process
 - SetInputHandled is now a method of ViewPort: https://www.reddit.com/r/godot/comments/xn2tmg/has_something_changed_with_set_input_as_handled/
+- QuadMesh was merged into the PlaneMesh class ([pr](https://github.com/godotengine/godot-proposals/issues/4516)), and PlaneMesh.Orientation must be set to PlaneMesh.OrientationEnum.Z to face the Z axis, otherwise it will not display (C7 map lies on the XY plane)
