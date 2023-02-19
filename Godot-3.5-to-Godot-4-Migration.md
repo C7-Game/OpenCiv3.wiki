@@ -1,4 +1,4 @@
 - Textures no longer rendered with nearest filtering by default, causing lots of textures to render incorrectly in Godot 4. Fixed by selecting project -> project settings -> (rendering / textures / canvas textures / default texture filter) -> nearest
-- CanvasItem.Update is now CanvasItem.QueueRedraw: https://godotengine.org/qa/139959/godot-4-0-update-command-in-_process
+- CanvasItem.Update is now CanvasItem.QueueRedraw: [godot forum link](https://godotengine.org/qa/139959/godot-4-0-update-command-in-_process)
 - SetInputHandled is now a method of ViewPort: [reddit link](https://www.reddit.com/r/godot/comments/xn2tmg/has_something_changed_with_set_input_as_handled/)
 - QuadMesh was merged into the PlaneMesh class ([pr](https://github.com/godotengine/godot-proposals/issues/4516)), and PlaneMesh.Orientation must be set to PlaneMesh.OrientationEnum.Z to face the Z axis, otherwise it will not display (C7 map lies on the XY plane)
