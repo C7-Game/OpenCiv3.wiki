@@ -25,7 +25,7 @@
 * Reference: [Godot Tutorials - List of Video and Written Tutorials](https://old.reddit.com/r/godot/comments/an0iq5/godot_tutorials_list_of_video_and_written/)
 * Video: [GodotCon Online January 2021](https://youtu.be/bjuUtddnUok?si=IU8ADA7NoCrlgiDg)
 * Thread: [Godot guide for Unity developers](https://old.reddit.com/r/godot/comments/w0kavx/i_just_published_a_guide_for_unity_developers/)
-* Thread: [Quiver: Godot 4 indie platform](https://quiver.dev/) :c5influence:
+* Thread: [Quiver: Godot 4 indie platform](https://quiver.dev/)
 
 **Feature demos**
 * Source: [godot-awesome-splash](https://github.com/duongvituan/godot-awesome-splash)
@@ -50,7 +50,7 @@
 * Thread: [GDScriptify documentation tool](https://old.reddit.com/r/godot/comments/qvcbok/ive_just_released_gdscriptify_a_magical/)
 * Reference: [awesome-godot](https://github.com/Calinou/awesome-godot) (dated)
 
-## **Programming skills**
+## Programming skills
 
 **C#/.NET**
 * Videos: [C# Fundamentals for Absolute Beginners](https://docs.microsoft.com/en-us/shows/csharp-fundamentals-for-absolute-beginners/)
@@ -74,7 +74,7 @@
 * Article: [Vector Math for Game Dev Beginners](https://gamedev.net/tutorials/programming/math-and-physics/vector-maths-for-game-dev-beginners-r5442)
 * Thread: [Networking of a turn-based game](https://old.reddit.com/r/programming/comments/sjnw7g/networking_of_a_turnbased_game/)
 
-## **Development processes**
+## Development processes
 
 **Software Engineering**
 * Docs: [GitHub Docs](https://docs.github.com/en)
@@ -95,37 +95,38 @@
 * Ebook: [The Architecture of Open Source Applications](http://www.aosabook.org/en/index.html)
 * Article: [Can one person run an open source project alone?](https://stackoverflow.blog/2020/09/09/open-source-governance-benevolent-dictator-or-decision-by-committee/)
 
-## **Software architecture & design patterns**
+## Software architecture & design patterns
 
 **Game patterns**
-* Article: (https://www.gamedev.net/tutorials/_/technical/game-programming/how-to-design-the-data-structure-for-a-turn-based-game-r4164)[How to Design the Data Structure for a Turn Based Game]
-* Article: (https://www.gamedeveloper.com/programming/writing-a-game-engine-from-scratch---part-1-messaging)[Writing a Game Engine from Scratch - Part 1: Messaging]
-* Article: (https://gamedev.stackexchange.com/questions/29982/whats-a-way-to-implement-a-flexible-buff-debuff-system)[What's a way to implement a flexible buff/debuff system?]
-* Article: (https://www.gamedeveloper.com/business/extending-behavior-trees)[Extending Behavior Trees (AI)]
-* Ebook: (http://gameprogrammingpatterns.com/contents.html)[Game Programming Patterns]
-* Videos: (https://www.youtube.com/watch?v=V75hgcsCGOM&list=PLB5_EOMkLx_VOmnIytx37lFMiajPHppmj)[Game Programming Patterns]
+* Article: [How to Design the Data Structure for a Turn Based Game](https://www.gamedev.net/tutorials/_/technical/game-programming/how-to-design-the-data-structure-for-a-turn-based-game-r4164)
+* Article: [Writing a Game Engine from Scratch - Part 1: Messaging](https://www.gamedeveloper.com/programming/writing-a-game-engine-from-scratch---part-1-messaging)
+* Article: [What's a way to implement a flexible buff/debuff system?](https://gamedev.stackexchange.com/questions/29982/whats-a-way-to-implement-a-flexible-buff-debuff-system)
+* Article: [Extending Behavior Trees (AI)](https://www.gamedeveloper.com/business/extending-behavior-trees)
+* Ebook: [Game Programming Patterns](http://gameprogrammingpatterns.com/contents.html)
+* Videos: [Game Programming Patterns](https://www.youtube.com/watch?v=V75hgcsCGOM&list=PLB5_EOMkLx_VOmnIytx37lFMiajPHppmj)
 
 **.NET architecture**
-* Reference: (https://dotnet.microsoft.com/en-us/learn/dotnet/architecture-guides)[.NET Architecture Guides]
-* Docs: (https://learn.microsoft.com/en-us/dotnet/core/extensions/logging?tabs=command-line)[Logging in C# and .NET]
-* Docs: (https://learn.microsoft.com/en-us/dotnet/framework/mef/)[Managed Extensibility Framework]
-* Book: (https://www.manning.com/books/dependency-injection-in-dot-net)[Dependency Injection in .NET]
-* Source: (https://github.com/mission202/Stringly.Typed)[Stringly.Typed]
-* Source: (https://github.com/jbogard/MediatR)[MediatR]
+* Reference: [.NET Architecture Guides](https://dotnet.microsoft.com/en-us/learn/dotnet/architecture-guides)
+* Docs: [Logging in C# and .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/logging?tabs=command-line)
+* Docs: [Managed Extensibility Framework](https://learn.microsoft.com/en-us/dotnet/framework/mef/)
+* Book: [Dependency Injection in .NET](https://www.manning.com/books/dependency-injection-in-dot-net)
+* Source: [Stringly.Typed](https://github.com/mission202/Stringly.Typed)
+* Source: [MediatR](https://github.com/jbogard/MediatR)
 
 **General architecture**
-* Reference: (https://github.com/donnemartin/system-design-primer)[System Design Primer]
-* Articles: (https://medium.com/@mammimia/clean-architecture-part-i-introduction-7a1b05ce3181)[Summary of Clean Architecture]
-* Docs: (https://refactoring.guru/design-patterns/catalog)[Refactoring Guru (OO design patterns)]
-* Articles: (https://academy.realm.io/posts/donn-felker-solid-part-1/)[S] (https://realm.io/news/donn-felker-solid-part-2/)[O] (https://realm.io/news/donn-felker-solid-part-3/)[L] (https://realm.io/news/donn-felker-solid-part-4/)[I] (https://realm.io/news/donn-felker-solid-part-5/)[D] Principles (OO)
-* Videos: (https://www.youtube.com/playlist?list=PLB5_EOMkLx_WjcjrsGUXq9wpTib3NCuqg)[SOLID Unity3D]
-* Reference: (https://github.com/mehdihadeli/awesome-software-architecture)[awesome-software-architecture]
-* Reference: (https://github.com/simskij/awesome-software-architecture)[awesome-software-architecture] (different list)
-* Reference: (https://github.com/heynickc/awesome-ddd)[Awesome Domain-Driven Design]
-* Videos: (https://www.youtube.com/playlist?list=PLQuwqoolg4aI6v1GvtRg3NgT0PBBHVqii)[Event Sourcery Full Course]
-* Thread: (https://old.reddit.com/r/programming/comments/wul10d/6_eventdriven_architecture_patterns_breakdown/)[6 Event-Driven Architecture Patterns]
+* Reference: [System Design Primer](https://github.com/donnemartin/system-design-primer)
+* Articles: [Summary of Clean Architecture](https://medium.com/@mammimia/clean-architecture-part-i-introduction-7a1b05ce3181)
+* Docs: [Refactoring Guru (OO design patterns)](https://refactoring.guru/design-patterns/catalog)
+* Articles: [S](https://academy.realm.io/posts/donn-felker-solid-part-1/) [O](https://realm.io/news/donn-felker-solid-part-2/) [L](https://realm.io/news/donn-felker-solid-part-3/) [I](https://realm.io/news/donn-felker-solid-part-4/) [D](https://realm.io/news/donn-felker-solid-part-5/) Principles (OO)
+* Videos: [SOLID Unity3D](https://www.youtube.com/playlist?list=PLB5_EOMkLx_WjcjrsGUXq9wpTib3NCuqg)
+* Reference: [awesome-software-architecture](https://github.com/mehdihadeli/awesome-software-architecture)
+* Reference: [awesome-software-architecture](https://github.com/simskij/awesome-software-architecture) (different list)
+* Reference: [Awesome Domain-Driven Design](https://github.com/heynickc/awesome-ddd)
+* Videos: [Event Sourcery Full Course](https://www.youtube.com/playlist?list=PLQuwqoolg4aI6v1GvtRg3NgT0PBBHVqii)
+* Thread: [6 Event-Driven Architecture Patterns](https://old.reddit.com/r/programming/comments/wul10d/6_eventdriven_architecture_patterns_breakdown/)
 
-## **Gamedev skills & resources** (not Godot specific)
+## Gamedev skills & resources
+**(not Godot specific)**
 
 **Game Design**
 * Videos: (https://www.gdcvault.com/free)[GDC Vault free sessions]
@@ -160,7 +161,7 @@
 * Reference: (https://gamefromscratch.com/guide-to-free-game-development-2016-edition/)[Guide To Free Game Development]
 * Tool: (https://app.scenario.com/)[Scenario] (AI asset generation)
 
-## **Game case studies & postmortems**
+## Game case studies & postmortems
 
 * Article: (https://explorminate.co/a-very-detailed-dive-on-master-of-orion-1s-ai/)[A Very Detailed Dive on Master of Orion 1’s AI]
 * Articles: (https://www.spacesector.com/blog/tag/project-space-sector/)[Interstellar Space: Genesis]
@@ -173,7 +174,7 @@
 * Thread: (https://www.reddit.com/r/4Xgaming/comments/wwqn8u/what_are_your_favorite_mechanics_in_4x_games_and/)[What are your favorite mechanics in 4X games?]
 * Thread: (https://www.reddit.com/r/4Xgaming/comments/z3gkge/how_would_you_solve_the_problem_of_colonization/)[How would you solve the problem of colonization cancer?]
 
-## **Civilization Miscellanea**
+## Civilization Miscellanea
 
 **Technical knowledge **
 * Docs: (http://modiki.civfanatics.com/index.php?title=Main_Page)[Civilization Modding Wiki]
@@ -202,7 +203,7 @@
 * Thread: (https://old.reddit.com/r/AskHistorians/comments/sd0f30/in_pc_games_like_civilization_technology_is/)[In games like Civilization... should technology need to be "maintained"?]
 * Thread: (https://old.reddit.com/r/4Xgaming/comments/1aes01s/in_your_opinion_what_would_the_mythical_civ/)[In your opinion what would the mythical Civ killer look like?]
 
-## **Other Civ-related projects**
+## Other Civ-related projects
 
 **Civ3 prior work**
 * (https://forums.civfanatics.com/forums/independent-civ-development.441/)[IndieCiv subforum] and (https://github.com/jimmyh77/IndieCiv)[source]
@@ -227,7 +228,7 @@
 * (https://github.com/seanjparker/civ-2d)[civ-2d]
 * (https://github.com/AlexMulkerrin/PocketCiv)[PocketCiv]
 
-## **Other open-source projects**
+## Other open-source projects
 
 **Godot**
 * (https://github.com/AaronWizard/LegendsOfMajesticSteel)[LegendsOfMajesticSteel]
@@ -255,7 +256,7 @@
 * [JRPG](https://github.com/seanlazaro/JRPG)
 * [Shape Of Things That Were](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere)
 
-## **Related Communities**
+## Related Communities
 
 **Discord**
 * [Civ3 Single Player](https://discord.gg/HxeQ9nNuPf)
