@@ -53,49 +53,47 @@
 ## **Programming skills**
 
 **C#/.NET**
-Videos: (https://docs.microsoft.com/en-us/shows/csharp-fundamentals-for-absolute-beginners/)[C# Fundamentals for Absolute Beginners]
-Videos: (https://www.youtube.com/watch?v=SO-DN9Tthks&list=PLhGL9p3BWHwtHPWX8g7yJFQvICdNhFQV7)[HTL Leonding C# Course 2020-21]
-Course: (https://www.codecademy.com/catalog/language/c-sharp)[Codecademy C#]
-Course: (https://github.com/csinn/CSharp-From-Zero-To-Hero)[CSharp-From-Zero-To-Hero]
-Docs: (https://docs.microsoft.com/en-us/dotnet/csharp/)[Microsoft C# Documentation index]
-Docs: (https://docs.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/?redirectedfrom=MSDN)[Microsoft C# Tutorials]
-Docs: (https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/)[Microsoft C# Programming Guide]
-Courses: (https://docs.microsoft.com/en-us/learn/browse/?products=dotnet)[Microsoft Learn .NET modules]
-Article: (http://radar.oreilly.com/2015/07/building-c-objects-dynamically.html)[Building C# Objects Dynamically (ExpandoObject)]
-Articles/Book: (https://csharpindepth.com/)[C# in Depth]
-Thread: (https://old.reddit.com/r/dotnet/comments/112xodd/psa_tasks_and_awaitasync_in_net/)[Tasks and Await/Async in .NET]
-Tutorials: (http://scottlilly.com/learn-c-by-building-a-simple-rpg-index/)[Learn C# by Building a Simple RPG]
-Reference: (https://github.com/quozd/awesome-dotnet)[awesome-dotnet]
-Reference: (https://github.com/thangchung/awesome-dotnet-core)[awesome-dotnet-core]
-Reference: (https://github.com/bharatdwarkani/awesome-dotnet-core-applications)[awesome-dotnet-core-applications]
+* Videos: [C# Fundamentals for Absolute Beginners](https://docs.microsoft.com/en-us/shows/csharp-fundamentals-for-absolute-beginners/)
+* Videos: [HTL Leonding C# Course 2020-21](https://www.youtube.com/watch?v=SO-DN9Tthks&list=PLhGL9p3BWHwtHPWX8g7yJFQvICdNhFQV7)
+* Course: [Codecademy C#](https://www.codecademy.com/catalog/language/c-sharp)
+* Course: [CSharp-From-Zero-To-Hero](https://github.com/csinn/CSharp-From-Zero-To-Hero)
+* Docs: [Microsoft C# Documentation index](https://docs.microsoft.com/en-us/dotnet/csharp/)
+* Docs: [Microsoft C# Tutorials](https://docs.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/?redirectedfrom=MSDN)
+* Docs: [Microsoft C# Programming Guide](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/)
+* Courses: [Microsoft Learn .NET modules](https://docs.microsoft.com/en-us/learn/browse/?products=dotnet)
+* Article: [Building C# Objects Dynamically (ExpandoObject)](http://radar.oreilly.com/2015/07/building-c-objects-dynamically.html)
+* Articles/Book: [C# in Depth](https://csharpindepth.com/)
+* Thread: [Tasks and Await/Async in .NET](https://old.reddit.com/r/dotnet/comments/112xodd/psa_tasks_and_awaitasync_in_net/)
+* Tutorials: [Learn C# by Building a Simple RPG](http://scottlilly.com/learn-c-by-building-a-simple-rpg-index/)
+* Reference: [awesome-dotnet](https://github.com/quozd/awesome-dotnet)
+* Reference: [awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core)
+* Reference: [awesome-dotnet-core-applications](https://github.com/bharatdwarkani/awesome-dotnet-core-applications)
 
 **Game programming**
-Articles: (http://www-cs-students.stanford.edu/~amitp/gameprog.html)[Amit's Game Programming Information]
-Article: (https://gamedev.net/tutorials/programming/math-and-physics/vector-maths-for-game-dev-beginners-r5442)[Vector Math for Game Dev Beginners]
-Thread: (https://old.reddit.com/r/programming/comments/sjnw7g/networking_of_a_turnbased_game/)[Networking of a turn-based game]
+* Articles: [Amit's Game Programming Information](http://www-cs-students.stanford.edu/~amitp/gameprog.html)
+* Article: [Vector Math for Game Dev Beginners](https://gamedev.net/tutorials/programming/math-and-physics/vector-maths-for-game-dev-beginners-r5442)
+* Thread: [Networking of a turn-based game](https://old.reddit.com/r/programming/comments/sjnw7g/networking_of_a_turnbased_game/)
 
 ## **Development processes**
 
 **Software Engineering**
-Docs: (https://docs.github.com/en)[GitHub Docs]
-Article: (https://stackoverflow.blog/2020/04/06/a-practical-guide-to-writing-technical-specs/)[A practical guide to writing technical specs]
-Videos: (https://www.youtube.com/playlist?list=PLmmYSbUCWJ4x1GO839azG_BBw8rkh-zOj)[Clean Code : Uncle Bob : all lessons]
-Reference: (https://github.com/iluwatar/programming-principles)[programming-principles]
-Video: (https://www.youtube.com/watch?v=nPNA8ZfDjKM)[Using Git Like a Pro: Master-Only Workflow, Branching Strategies, and Hacks] and (https://realm.io/news/360andev-savvas-dalkitsis-using-git-like-a-pro/)[transcript/notes]
+* Docs: [GitHub Docs](https://docs.github.com/en)
+* Article: [A practical guide to writing technical specs](https://stackoverflow.blog/2020/04/06/a-practical-guide-to-writing-technical-specs/)
+* Videos: [Clean Code : Uncle Bob : all lessons](https://www.youtube.com/playlist?list=PLmmYSbUCWJ4x1GO839azG_BBw8rkh-zOj)
+* Reference: [programming-principles](https://github.com/iluwatar/programming-principles)
+* Video: [Using Git Like a Pro: Master-Only Workflow, Branching Strategies, and Hacks](https://www.youtube.com/watch?v=nPNA8ZfDjKM) and [transcript/notes](https://realm.io/news/360andev-savvas-dalkitsis-using-git-like-a-pro/)
 
 **Agile**
-Article: (http://blog.teamtreehouse.com/when-is-a-user-story-done-acceptance-criteria-definition-done)[When is a User Story “Done?”— Acceptance Criteria and the Definition of “Done”]
-Article: (https://www.atlassian.com/blog/agile/product-managers-guide-release-planning)[A product manager’s guide to release planning]
-Article: (https://www.atlassian.com/blog/2016/02/why-git-for-continuous-delivery)[Super-powered continuous delivery with Git]
-Article: (https://realm.io/news/cmdu-jorge-ortiz-tdd4masses/)[Test Driven Development (TDD) for the Masses]
-
-**Distributed teams**
+* Article: [When is a User Story “Done?”— Acceptance Criteria and the Definition of “Done”](http://blog.teamtreehouse.com/when-is-a-user-story-done-acceptance-criteria-definition-done)
+* Article: [A product manager’s guide to release planning](https://www.atlassian.com/blog/agile/product-managers-guide-release-planning)
+* Article: [Super-powered continuous delivery with Git](https://www.atlassian.com/blog/2016/02/why-git-for-continuous-delivery)
+* Article: [Test Driven Development (TDD) for the Masses](https://realm.io/news/cmdu-jorge-ortiz-tdd4masses/)
 
 **Open source**
-Articles: (https://opensource.guide/)[Open Source Guides]
-Ebook: (http://producingoss.com/en/index.html)[Producing Open Source Software]
-Ebook: (http://www.aosabook.org/en/index.html)[The Architecture of Open Source Applications]
-Article: (https://stackoverflow.blog/2020/09/09/open-source-governance-benevolent-dictator-or-decision-by-committee/)[Can one person run an open source project alone?]
+* Articles: [Open Source Guides](https://opensource.guide/)
+* Ebook: [Producing Open Source Software](http://producingoss.com/en/index.html)
+* Ebook: [The Architecture of Open Source Applications](http://www.aosabook.org/en/index.html)
+* Article: [Can one person run an open source project alone?](https://stackoverflow.blog/2020/09/09/open-source-governance-benevolent-dictator-or-decision-by-committee/)
 
 ## **Software architecture & design patterns**
 
