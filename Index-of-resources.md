@@ -129,60 +129,60 @@
 **(not Godot specific)**
 
 **Game Design**
-* Videos: (https://www.gdcvault.com/free)[GDC Vault free sessions]
-* Video: (https://www.youtube.com/watch?v=4w6LohQ0-wk)[Overcoming analysis paralysis through radical experiments]
-* Article: (https://www.gamedeveloper.com/design/ui-strategy-game-design-dos-and-don-ts)[Strategy Game UI Dos and Don'ts]
-* Article: (https://www.spacesector.com/blog/2012/12/how-to-tackle-build-micromanagement-tedium-in-4x-games/)[How to Tackle Build Micromanagement Tedium in 4X Games?]
-* Thread: (http://old.reddit.com/r/AskHistorians/comments/1inp7h/if_you_were_designing_a_game_like_civilization/)[If you were designing a game like Civilization, what game mechanic would you add?]
-* Docs: (https://gameaccessibilityguidelines.com/)[Game Accessibility Guidelines]
-* Reference: (https://old.reddit.com/r/gamedesign/comments/qtc177/youtube_channels_related_to_game_design/)[YouTube channels related to game design]
-* Ebook: (https://images.response.unity3d.com/Web/Unity/%7Bddb5d46a-9c8b-4b6e-84c6-afb0c14ec24f%7D_Unity-Top5Mistakes-Ebook-v3-Reduced.pdf)[Top 5 game derailing mistakes to avoid]
+* Videos: [GDC Vault free sessions](https://www.gdcvault.com/free)
+* Video: [Overcoming analysis paralysis through radical experiments](https://www.youtube.com/watch?v=4w6LohQ0-wk)
+* Article: [Strategy Game UI Dos and Don'ts](https://www.gamedeveloper.com/design/ui-strategy-game-design-dos-and-don-ts)
+* Article: [How to Tackle Build Micromanagement Tedium in 4X Games?](https://www.spacesector.com/blog/2012/12/how-to-tackle-build-micromanagement-tedium-in-4x-games/)
+* Thread: [If you were designing a game like Civilization, what game mechanic would you add?](http://old.reddit.com/r/AskHistorians/comments/1inp7h/if_you_were_designing_a_game_like_civilization/)
+* Docs: [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/)
+* Reference: [YouTube channels related to game design](https://old.reddit.com/r/gamedesign/comments/qtc177/youtube_channels_related_to_game_design/)
+* Ebook: [Top 5 game derailing mistakes to avoid](https://images.response.unity3d.com/Web/Unity/%7Bddb5d46a-9c8b-4b6e-84c6-afb0c14ec24f%7D_Unity-Top5Mistakes-Ebook-v3-Reduced.pdf)
 
 **Feature demos**
-* Articles: (https://undiscoveredworlds.blogspot.com/2019/01/what-is-undiscovered-worlds.html)[Undiscovered Worlds terrain generation]
-* Tutorials: (https://catlikecoding.com/unity/tutorials/)[C# and Shader Tutorials]
-* Tutorials: (https://catlikecoding.com/unity/tutorials/hex-map/)[Hex Map Tutorials]
-* Tutorial: (https://lexdev.net/tutorials/case_studies/civilization_fogofwar.html)[Civilization VI Fog of War]
-* Tutorial: (http://www.jgallant.com/procedurally-generating-wrapping-world-maps-in-unity-csharp-part-1/)[Procedurally Generating Wrapping World Maps in Unity C#]
-* Tutorial: (https://code.tutsplus.com/isometric-depth-sorting-for-moving-platforms--cms-30226t)[Isometric Depth Sorting]
-* Tutorial: (https://www.gamedeveloper.com/programming/promises-for-game-development)[Promises for Game Development]
-* Article: (https://www.gamedeveloper.com/design/rules-for-a-future-proof-2d-render-order)[Rules for a Future-Proof 2D Render Order]
-* Thread: (https://old.reddit.com/r/worldbuilding/comments/slbr8p/im_a_solodeveloper_working_on_a_rpg_with_fully/)[RPG with procedurally generated worlds]
-* Source: (https://aurelwu.github.io/)[HexMapLibrary]
-* Source: (https://github.com/SoapCode/UCompile)[UCompile Runtime C# script engine]
-* Videos: (https://www.youtube.com/playlist?list=PLFt_AvWsXl0eBW2EiBtl_sxmDtSgZBxB3)[Procedural Terrain Generation]
+* Articles: [Undiscovered Worlds terrain generation](https://undiscoveredworlds.blogspot.com/2019/01/what-is-undiscovered-worlds.html)
+* Tutorials: [C# and Shader Tutorials](https://catlikecoding.com/unity/tutorials/)
+* Tutorials: [Hex Map Tutorials](https://catlikecoding.com/unity/tutorials/hex-map/)
+* Tutorial: [Civilization VI Fog of War](https://lexdev.net/tutorials/case_studies/civilization_fogofwar.html)
+* Tutorial: [Procedurally Generating Wrapping World Maps in Unity C#](http://www.jgallant.com/procedurally-generating-wrapping-world-maps-in-unity-csharp-part-1/)
+* Tutorial: [Isometric Depth Sorting](https://code.tutsplus.com/isometric-depth-sorting-for-moving-platforms--cms-30226t)
+* Tutorial: [Promises for Game Development](https://www.gamedeveloper.com/programming/promises-for-game-development)
+* Article: [Rules for a Future-Proof 2D Render Order](https://www.gamedeveloper.com/design/rules-for-a-future-proof-2d-render-order)
+* Thread: [RPG with procedurally generated worlds](https://old.reddit.com/r/worldbuilding/comments/slbr8p/im_a_solodeveloper_working_on_a_rpg_with_fully/)
+* Source: [HexMapLibrary](https://aurelwu.github.io/)
+* Source: [UCompile Runtime C# script engine](https://github.com/SoapCode/UCompile)
+* Videos: [Procedural Terrain Generation](https://www.youtube.com/playlist?list=PLFt_AvWsXl0eBW2EiBtl_sxmDtSgZBxB3)
 
 **Resources**
-* Site: (https://gamedev.net/)[GameDev.net]
-* Source: (https://github.com/TeamSirenix/odin-serializer)[odin-serializer] :c5trade:
-* Audio: (https://www.youtube.com/playlist?list=PLVOn2BJxcLW82sbOzIiX1BTY2SbPcC67v)[Civ-themed music] (my list)
-* Reference: (https://github.com/sindresorhus/awesome#gaming)[Awesome gaming] (and other topics)
-* Reference: (https://docs.google.com/spreadsheets/d/1qzLPtRP12_rZFFBYmew9xwbJeM0x3lXevEpSBLKiprg/pubhtml?gid=197820037&single=true)[Complete List of GameFromScratch.com tutorials]
-* Reference: (https://gamefromscratch.com/guide-to-free-game-development-2016-edition/)[Guide To Free Game Development]
-* Tool: (https://app.scenario.com/)[Scenario] (AI asset generation)
+* Site: [GameDev.net](https://gamedev.net/)
+* Source: [odin-serializer](https://github.com/TeamSirenix/odin-serializer)
+* Audio: [Civ-themed music](https://www.youtube.com/playlist?list=PLVOn2BJxcLW82sbOzIiX1BTY2SbPcC67v) (my list)
+* Reference: [Awesome gaming](https://github.com/sindresorhus/awesome#gaming) (and other topics)
+* Reference: [Complete List of GameFromScratch.com tutorials](https://docs.google.com/spreadsheets/d/1qzLPtRP12_rZFFBYmew9xwbJeM0x3lXevEpSBLKiprg/pubhtml?gid=197820037&single=true)
+* Reference: [Guide To Free Game Development](https://gamefromscratch.com/guide-to-free-game-development-2016-edition/)
+* Tool: [Scenario](https://app.scenario.com/) (AI asset generation)
 
 ## Game case studies & postmortems
 
-* Article: (https://explorminate.co/a-very-detailed-dive-on-master-of-orion-1s-ai/)[A Very Detailed Dive on Master of Orion 1’s AI]
-* Articles: (https://www.spacesector.com/blog/tag/project-space-sector/)[Interstellar Space: Genesis]
-* Articles: (http://www.spacesector.com/blog/tag/making-a-space-4x-game/)[Making a space 4X game]
-* Articles: (http://www.squidi.net/three/)[Three Hundred Mechanics]
-* Article: (https://factorio.com/blog/post/fff-366)[The only way to go fast, is to go well (TDD from Factorio)]
-* Docs: (https://freeciv.fandom.com/wiki/Events_Tutorial)[Freeciv Events Tutorial] :c5trade:
-* Ebook: (https://medias.games2gether.com/universes/humankind/mods/HUMANKIND_Official_Modding_Guide.pdf)[official modding guide for Humankind]:c5trade:
-* Article: (https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-one)[Chopping Down the Tech Tree Part One] and (https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-two)[Part Two]
-* Thread: (https://www.reddit.com/r/4Xgaming/comments/wwqn8u/what_are_your_favorite_mechanics_in_4x_games_and/)[What are your favorite mechanics in 4X games?]
-* Thread: (https://www.reddit.com/r/4Xgaming/comments/z3gkge/how_would_you_solve_the_problem_of_colonization/)[How would you solve the problem of colonization cancer?]
+* Article: [A Very Detailed Dive on Master of Orion 1’s AI](https://explorminate.co/a-very-detailed-dive-on-master-of-orion-1s-ai/)
+* Articles: [Interstellar Space: Genesis](https://www.spacesector.com/blog/tag/project-space-sector/)
+* Articles: [Making a space 4X game](http://www.spacesector.com/blog/tag/making-a-space-4x-game/)
+* Articles: [Three Hundred Mechanics](http://www.squidi.net/three/)
+* Article: [The only way to go fast, is to go well (TDD from Factorio)](https://factorio.com/blog/post/fff-366)
+* Docs: [Freeciv Events Tutorial](https://freeciv.fandom.com/wiki/Events_Tutorial)
+* Ebook: [official modding guide for Humankind](https://medias.games2gether.com/universes/humankind/mods/HUMANKIND_Official_Modding_Guide.pdf)
+* Article: [Chopping Down the Tech Tree Part One](https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-one) and [Part Two](https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-two)
+* Thread: [What are your favorite mechanics in 4X games?](https://www.reddit.com/r/4Xgaming/comments/wwqn8u/what_are_your_favorite_mechanics_in_4x_games_and/)
+* Thread: [How would you solve the problem of colonization cancer?](https://www.reddit.com/r/4Xgaming/comments/z3gkge/how_would_you_solve_the_problem_of_colonization/)
 
 ## Civilization Miscellanea
 
 **Technical knowledge **
-* Docs: (http://modiki.civfanatics.com/index.php?title=Main_Page)[Civilization Modding Wiki]
-* Thread: (https://forums.civfanatics.com/threads/an-intro-to-an-encyclopedia-of-modding.675210/)[Encyclopedia of Modding]
-* Thread: (https://forums.civfanatics.com/threads/da-rules-explained.210035/)[Da Rules (editor settings explained)]
-* Thread: (https://forums.civfanatics.com/threads/fubar-editor-documentation.188315/)[FUBAR Editor Documentation]
-* Thread: (https://forums.civfanatics.com/threads/amb-format-analysis.675489/)[AMB Format Analysis]
-* Thread: (https://forums.civfanatics.com/threads/the-civilization-iii-save-format.48270/)[The Civilization III Save Format]
+* Docs: [Civilization Modding Wiki](http://modiki.civfanatics.com/index.php?title=Main_Page)
+* Thread: [Encyclopedia of Modding](https://forums.civfanatics.com/threads/an-intro-to-an-encyclopedia-of-modding.675210/)
+* Thread: [Da Rules (editor settings explained)](https://forums.civfanatics.com/threads/da-rules-explained.210035/)
+* Thread: [FUBAR Editor Documentation](https://forums.civfanatics.com/threads/fubar-editor-documentation.188315/)
+* Thread: [AMB Format Analysis](https://forums.civfanatics.com/threads/amb-format-analysis.675489/)
+* Thread: [The Civilization III Save Format](https://forums.civfanatics.com/threads/the-civilization-iii-save-format.48270/)
 
 **Analysis & lore**
 * Audio: (https://devgameclub.libsyn.com/dgc-ep-201-bonus-interview-with-soren-johnson)[DevGameClub podcast interview with Soren Johnson]
