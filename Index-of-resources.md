@@ -176,7 +176,7 @@
 
 ## Civilization Miscellanea
 
-**Technical knowledge **
+**Technical knowledge**
 * Docs: [Civilization Modding Wiki](http://modiki.civfanatics.com/index.php?title=Main_Page)
 * Thread: [Encyclopedia of Modding](https://forums.civfanatics.com/threads/an-intro-to-an-encyclopedia-of-modding.675210/)
 * Thread: [Da Rules (editor settings explained)](https://forums.civfanatics.com/threads/da-rules-explained.210035/)
@@ -185,65 +185,66 @@
 * Thread: [The Civilization III Save Format](https://forums.civfanatics.com/threads/the-civilization-iii-save-format.48270/)
 
 **Analysis & lore**
-* Audio: (https://devgameclub.libsyn.com/dgc-ep-201-bonus-interview-with-soren-johnson)[DevGameClub podcast interview with Soren Johnson]
-* Video: (https://forums.civfanatics.com/threads/report-of-soren-johnson-lead-designer-civ-3-and-4-about-the-ai.674918/)[Soren on AI]
-* Video: (https://youtu.be/MtzCLd93SyU)[Sid Meier's Psychology of Game Design]
-* Video: (https://youtu.be/PHFSuDCBFWw)[Soren Johnson: Theme Is Not Meaning]
-* Video: (https://youtu.be/y7AV3tNYd5g)[Play Early, Play Often: Prototyping Civilization 4]
-* Video: (https://youtu.be/lhFjdePH-9k)[Soren Johnson and FilthyRobot discuss Old World]
-* Video: (https://www.youtube.com/watch?v=NU69ew7dsmE&list=PLVOn2BJxcLW-3H_NXyiZfNpSOdP2ROeZN&index=25)[A Civilization 3 Retrospective]
-* Thread: (http://forums.civfanatics.com/showthread.php?t=550221&goto=newpost)[Procedurally Generated History: paper by Rhye & Soren Johnson]
-* Article: (https://www.pcgamer.com/soren-johnson-says-civ-3s-bargaining-table-was-a-big-mistake/)[Soren on diplomacy]
-* Article: (https://forums.civfanatics.com/threads/what-soren-johnson-has-been-up-to.667590/#post-16029762)[Soren on developing Civ (Civ4 manual)]
-* Article: (https://www.gamedeveloper.com/design/the-history-of-civilization)[The History of Civilization]
-* Article: (https://www.ign.com/articles/civilizations-past-and-future-as-told-by-its-lead-designers)[Civilization's past and future as told by its lead designers]
-* Article: (https://www.gamedeveloper.com/design/designing-i-civilization-vi-i-s-distinctive-districts-system)[Designing Civilization VI 's distinctive districts system]
-* Article: (https://www.gamedeveloper.com/design/city-management-mayhem-and-sid-meier-s-wisdom-making-i-civilization-vi-i-)[City management, mayhem and Sid Meier's wisdom: Making Civilization VI]
-* Thread: (https://old.reddit.com/r/AskHistorians/comments/zx5j1m/what_are_some_conceptual_blindspots_of_the/)[What are some conceptual blindspots of the Civilization series of video games?]
-* Thread: (https://old.reddit.com/r/AskHistorians/comments/sd0f30/in_pc_games_like_civilization_technology_is/)[In games like Civilization... should technology need to be "maintained"?]
-* Thread: (https://old.reddit.com/r/4Xgaming/comments/1aes01s/in_your_opinion_what_would_the_mythical_civ/)[In your opinion what would the mythical Civ killer look like?]
+* Audio: [DevGameClub podcast interview with Soren Johnson](https://devgameclub.libsyn.com/dgc-ep-201-bonus-interview-with-soren-johnson)
+* Video: [Soren on AI](https://forums.civfanatics.com/threads/report-of-soren-johnson-lead-designer-civ-3-and-4-about-the-ai.674918/)
+* Video: [Sid Meier's Psychology of Game Design](https://youtu.be/MtzCLd93SyU)
+* Video: [Soren Johnson: Theme Is Not Meaning](https://youtu.be/PHFSuDCBFWw)
+* Video: [Play Early, Play Often: Prototyping Civilization 4](https://youtu.be/y7AV3tNYd5g)
+* Video: [Soren Johnson and FilthyRobot discuss Old World](https://youtu.be/lhFjdePH-9k)
+* Video: [A Civilization 3 Retrospective](https://www.youtube.com/watch?v=NU69ew7dsmE&list=PLVOn2BJxcLW-3H_NXyiZfNpSOdP2ROeZN&index=25)
+* Thread: [Procedurally Generated History: paper by Rhye & Soren Johnson](http://forums.civfanatics.com/showthread.php?t=550221&goto=newpost)
+* Article: [Soren on diplomacy](https://www.pcgamer.com/soren-johnson-says-civ-3s-bargaining-table-was-a-big-mistake/)
+* Article: [Soren on developing Civ (Civ4 manual)](https://forums.civfanatics.com/threads/what-soren-johnson-has-been-up-to.667590/#post-16029762)
+* Article: [The History of Civilization](https://www.gamedeveloper.com/design/the-history-of-civilization)
+* Article: [Civilization's past and future as told by its lead designers](https://www.ign.com/articles/civilizations-past-and-future-as-told-by-its-lead-designers)
+* Article: [Designing Civilization VI 's distinctive districts system](https://www.gamedeveloper.com/design/designing-i-civilization-vi-i-s-distinctive-districts-system)
+* Article: [City management, mayhem and Sid Meier's wisdom: Making Civilization VI](https://www.gamedeveloper.com/design/city-management-mayhem-and-sid-meier-s-wisdom-making-i-civilization-vi-i-)
+* Thread: [What are some conceptual blindspots of the Civilization series of video games?](https://old.reddit.com/r/AskHistorians/comments/zx5j1m/what_are_some_conceptual_blindspots_of_the/)
+* Thread: [In games like Civilization... should technology need to be "maintained"?](https://old.reddit.com/r/AskHistorians/comments/sd0f30/in_pc_games_like_civilization_technology_is/)
+* Thread: [In your opinion what would the mythical Civ killer look like?](https://old.reddit.com/r/4Xgaming/comments/1aes01s/in_your_opinion_what_would_the_mythical_civ/)
 
 ## Other Civ-related projects
 
 **Civ3 prior work**
-* (https://forums.civfanatics.com/forums/independent-civ-development.441/)[IndieCiv subforum] and (https://github.com/jimmyh77/IndieCiv)[source]
-* (https://github.com/Antal1987/C3CPatchFramework)[C3CPatchFramework]
-* (https://github.com/JimOfLeisure/c3sat)[Civ3 Show-And-Tell]
-* (https://github.com/lucienmaloney/civ3mapreplay)[Civ 3 Enhanced Map Replays]
+* [IndieCiv subforum](https://forums.civfanatics.com/forums/independent-civ-development.441/) and [source](https://github.com/jimmyh77/IndieCiv)
+* [C3X](https://github.com/maxpetul/C3X)
+* [C3CPatchFramework](https://github.com/Antal1987/C3CPatchFramework)
+* [Civ3 Show-And-Tell](https://github.com/JimOfLeisure/c3sat)
+* [Civ 3 Enhanced Map Replays](https://github.com/lucienmaloney/civ3mapreplay)
 
 **Other Civ**
-* (http://freeciv.org/)[FreeCiv website] and (https://github.com/freeciv/freeciv)[source]
-* (https://github.com/zielmicha/freeciv-android)[freeciv-android]
-* (https://gaborauth.itch.io/pop-e)[Power of Planets] and (https://source.iotguru.cloud/svn/gacivs/)[client source]
-* (https://forums.civfanatics.com/threads/the-test-of-time-patch-project.517282/)[Civ2 TOTPP]
-* (https://forums.civfanatics.com/threads/making-a-clone-of-civ-ii.649543)[Civ II Clone thread]
-* (http://modiki.civfanatics.com/index.php?title=Civ4_SDK)[Modiki: Civ4 SDK]
-* (https://github.com/civctp2/civctp2/)[Call to Power 2 source] and (https://github.com/ptitSeb/ctp2)[Linux port]
-* (http://c-evo.org/)[C-Evo]
-* (https://github.com/SWY1985/CivOne)[CivOne]
-* (https://statebuilder.com/)[Statebuilder]
-* (https://github.com/quill18/MostlyCivilizedHexEngine)[MostlyCivilizedHexEngine]
-* (https://github.com/yairm210/Unciv)[Unciv - FOSS Civ V for Android+Desktop]
-* (https://github.com/TheMaximum/MaximumCiv)[MaximumCiv]
-* (https://github.com/seanjparker/civ-2d)[civ-2d]
-* (https://github.com/AlexMulkerrin/PocketCiv)[PocketCiv]
+* [FreeCiv website](http://freeciv.org/) and [source](https://github.com/freeciv/freeciv)
+* [freeciv-android](https://github.com/zielmicha/freeciv-android)
+* [Power of Planets](https://gaborauth.itch.io/pop-e) and [client source](https://source.iotguru.cloud/svn/gacivs/)
+* [Civ2 TOTPP](https://forums.civfanatics.com/threads/the-test-of-time-patch-project.517282/)
+* [Civ II Clone thread](https://forums.civfanatics.com/threads/making-a-clone-of-civ-ii.649543)
+* [Modiki: Civ4 SDK](http://modiki.civfanatics.com/index.php?title=Civ4_SDK)
+* [Call to Power 2 source](https://github.com/civctp2/civctp2/) and [Linux port](https://github.com/ptitSeb/ctp2)
+* [C-Evo](http://c-evo.org/)
+* [CivOne](https://github.com/SWY1985/CivOne)
+* [Statebuilder](https://statebuilder.com/)
+* [MostlyCivilizedHexEngine](https://github.com/quill18/MostlyCivilizedHexEngine)
+* [Unciv - FOSS Civ V for Android+Desktop](https://github.com/yairm210/Unciv)
+* [MaximumCiv](https://github.com/TheMaximum/MaximumCiv)
+* [civ-2d](https://github.com/seanjparker/civ-2d)
+* [PocketCiv](https://github.com/AlexMulkerrin/PocketCiv)
 
 ## Other open-source projects
 
 **Godot**
-* (https://github.com/AaronWizard/LegendsOfMajesticSteel)[LegendsOfMajesticSteel]
-* (https://old.reddit.com/r/godot/comments/qv2nr1/whiteboard_software_v101_released_made_with_godot/)[Whiteboard Software]
-* (https://old.reddit.com/r/godot/comments/qrk905/mad_productivity_002_released_bucketloads_of/)[Mad Productivity]
+* [LegendsOfMajesticSteel](https://github.com/AaronWizard/LegendsOfMajesticSteel)
+* [Whiteboard Software](https://old.reddit.com/r/godot/comments/qv2nr1/whiteboard_software_v101_released_made_with_godot/)
+* [Mad Productivity](https://old.reddit.com/r/godot/comments/qrk905/mad_productivity_002_released_bucketloads_of/)
 
 **4X**
-* (https://github.com/OpenSAGE/OpenSAGE)[OpenSAGE]
-* (https://github.com/McShooterz/OpenSpace4x)[OpenSpace4x]
-* (https://github.com/ekolis/stars-nova)[stars-nova]
-* (https://github.com/OpenXcom/OpenXcom)[OpenXcom]
-* (https://github.com/wesnoth/wesnoth)[Wesnoth]
-* (https://sourceforge.net/projects/momime/files/)[Master of Magic Java Rewrite]
-* (https://github.com/vcmi/vcmi)[VCMI Project (HOMMIII engine)]
-* (https://github.com/tuomount/Open-Realms-of-Stars)[Open Realm of Stars]
+* [OpenSAGE](https://github.com/OpenSAGE/OpenSAGE)
+* [OpenSpace4x](https://github.com/McShooterz/OpenSpace4x)
+* [stars-nova](https://github.com/ekolis/stars-nova)
+* [OpenXcom](https://github.com/OpenXcom/OpenXcom)
+* [Wesnoth](https://github.com/wesnoth/wesnoth)
+* [Master of Magic Java Rewrite](https://sourceforge.net/projects/momime/files/)
+* [VCMI Project (HOMMIII engine)](https://github.com/vcmi/vcmi)
+* [Open Realm of Stars](https://github.com/tuomount/Open-Realms-of-Stars)
 
 **Other games**
 * [Open Source Game Clones](http://osgameclones.com)
