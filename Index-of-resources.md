@@ -1,8 +1,8 @@
 This page is a catch-all index of resources that may be useful to C7 developers, whether technical material, relevant discussion, or similar source code. Please add, remove, or highlight as warranted.
 
-**Bold** links indicate recommended reading
+**[!]** indicates recommended reading
 
-[!] indicates code/instructions specific to Unity or other engine, but the concepts are applicable
+**\*** indicates code/instructions specific to Unity or other engine, but the concepts are applicable
 
 ## Compiled information
 * [Summary table of alternatives](https://docs.google.com/spreadsheets/d/1HcWVv7AhfRHWaxwW6ATGz8MokiOdonJ1Z1jwg_xrH2Q/edit?usp=sharing)
@@ -109,7 +109,7 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Article: [What's a way to implement a flexible buff/debuff system?](https://gamedev.stackexchange.com/questions/29982/whats-a-way-to-implement-a-flexible-buff-debuff-system)
 * Article: [Extending Behavior Trees (AI)](https://www.gamedeveloper.com/business/extending-behavior-trees)
 * Ebook: [Game Programming Patterns](http://gameprogrammingpatterns.com/contents.html)
-* Videos: [Game Programming Patterns](https://www.youtube.com/watch?v=V75hgcsCGOM&list=PLB5_EOMkLx_VOmnIytx37lFMiajPHppmj) [!]
+* Videos: [Game Programming Patterns](https://www.youtube.com/watch?v=V75hgcsCGOM&list=PLB5_EOMkLx_VOmnIytx37lFMiajPHppmj) **\***
 
 **.NET architecture**
 * Reference: [.NET Architecture Guides](https://dotnet.microsoft.com/en-us/learn/dotnet/architecture-guides)
@@ -124,7 +124,7 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Articles: [Summary of Clean Architecture](https://medium.com/@mammimia/clean-architecture-part-i-introduction-7a1b05ce3181)
 * Docs: [Refactoring Guru (OO design patterns)](https://refactoring.guru/design-patterns/catalog)
 * Articles: [S](https://academy.realm.io/posts/donn-felker-solid-part-1/) [O](https://realm.io/news/donn-felker-solid-part-2/) [L](https://realm.io/news/donn-felker-solid-part-3/) [I](https://realm.io/news/donn-felker-solid-part-4/) [D](https://realm.io/news/donn-felker-solid-part-5/) Principles (OO)
-* Videos: [SOLID Unity3D](https://www.youtube.com/playlist?list=PLB5_EOMkLx_WjcjrsGUXq9wpTib3NCuqg) [!]
+* Videos: [SOLID Unity3D](https://www.youtube.com/playlist?list=PLB5_EOMkLx_WjcjrsGUXq9wpTib3NCuqg) **\***
 * Reference: [awesome-software-architecture](https://github.com/mehdihadeli/awesome-software-architecture)
 * Reference: [awesome-software-architecture](https://github.com/simskij/awesome-software-architecture) (different list)
 * Reference: [Awesome Domain-Driven Design](https://github.com/heynickc/awesome-ddd)
@@ -146,23 +146,23 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 
 **Feature demos**
 * Articles: [Undiscovered Worlds terrain generation](https://undiscoveredworlds.blogspot.com/2019/01/what-is-undiscovered-worlds.html)
-* Videos: [Mostly Civilized: A Hex-Based 4x Game Engine for Unity](https://www.youtube.com/playlist?list=PLbghT7MmckI7JHf0pdEQ8fbPb-LoDXEno) [!]
-* Tutorials: [C# and Shader Tutorials](https://catlikecoding.com/unity/tutorials/) [!]
-* Tutorials: [Hex Map Tutorials](https://catlikecoding.com/unity/tutorials/hex-map/) [!]
-* Tutorial: [Civilization VI Fog of War](https://lexdev.net/tutorials/case_studies/civilization_fogofwar.html) [!]
-* Tutorial: [Procedurally Generating Wrapping World Maps in Unity C#](http://www.jgallant.com/procedurally-generating-wrapping-world-maps-in-unity-csharp-part-1/) [!]
-* Tutorial: [Isometric Depth Sorting](https://code.tutsplus.com/isometric-depth-sorting-for-moving-platforms--cms-30226t) [!]
-* Tutorial: [Promises for Game Development](https://www.gamedeveloper.com/programming/promises-for-game-development) [!]
+* Videos: [Mostly Civilized: A Hex-Based 4x Game Engine for Unity](https://www.youtube.com/playlist?list=PLbghT7MmckI7JHf0pdEQ8fbPb-LoDXEno) **\***
+* Tutorials: [C# and Shader Tutorials](https://catlikecoding.com/unity/tutorials/) **\***
+* Tutorials: [Hex Map Tutorials](https://catlikecoding.com/unity/tutorials/hex-map/) **\***
+* Tutorial: [Civilization VI Fog of War](https://lexdev.net/tutorials/case_studies/civilization_fogofwar.html) **\***
+* Tutorial: [Procedurally Generating Wrapping World Maps in Unity C#](http://www.jgallant.com/procedurally-generating-wrapping-world-maps-in-unity-csharp-part-1/) **\***
+* Tutorial: [Isometric Depth Sorting](https://code.tutsplus.com/isometric-depth-sorting-for-moving-platforms--cms-30226t) **\***
+* Tutorial: [Promises for Game Development](https://www.gamedeveloper.com/programming/promises-for-game-development) **\***
 * Article: [Rules for a Future-Proof 2D Render Order](https://www.gamedeveloper.com/design/rules-for-a-future-proof-2d-render-order)
-* Tutorial: [Isometric Depth Sorting](https://code.tutsplus.com/isometric-depth-sorting-for-moving-platforms--cms-30226t) [!]
+* Tutorial: [Isometric Depth Sorting](https://code.tutsplus.com/isometric-depth-sorting-for-moving-platforms--cms-30226t) **\***
 * Thread: [RPG with procedurally generated worlds](https://old.reddit.com/r/worldbuilding/comments/slbr8p/im_a_solodeveloper_working_on_a_rpg_with_fully/)
-* Source: [HexMapLibrary](https://aurelwu.github.io/) [!]
-* Source: [UCompile Runtime C# script engine](https://github.com/SoapCode/UCompile) [!]
-* Videos: [Procedural Terrain Generation](https://www.youtube.com/playlist?list=PLFt_AvWsXl0eBW2EiBtl_sxmDtSgZBxB3) [!]
+* Source: [HexMapLibrary](https://aurelwu.github.io/) **\***
+* Source: [UCompile Runtime C# script engine](https://github.com/SoapCode/UCompile) **\***
+* Videos: [Procedural Terrain Generation](https://www.youtube.com/playlist?list=PLFt_AvWsXl0eBW2EiBtl_sxmDtSgZBxB3) **\***
 
 **Resources**
 * Site: [GameDev.net](https://gamedev.net/)
-* Source: [odin-serializer](https://github.com/TeamSirenix/odin-serializer) [!]
+* Source: [odin-serializer](https://github.com/TeamSirenix/odin-serializer) **\***
 * Audio: [Civ-themed music](https://www.youtube.com/playlist?list=PLVOn2BJxcLW82sbOzIiX1BTY2SbPcC67v) (my list)
 * Reference: [Awesome gaming](https://github.com/sindresorhus/awesome#gaming) (and other topics)
 * Reference: [Complete List of GameFromScratch.com tutorials](https://docs.google.com/spreadsheets/d/1qzLPtRP12_rZFFBYmew9xwbJeM0x3lXevEpSBLKiprg/pubhtml?gid=197820037&single=true)
@@ -175,9 +175,9 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Articles: [Interstellar Space: Genesis](https://www.spacesector.com/blog/tag/project-space-sector/)
 * Articles: [Making a space 4X game](http://www.spacesector.com/blog/tag/making-a-space-4x-game/)
 * Articles: [Three Hundred Mechanics](http://www.squidi.net/three/)
-* Article: [The only way to go fast, is to go well (TDD from Factorio)](https://factorio.com/blog/post/fff-366)
-* Docs: [Freeciv Events Tutorial](https://freeciv.fandom.com/wiki/Events_Tutorial) [!]
-* Ebook: [official modding guide for Humankind](https://medias.games2gether.com/universes/humankind/mods/HUMANKIND_Official_Modding_Guide.pdf) [!]
+* Article: [The only way to go fast, is to go well (Factorio)](https://factorio.com/blog/post/fff-366) **[!]**
+* Docs: [Freeciv Events Tutorial](https://freeciv.fandom.com/wiki/Events_Tutorial) **\*** **[!]**
+* Ebook: [official modding guide for Humankind](https://medias.games2gether.com/universes/humankind/mods/HUMANKIND_Official_Modding_Guide.pdf) **\***
 * Article: [Chopping Down the Tech Tree Part One](https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-one) and [Part Two](https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-two)
 * Thread: [What are your favorite mechanics in 4X games?](https://www.reddit.com/r/4Xgaming/comments/wwqn8u/what_are_your_favorite_mechanics_in_4x_games_and/)
 * Thread: [How would you solve the problem of colonization cancer?](https://www.reddit.com/r/4Xgaming/comments/z3gkge/how_would_you_solve_the_problem_of_colonization/)
