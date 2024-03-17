@@ -104,7 +104,6 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 ## Software architecture & design patterns
 
 **Game patterns**
-* Article: [How to Design the Data Structure for a Turn Based Game](https://www.gamedev.net/tutorials/_/technical/game-programming/how-to-design-the-data-structure-for-a-turn-based-game-r4164)
 * Article: [Writing a Game Engine from Scratch - Part 1: Messaging](https://www.gamedeveloper.com/programming/writing-a-game-engine-from-scratch---part-1-messaging)
 * Article: [What's a way to implement a flexible buff/debuff system?](https://gamedev.stackexchange.com/questions/29982/whats-a-way-to-implement-a-flexible-buff-debuff-system)
 * Article: [Extending Behavior Trees (AI)](https://www.gamedeveloper.com/business/extending-behavior-trees)
