@@ -14,9 +14,9 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 **(be aware of pre-4.0 resources)**
 
 **Engine**
-* Docs: [Official docs](https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html)
+* Docs: [Official docs](https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html) **[!]**
 * Site: [Official forum](https://forum.godotengine.org/)
-* Docs: [Godot Best Practices](https://docs.godotengine.org/en/stable/tutorials/best_practices/index.html)
+* Docs: [Godot Best Practices](https://docs.godotengine.org/en/stable/tutorials/best_practices/index.html) **[!]**
 * Docs: [Godot C# Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_style_guide.html)
 * Docs: [Godot GDScript Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)
 * Docs: [Project Organization](https://docs.godotengine.org/en/stable/tutorials/best_practices/project_organization.html)
@@ -76,7 +76,7 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Reference: [awesome-dotnet-core-applications](https://github.com/bharatdwarkani/awesome-dotnet-core-applications)
 
 **Game programming**
-* Articles: [Amit's Game Programming Information](http://www-cs-students.stanford.edu/~amitp/gameprog.html)
+* Articles: [Amit's Game Programming Information](http://www-cs-students.stanford.edu/~amitp/gameprog.html) (similar to this list) **[!]**
 * Article: [Vector Math for Game Dev Beginners](https://gamedev.net/tutorials/programming/math-and-physics/vector-maths-for-game-dev-beginners-r5442)
 * Thread: [Networking of a turn-based game](https://old.reddit.com/r/programming/comments/sjnw7g/networking_of_a_turnbased_game/)
 
@@ -107,7 +107,7 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Article: [Writing a Game Engine from Scratch - Part 1: Messaging](https://www.gamedeveloper.com/programming/writing-a-game-engine-from-scratch---part-1-messaging)
 * Article: [What's a way to implement a flexible buff/debuff system?](https://gamedev.stackexchange.com/questions/29982/whats-a-way-to-implement-a-flexible-buff-debuff-system)
 * Article: [Extending Behavior Trees (AI)](https://www.gamedeveloper.com/business/extending-behavior-trees)
-* Ebook: [Game Programming Patterns](http://gameprogrammingpatterns.com/contents.html)
+* Ebook: [Game Programming Patterns](http://gameprogrammingpatterns.com/contents.html) **[!]**
 * Videos: [Game Programming Patterns](https://www.youtube.com/watch?v=V75hgcsCGOM&list=PLB5_EOMkLx_VOmnIytx37lFMiajPHppmj) **\***
 
 **.NET architecture**
