@@ -190,6 +190,8 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Thread: [FUBAR Editor Documentation](https://forums.civfanatics.com/threads/fubar-editor-documentation.188315/)
 * Thread: [AMB Format Analysis](https://forums.civfanatics.com/threads/amb-format-analysis.675489/)
 * Thread: [The Civilization III Save Format](https://forums.civfanatics.com/threads/the-civilization-iii-save-format.48270/)
+* Thread: [Palace improvement triggers](https://forums.civfanatics.com/threads/buttercups-guide-to-palace-building-for-civilisation-3-complete.552024/)
+* Thread: [AI respawn rules](https://forums.civfanatics.com/threads/how-does-restart-work.25149/#post-333740)
 
 **Analysis & lore**
 * Audio: [DevGameClub podcast interview with Soren Johnson](https://devgameclub.libsyn.com/dgc-ep-201-bonus-interview-with-soren-johnson)
