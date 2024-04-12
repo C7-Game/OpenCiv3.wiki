@@ -94,6 +94,10 @@ You may run into an error: `[MSB4236] The SDK 'Microsoft.NET.Sdk' specified coul
 
 We believe the solution to this is in the "Build, Execution, Deployment" -> "Toolset and Build" section of the Rider settings, but need to do some comparisons of working and non-working installs to have any certainty of how to fix it.
 
+_Godot 4 Debugging_
+
+For some reason, when using Godot 4, launching in debug mode does not auto-attach to the debugger (tested with the latest Rider 2024 and Godot plugin, as of April 11, 2024).  You can still debug via Run -> Attach to Process, and selecting the "Godot 4.1.1 x64 (C7 DEBUG)" or similar entry; your breakpoints will then be triggered and debugging will work as expected
+
 ## Visual Studio 2019 Community Edition (No Longer Supported)
 
 **We no longer support VS 2019 as of May 2022.  The files required to debug from VS2019 caused project cross-platform compilation problems due to relying on the old C# project structure and the Windows-only .NET 4.7 framework.  We expect there to eventually be proper Godot support in Visual Studio 2022, which will fix this problem, but for now you should use VSCode or Rider.**
