@@ -80,6 +80,8 @@ Once you have Rider and DotTrace installed, open C7.sln, which lives in the C7 f
 
 Then, set your Run/Debug configurations to be equivalent to the following, making sure the paths are correct locally.  These will likely default to the correct values:
 
+**Note: This is for Godot 3.5.  For Godot 4, it is the same configuration, but a ".NET Executable" configuration type, rather than "Start and Debug".  For the Runtime on Godot 4, ".NET/.NET Core" works as expected**
+
 ![image](https://user-images.githubusercontent.com/5287977/159544448-9863a7ba-a22c-4a10-b4ea-ad8fc9d4528f.png)
 
 You can optionally rename the "Player" configuration, but it is the one you will want to launch.  You should now be able to debug C7 from Rider.
@@ -93,10 +95,6 @@ If Rider fails to load the projects, you most likely forgot to install .NET 6.0.
 You may run into an error: `[MSB4236] The SDK 'Microsoft.NET.Sdk' specified could not be found. D:\Development\Civ Related Projects\Prototype\C7Engine\C7Engine.csproj at (0:0)` when you open C7.sln in Rider.
 
 We believe the solution to this is in the "Build, Execution, Deployment" -> "Toolset and Build" section of the Rider settings, but need to do some comparisons of working and non-working installs to have any certainty of how to fix it.
-
-_Godot 4 Debugging_
-
-For some reason, when using Godot 4, launching in debug mode does not auto-attach to the debugger (tested with the latest Rider 2024 and Godot plugin, as of April 11, 2024).  You can still debug via Run -> Attach to Process, and selecting the "Godot 4.1.1 x64 (C7 DEBUG)" or similar entry; your breakpoints will then be triggered and debugging will work as expected
 
 ## Visual Studio 2019 Community Edition (No Longer Supported)
 
