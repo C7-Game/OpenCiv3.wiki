@@ -170,47 +170,50 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 
 ## Game case studies & postmortems
 
-* Article: [A Very Detailed Dive on Master of Orion 1’s AI](https://explorminate.co/a-very-detailed-dive-on-master-of-orion-1s-ai/)
-* Articles: [Interstellar Space: Genesis](https://www.spacesector.com/blog/tag/project-space-sector/)
-* Articles: [Making a space 4X game](http://www.spacesector.com/blog/tag/making-a-space-4x-game/)
-* Articles: [Three Hundred Mechanics](http://www.squidi.net/three/)
-* Article: [The only way to go fast, is to go well (Factorio)](https://factorio.com/blog/post/fff-366) **[!]**
-* Docs: [Freeciv Events Tutorial](https://freeciv.fandom.com/wiki/Events_Tutorial) **\*** **[!]**
-* Ebook: [official modding guide for Humankind](https://medias.games2gether.com/universes/humankind/mods/HUMANKIND_Official_Modding_Guide.pdf) **\***
-* Article: [Chopping Down the Tech Tree Part One](https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-one) and [Part Two](https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-two)
-* Thread: [What are your favorite mechanics in 4X games?](https://www.reddit.com/r/4Xgaming/comments/wwqn8u/what_are_your_favorite_mechanics_in_4x_games_and/)
-* Thread: [How would you solve the problem of colonization cancer?](https://www.reddit.com/r/4Xgaming/comments/z3gkge/how_would_you_solve_the_problem_of_colonization/)
+* Article: [A Very Detailed Dive on Master of Orion 1’s AI](https://explorminate.co/a-very-detailed-dive-on-master-of-orion-1s-ai/) [Explorminate]
+* Articles: [Interstellar Space: Genesis](https://www.spacesector.com/blog/tag/project-space-sector/) [SpaceSector]
+* Articles: [Making a space 4X game](http://www.spacesector.com/blog/tag/making-a-space-4x-game/) [SpaceSector]
+* Articles: [Three Hundred Mechanics](http://www.squidi.net/three/) [Squidi]
+* Article: [The only way to go fast, is to go well (Factorio)](https://factorio.com/blog/post/fff-366) **[!]** [Factorio]
+* Docs: [Freeciv Events Tutorial](https://freeciv.fandom.com/wiki/Events_Tutorial) **\*** **[!]** [FreeCiv Fandom]
+* Ebook: [official modding guide for Humankind](https://medias.games2gether.com/universes/humankind/mods/HUMANKIND_Official_Modding_Guide.pdf) **\*** [Games2Gether]
+* Article: [Chopping Down the Tech Tree Part One](https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-one) and [Part Two](https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-two) [Gamasutra]
+* Thread: [What are your favorite mechanics in 4X games?](https://www.reddit.com/r/4Xgaming/comments/wwqn8u/what_are_your_favorite_mechanics_in_4x_games_and/) [Reddit]
+* Thread: [How would you solve the problem of colonization cancer?](https://www.reddit.com/r/4Xgaming/comments/z3gkge/how_would_you_solve_the_problem_of_colonization/) [Reddit]
 
 ## Civilization Miscellanea
 
 **Technical knowledge**
+
+On CivFanatics unless otherwise noted
 * Docs: [Civilization Modding Wiki](http://modiki.civfanatics.com/index.php?title=Main_Page)
 * Thread: [Encyclopedia of Modding](https://forums.civfanatics.com/threads/an-intro-to-an-encyclopedia-of-modding.675210/)
 * Thread: [Da Rules (editor settings explained)](https://forums.civfanatics.com/threads/da-rules-explained.210035/)
 * Thread: [FUBAR Editor Documentation](https://forums.civfanatics.com/threads/fubar-editor-documentation.188315/)
 * Thread: [AMB Format Analysis](https://forums.civfanatics.com/threads/amb-format-analysis.675489/)
+* Thread: [Civilization III BIX/BIQ file format](https://apolyton.net/forum/civilization-series/civilization-iii/122361-civilization-iii-bix-biq-file-format) [Apolyton]
 * Thread: [The Civilization III Save Format](https://forums.civfanatics.com/threads/the-civilization-iii-save-format.48270/)
 * Thread: [Palace improvement triggers](https://forums.civfanatics.com/threads/buttercups-guide-to-palace-building-for-civilisation-3-complete.552024/)
 * Thread: [AI respawn rules](https://forums.civfanatics.com/threads/how-does-restart-work.25149/#post-333740)
 
 **Analysis & lore**
-* Audio: [DevGameClub podcast interview with Soren Johnson](https://devgameclub.libsyn.com/dgc-ep-201-bonus-interview-with-soren-johnson)
-* Video: [Soren on AI](https://forums.civfanatics.com/threads/report-of-soren-johnson-lead-designer-civ-3-and-4-about-the-ai.674918/)
-* Video: [Sid Meier's Psychology of Game Design](https://youtu.be/MtzCLd93SyU)
-* Video: [Soren Johnson: Theme Is Not Meaning](https://youtu.be/PHFSuDCBFWw)
-* Video: [Play Early, Play Often: Prototyping Civilization 4](https://youtu.be/y7AV3tNYd5g)
-* Video: [Soren Johnson and FilthyRobot discuss Old World](https://youtu.be/lhFjdePH-9k)
-* Video: [A Civilization 3 Retrospective](https://www.youtube.com/watch?v=NU69ew7dsmE&list=PLVOn2BJxcLW-3H_NXyiZfNpSOdP2ROeZN&index=25)
-* Thread: [Procedurally Generated History: paper by Rhye & Soren Johnson](http://forums.civfanatics.com/showthread.php?t=550221&goto=newpost)
-* Article: [Soren on diplomacy](https://www.pcgamer.com/soren-johnson-says-civ-3s-bargaining-table-was-a-big-mistake/)
-* Article: [Soren on developing Civ (Civ4 manual)](https://forums.civfanatics.com/threads/what-soren-johnson-has-been-up-to.667590/#post-16029762)
-* Article: [The History of Civilization](https://www.gamedeveloper.com/design/the-history-of-civilization)
-* Article: [Civilization's past and future as told by its lead designers](https://www.ign.com/articles/civilizations-past-and-future-as-told-by-its-lead-designers)
-* Article: [Designing Civilization VI 's distinctive districts system](https://www.gamedeveloper.com/design/designing-i-civilization-vi-i-s-distinctive-districts-system)
-* Article: [City management, mayhem and Sid Meier's wisdom: Making Civilization VI](https://www.gamedeveloper.com/design/city-management-mayhem-and-sid-meier-s-wisdom-making-i-civilization-vi-i-)
-* Thread: [What are some conceptual blindspots of the Civilization series of video games?](https://old.reddit.com/r/AskHistorians/comments/zx5j1m/what_are_some_conceptual_blindspots_of_the/)
-* Thread: [In games like Civilization... should technology need to be "maintained"?](https://old.reddit.com/r/AskHistorians/comments/sd0f30/in_pc_games_like_civilization_technology_is/)
-* Thread: [In your opinion what would the mythical Civ killer look like?](https://old.reddit.com/r/4Xgaming/comments/1aes01s/in_your_opinion_what_would_the_mythical_civ/)
+* Audio: [DevGameClub podcast interview with Soren Johnson](https://devgameclub.libsyn.com/dgc-ep-201-bonus-interview-with-soren-johnson) [DevGameClub]
+* Video: [Soren on AI](https://forums.civfanatics.com/threads/report-of-soren-johnson-lead-designer-civ-3-and-4-about-the-ai.674918/) [CivFanatics]
+* Video: [Sid Meier's Psychology of Game Design](https://youtu.be/MtzCLd93SyU) [YouTube]
+* Video: [Soren Johnson: Theme Is Not Meaning](https://youtu.be/PHFSuDCBFWw) [YouTube]
+* Video: [Play Early, Play Often: Prototyping Civilization 4](https://youtu.be/y7AV3tNYd5g) [YouTube]
+* Video: [Soren Johnson and FilthyRobot discuss Old World](https://youtu.be/lhFjdePH-9k) [YouTube]
+* Video: [A Civilization 3 Retrospective](https://www.youtube.com/watch?v=NU69ew7dsmE&list=PLVOn2BJxcLW-3H_NXyiZfNpSOdP2ROeZN&index=25) [YouTube]
+* Thread: [Procedurally Generated History: paper by Rhye & Soren Johnson](http://forums.civfanatics.com/showthread.php?t=550221&goto=newpost) [CivFanatics]
+* Article: [Soren on diplomacy](https://www.pcgamer.com/soren-johnson-says-civ-3s-bargaining-table-was-a-big-mistake/) [PCGamer]
+* Article: [Soren on developing Civ (Civ4 manual)](https://forums.civfanatics.com/threads/what-soren-johnson-has-been-up-to.667590/#post-16029762) [CivFanatics]
+* Article: [The History of Civilization](https://www.gamedeveloper.com/design/the-history-of-civilization) [Gamasutra]
+* Article: [Civilization's past and future as told by its lead designers](https://www.ign.com/articles/civilizations-past-and-future-as-told-by-its-lead-designers) [IGN]
+* Article: [Designing Civilization VI 's distinctive districts system](https://www.gamedeveloper.com/design/designing-i-civilization-vi-i-s-distinctive-districts-system) [Gamasutra]
+* Article: [City management, mayhem and Sid Meier's wisdom: Making Civilization VI](https://www.gamedeveloper.com/design/city-management-mayhem-and-sid-meier-s-wisdom-making-i-civilization-vi-i-) [Gamasutra]
+* Thread: [What are some conceptual blindspots of the Civilization series of video games?](https://old.reddit.com/r/AskHistorians/comments/zx5j1m/what_are_some_conceptual_blindspots_of_the/) [Old Reddit]
+* Thread: [In games like Civilization... should technology need to be "maintained"?](https://old.reddit.com/r/AskHistorians/comments/sd0f30/in_pc_games_like_civilization_technology_is/) [Old Reddit]
+* Thread: [In your opinion what would the mythical Civ killer look like?](https://old.reddit.com/r/4Xgaming/comments/1aes01s/in_your_opinion_what_would_the_mythical_civ/) [Old Reddit]
 
 ## Other Civ-related projects
 
