@@ -185,16 +185,21 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 
 **Technical knowledge**
 
-On CivFanatics unless otherwise noted
+See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki/Civ3-Feature-Documentation)
 * Docs: [Civilization Modding Wiki](http://modiki.civfanatics.com/index.php?title=Main_Page)
+* Docs: [Civ3 Game Mechanics](https://www.civfanatics.com/civ3/strategy/game-mechanics/)
 * Thread: [Encyclopedia of Modding](https://forums.civfanatics.com/threads/an-intro-to-an-encyclopedia-of-modding.675210/)
 * Thread: [Da Rules (editor settings explained)](https://forums.civfanatics.com/threads/da-rules-explained.210035/)
 * Thread: [FUBAR Editor Documentation](https://forums.civfanatics.com/threads/fubar-editor-documentation.188315/)
 * Thread: [AMB Format Analysis](https://forums.civfanatics.com/threads/amb-format-analysis.675489/)
-* Thread: [Civilization III BIX/BIQ file format](https://apolyton.net/forum/civilization-series/civilization-iii/122361-civilization-iii-bix-biq-file-format) [Apolyton]
+* Thread: [Civilization III BIX/BIQ file format](https://apolyton.net/forum/civilization-series/civilization-iii/122361-civilization-iii-bix-biq-file-format)
 * Thread: [The Civilization III Save Format](https://forums.civfanatics.com/threads/the-civilization-iii-save-format.48270/)
+* Thread: [Cumulative wonder and improvement effects](https://forums.civfanatics.com/threads/modded-wonders-imps-not-cumulative.122757/#post-2888569)
 * Thread: [Palace improvement triggers](https://forums.civfanatics.com/threads/buttercups-guide-to-palace-building-for-civilisation-3-complete.552024/)
 * Thread: [AI respawn rules](https://forums.civfanatics.com/threads/how-does-restart-work.25149/#post-333740)
+* Thread: [ZOC calculation](https://forums.civfanatics.com/threads/zones-of-control.682034/#post-16409607)
+* Thread: [Probabilities of goody huts](https://forums.civfanatics.com/threads/probabilities-of-goody-huts-c3c.93244/)
+* Reference: [Civ3 CombatCalc2](http://andjo.free.fr/civ/CombatCalc2.htm)
 
 **Analysis & lore**
 * Audio: [DevGameClub podcast interview with Soren Johnson](https://devgameclub.libsyn.com/dgc-ep-201-bonus-interview-with-soren-johnson) [DevGameClub]
