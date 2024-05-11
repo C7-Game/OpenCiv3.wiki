@@ -23,6 +23,9 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Docs: [Project Settings](https://docs.godotengine.org/en/stable/classes/class_projectsettings.html)
 * Docs: [Your First 2D Game](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html)
 * Docs: [Godot Beginner's Guide](https://github.com/br-n518/Godot-Beginners-Guide) (unofficial)
+* Article: [Godot 4.0 feature summary](https://godotengine.org/article/godot-4-0-sets-sail/)
+* Article: [What's New in C# for Godot 4.0](https://godotengine.org/article/whats-new-in-csharp-for-godot-4-0/)
+* Articles: [Multiplayer in Godot 4.0 Part 1](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-1/), [Part 2](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-2), [Part 3](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-3), [Part 4](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-4/), [Part 4.5](https://godotengine.org/article/multiplayer-in-godot-4-0-scene-replication/)
 * Tutorials: [GDQuest Godot Tutorials](https://www.gdquest.com/tutorial/godot/)
 * Course: [Learn GDScript From Zero](https://gdquest.github.io/learn-gdscript/)
 * Video: [Learn the GODOT Game Engine in 50 Minutes](https://www.youtube.com/watch?v=QftpPI5iYrY)
@@ -144,6 +147,8 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Reference: [Awesome Domain-Driven Design](https://github.com/heynickc/awesome-ddd)
 * Videos: [Event Sourcery Full Course](https://www.youtube.com/playlist?list=PLQuwqoolg4aI6v1GvtRg3NgT0PBBHVqii)
 * Thread: [6 Event-Driven Architecture Patterns](https://old.reddit.com/r/programming/comments/wul10d/6_eventdriven_architecture_patterns_breakdown/)
+* Article: [Event Sourcing](https://www.martinfowler.com/eaaDev/EventSourcing.html)
+* Article: [Event Collaboration](https://martinfowler.com/eaaDev/EventCollaboration.html)
 
 ## Gamedev skills & resources
 **(not Godot specific)**
@@ -185,6 +190,7 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 **Libraries & tools**
 * Source: [odin-serializer](https://github.com/TeamSirenix/odin-serializer) **\***
 * Source: [LGTM JavaScript object validation](https://github.com/square/lgtm)
+* Tutorial: [Validating Data with JSON-Schema Part 1](https://code.tutsplus.com/tutorials/validating-data-with-json-schema-part-1--cms-25343) and [Part 2](http://code.tutsplus.com/tutorials/validating-data-with-json-schema-part-2--cms-25640)
 * Tool: [Scenario](https://app.scenario.com/) (AI asset generation)
 
 ## Game case studies & postmortems
