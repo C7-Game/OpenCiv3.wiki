@@ -40,8 +40,10 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Thread: [How to save and load the game using resources](https://old.reddit.com/r/godot/comments/vjjm2f/this_opensource_demo_shows_you_how_to_save_and/)
 * Thread: [Godot 4 video tutorial on RPG inventory system](https://old.reddit.com/r/godot/comments/11qy678/just_released_a_huge_godot_4_video_tutorial_on/)
 * Thread: [Custom nodes/systems that I used to finish my game](https://old.reddit.com/r/godot/comments/1027zid/custom_nodessystems_that_i_used_to_finish_my_game/)
+* Source: [GDQuest Demos](https://github.com/gdquest-demos)
+* Source: [GDScript hex grid](https://github.com/romlok/godot-gdhexgrid)
 
-**Projects**
+**Sample Projects**
 * Videos: [Godot Mobile RPG](https://www.youtube.com/watch?v=f6RiWi32oO0&list=PL9FzW-m48fn1JgK_mavg7ym6nvchF9Yjb)
 * Videos: [Tower Defense in Godot](https://www.youtube.com/watch?v=wFdpCGbrVXI&list=PLZ-54sd-DMAJltIzTtZ6ZhC-9hkqYXyp6)
 * Videos: [Godot Action RPG Series](https://www.youtube.com/watch?v=mAbG8Oi-SvQ&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a)
@@ -49,12 +51,20 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Videos: [Make Your First 2D Game with Godot](https://www.youtube.com/playlist?list=PLhqJJNjsQ7KH_z21S_XeXD3Ht3WnSqW97)
 * Videos: [Dedicated Multiplayer Server](https://youtube.com/playlist?list=PLZ-54sd-DMAKU8Neo5KsVmq8KtoDkfi4s)
 * Source: [Godot Open RPG](https://github.com/gdquest-demos/godot-open-rpg)
-* Source: [Godot Logger](https://github.com/KOBUGE-Games/godot-logger)
-* Thread: [Modot, a C# mod loader](https://old.reddit.com/r/godot/comments/w60irn/introducting_modot_a_c_mod_loader_for_godot/)
-* Thread: [Plugin to link C# events in the Inspector](https://old.reddit.com/r/godot/comments/qlmpyw/ever_wished_you_could_link_c_events_in_the/)
 * Thread: [Zelda-inspired inventory system & UI](https://old.reddit.com/r/godot/comments/ue0kqd/now_opensource_dynamic_inventory_system_ui_for/)
-* Thread: [GDScriptify documentation tool](https://old.reddit.com/r/godot/comments/qvcbok/ive_just_released_gdscriptify_a_magical/)
 * Reference: [awesome-godot](https://github.com/Calinou/awesome-godot) (dated)
+
+**Components**
+* Source: [Common scripts for Godot](https://github.com/Fractural/FracturalCommons)
+* Source: [Lua support for Godot](https://github.com/perbone/luascript)
+* Source: [Godot logging util](https://github.com/ivanskodje-godotengine/godot-logging-util)
+* Source: [Godot logger](https://github.com/KOBUGE-Games/godot-logger)
+* Thread: [Modot, a C# mod loader](https://old.reddit.com/r/godot/comments/w60irn/introducting_modot_a_c_mod_loader_for_godot/)
+* Thread: [GDScriptify documentation tool](https://old.reddit.com/r/godot/comments/qvcbok/ive_just_released_gdscriptify_a_magical/)
+* Thread: [Plugin to link C# events in the Inspector](https://old.reddit.com/r/godot/comments/qlmpyw/ever_wished_you_could_link_c_events_in_the/)
+* Source: [GodotSteam](https://github.com/GodotSteam/GodotSteam)
+* Source: [GodotGOG](https://github.com/pixelriot/GodotGoG)
+* Source: [FBugReporter](https://github.com/Flone-dnb/FBugReporter)
 
 ## Programming skills
 
@@ -88,6 +98,8 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Videos: [Clean Code : Uncle Bob : all lessons](https://www.youtube.com/playlist?list=PLmmYSbUCWJ4x1GO839azG_BBw8rkh-zOj)
 * Reference: [programming-principles](https://github.com/iluwatar/programming-principles)
 * Video: [Using Git Like a Pro: Master-Only Workflow, Branching Strategies, and Hacks](https://www.youtube.com/watch?v=nPNA8ZfDjKM) and [transcript/notes](https://realm.io/news/360andev-savvas-dalkitsis-using-git-like-a-pro/)
+* Reference: [Backend Best Practices](https://github.com/futurice/backend-best-practices)
+* Reference: [Programming Principles & Patterns](https://github.com/iluwatar/programming-principles)
 
 **Agile**
 * Article: [When is a User Story “Done?”— Acceptance Criteria and the Definition of “Done”](http://blog.teamtreehouse.com/when-is-a-user-story-done-acceptance-criteria-definition-done)
@@ -117,11 +129,14 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Book: [Dependency Injection in .NET](https://www.manning.com/books/dependency-injection-in-dot-net)
 * Source: [Stringly.Typed](https://github.com/mission202/Stringly.Typed)
 * Source: [MediatR](https://github.com/jbogard/MediatR)
+* Source: [.NET Community Toolkit](https://github.com/CommunityToolkit/dotnet)
+* Source: [C# Design Patterns Library](https://github.com/nemanjarogic/DesignPatternsLibrary)
 
 **General architecture**
 * Reference: [System Design Primer](https://github.com/donnemartin/system-design-primer)
 * Articles: [Summary of Clean Architecture](https://medium.com/@mammimia/clean-architecture-part-i-introduction-7a1b05ce3181)
 * Docs: [Refactoring Guru (OO design patterns)](https://refactoring.guru/design-patterns/catalog)
+* Reference: [Software Architecture books](https://github.com/mhadidg/software-architecture-books)
 * Articles: [S](https://academy.realm.io/posts/donn-felker-solid-part-1/) [O](https://realm.io/news/donn-felker-solid-part-2/) [L](https://realm.io/news/donn-felker-solid-part-3/) [I](https://realm.io/news/donn-felker-solid-part-4/) [D](https://realm.io/news/donn-felker-solid-part-5/) Principles (OO)
 * Videos: [SOLID Unity3D](https://www.youtube.com/playlist?list=PLB5_EOMkLx_WjcjrsGUXq9wpTib3NCuqg) **\***
 * Reference: [awesome-software-architecture](https://github.com/mehdihadeli/awesome-software-architecture)
@@ -161,11 +176,15 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 
 **Resources**
 * Site: [GameDev.net](https://gamedev.net/)
-* Source: [odin-serializer](https://github.com/TeamSirenix/odin-serializer) **\***
 * Audio: [Civ-themed music](https://www.youtube.com/playlist?list=PLVOn2BJxcLW82sbOzIiX1BTY2SbPcC67v) (my list)
 * Reference: [Awesome gaming](https://github.com/sindresorhus/awesome#gaming) (and other topics)
 * Reference: [Complete List of GameFromScratch.com tutorials](https://docs.google.com/spreadsheets/d/1qzLPtRP12_rZFFBYmew9xwbJeM0x3lXevEpSBLKiprg/pubhtml?gid=197820037&single=true)
 * Reference: [Guide To Free Game Development](https://gamefromscratch.com/guide-to-free-game-development-2016-edition/)
+* Source: [Big List of Naughty Strings](https://github.com/minimaxir/big-list-of-naughty-strings) (input validation reference)
+
+**Libraries & tools**
+* Source: [odin-serializer](https://github.com/TeamSirenix/odin-serializer) **\***
+* Source: [LGTM JavaScript object validation](https://github.com/square/lgtm)
 * Tool: [Scenario](https://app.scenario.com/) (AI asset generation)
 
 ## Game case studies & postmortems
@@ -239,6 +258,8 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * [Call to Power 2 source](https://github.com/civctp2/civctp2/) and [Linux port](https://github.com/ptitSeb/ctp2)
 * [C-Evo](http://c-evo.org/)
 * [CivOne](https://github.com/SWY1985/CivOne)
+* [civ-clone](https://github.com/civ-clone/civ-clone)
+* [glsmac](https://github.com/afwbkbc/glsmac)
 * [Statebuilder](https://statebuilder.com/)
 * [Unciv - FOSS Civ V for Android+Desktop](https://github.com/yairm210/Unciv)
 * [MaximumCiv](https://github.com/TheMaximum/MaximumCiv)
@@ -251,8 +272,11 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * [LegendsOfMajesticSteel](https://github.com/AaronWizard/LegendsOfMajesticSteel)
 * [Whiteboard Software](https://old.reddit.com/r/godot/comments/qv2nr1/whiteboard_software_v101_released_made_with_godot/)
 * [Mad Productivity](https://old.reddit.com/r/godot/comments/qrk905/mad_productivity_002_released_bucketloads_of/)
+* [World Maker](https://github.com/mayank-prasoon/world-maker)
+* [Godot version manager](https://github.com/eumario/godot-manager)
 
 **4X**
+* [Remnants of the Precursors](https://github.com/rayfowler/rotp-public) (MoO remake)
 * [OpenSAGE](https://github.com/OpenSAGE/OpenSAGE)
 * [OpenSpace4x](https://github.com/McShooterz/OpenSpace4x)
 * [stars-nova](https://github.com/ekolis/stars-nova)
@@ -261,6 +285,8 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * [Master of Magic Java Rewrite](https://sourceforge.net/projects/momime/files/)
 * [VCMI Project (HOMMIII engine)](https://github.com/vcmi/vcmi)
 * [Open Realm of Stars](https://github.com/tuomount/Open-Realms-of-Stars)
+* [Star Ruler 2](https://github.com/BlindMindStudios/StarRuler2-Source)
+* [Stardrive](https://github.com/castroev/StardriveBlackBox-verRadicalElements-)
 
 **Other games**
 * [Open Source Game Clones](http://osgameclones.com)
@@ -272,6 +298,7 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * [SOSCSRPG](https://github.com/SOSCSRPG/SOSCSRPG)
 * [JRPG](https://github.com/seanlazaro/JRPG)
 * [Shape Of Things That Were](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere)
+* [minetest](https://github.com/minetest/minetest_game) (for Lua & mod design)
 
 ## Related Communities
 
