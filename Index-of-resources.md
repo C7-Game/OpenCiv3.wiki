@@ -19,12 +19,13 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Docs: [Godot Best Practices](https://docs.godotengine.org/en/stable/tutorials/best_practices/index.html) **[!]**
 * Docs: [Godot C# Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_style_guide.html)
 * Docs: [Godot GDScript Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)
+* Docs: [GDScript-C# API differences](https://docs.godotengine.org/en/latest/tutorials/scripting/c_sharp/c_sharp_differences.html) (useful for translating examples)
 * Docs: [Project Organization](https://docs.godotengine.org/en/stable/tutorials/best_practices/project_organization.html)
 * Docs: [Project Settings](https://docs.godotengine.org/en/stable/classes/class_projectsettings.html)
 * Docs: [Your First 2D Game](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html)
 * Docs: [Godot Beginner's Guide](https://github.com/br-n518/Godot-Beginners-Guide) (unofficial)
-* Article: [Godot 4.0 feature summary](https://godotengine.org/article/godot-4-0-sets-sail/)
-* Article: [What's New in C# for Godot 4.0](https://godotengine.org/article/whats-new-in-csharp-for-godot-4-0/)
+* Article: [Godot 4.0 feature summary](https://godotengine.org/article/godot-4-0-sets-sail/) **[!]**
+* Article: [What's New in C# for Godot 4.0](https://godotengine.org/article/whats-new-in-csharp-for-godot-4-0/) **[!]**
 * Articles: [Multiplayer in Godot 4.0 Part 1](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-1/), [Part 2](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-2), [Part 3](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-3), [Part 4](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-4/), [Part 4.5](https://godotengine.org/article/multiplayer-in-godot-4-0-scene-replication/)
 * Tutorials: [GDQuest Godot Tutorials](https://www.gdquest.com/tutorial/godot/)
 * Course: [Learn GDScript From Zero](https://gdquest.github.io/learn-gdscript/)
@@ -261,6 +262,7 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * [Civ2 TOTPP](https://forums.civfanatics.com/threads/the-test-of-time-patch-project.517282/)
 * [Civ II Clone thread](https://forums.civfanatics.com/threads/making-a-clone-of-civ-ii.649543)
 * [Modiki: Civ4 SDK](http://modiki.civfanatics.com/index.php?title=Civ4_SDK)
+* [Civ V Community Patch Project](https://forums.civfanatics.com/forums/community-patch-project.497/)
 * [Call to Power 2 source](https://github.com/civctp2/civctp2/) and [Linux port](https://github.com/ptitSeb/ctp2)
 * [C-Evo](http://c-evo.org/)
 * [CivOne](https://github.com/SWY1985/CivOne)
