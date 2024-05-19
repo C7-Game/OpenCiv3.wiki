@@ -282,6 +282,7 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * [Mad Productivity](https://old.reddit.com/r/godot/comments/qrk905/mad_productivity_002_released_bucketloads_of/)
 * [World Maker](https://github.com/mayank-prasoon/world-maker)
 * [Godot version manager](https://github.com/eumario/godot-manager)
+* [Godotcraft Classic](https://gitlab.com/tpart/godotcraft-classic) and [networking library](https://gitlab.com/tpart/classy)
 
 **4X**
 * [Remnants of the Precursors](https://github.com/rayfowler/rotp-public) (MoO remake)
