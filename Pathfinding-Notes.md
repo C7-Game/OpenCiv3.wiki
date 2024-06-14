@@ -31,6 +31,14 @@ In addition to linear distance based heuristics, we can use landmark heuristics.
 
 Whether that would be a net savings after the precomputation is debatable and likely depends on how often the cost of navigating between those landmarks changes.  Road and rail construction could invalidate the cache frequently, so it might not be a net savings, and if we try to restrict the precomputation to nearby cities and only recalculate if nearby infrastructure changes - probably necessary to avoid the slowdowns Civ3 has late-game - then we risk being unaware of a newly-enabled circuitous but quick route.  In other words, to avoid precomputation being too expensive, we may have to apply heuristics that themselves have a chance of being inaccurate.
 
+## Factorio Friday Facts on Pathing and Chunking
+
+[Factorio Friday Facts 317](https://www.factorio.com/blog/post/fff-317) has a good explanation including animations showing how they optimized their A* path-finding by means of using an improved heuristic, which used chunking and a simplified approach to provide an improved heuristic.
+
+In Factorio's case, the simplified heuristic algorithm looks at chunks of land tiles - water tiles are impassable (except to Spidertrons, which are a later addition, but Spidertrons are not long-distance-pathed as biters are).  In C7, water tiles _may_ be passable.  Still, this approach may yield results.
+
+There are also some differences.  In Factorio, the heuristic ignores cliffs and other entities (walls, etc.) which may significantly lengthen the path.  In our case, a heuristic would/may ignore roads/railroads, which could significantly _shorten_ a path - the same problem described above where a very circuitous route could be the shortest.  Still, it could be of use, especially in cases involving impassible or unimproveable terrain.
+
 # Potential of Different Data Structures within Dijkstra's
 
 Our current Dijkstra's uses a binary heap.  This is pretty good.  However, a D-ary heap would be the optimal structure, where D is calculated based on the ratio of edges to vertices.  The Fibonacci heap is also (theoretically) faster than the binary.
