@@ -35,9 +35,11 @@ Whether that would be a net savings after the precomputation is debatable and li
 
 [Factorio Friday Facts 317](https://www.factorio.com/blog/post/fff-317) has a good explanation including animations showing how they optimized their A* path-finding by means of using an improved heuristic, which used chunking and a simplified approach to provide an improved heuristic.
 
-In Factorio's case, the simplified heuristic algorithm looks at chunks of land tiles - water tiles are impassable (except to Spidertrons, which are a later addition, but Spidertrons are not long-distance-pathed as biters are).  In C7, water tiles _may_ be passable.  Still, this approach may yield results.
+In Factorio's case, the simplified heuristic algorithm looks at chunks of land tiles - water tiles are impassable (except to Spidertrons, which are a later addition, but Spidertrons are not long-distance-pathed as biters are).  In C7, water tiles _may_ be passable, but unless units of both land and sea classes are implemented, or we implement some sort of embarkment/combine-with-ships routing, we'd still be able to divide based on a land/water division.
 
 There are also some differences.  In Factorio, the heuristic ignores cliffs and other entities (walls, etc.) which may significantly lengthen the path.  In our case, a heuristic would/may ignore roads/railroads, which could significantly _shorten_ a path - the same problem described above where a very circuitous route could be the shortest.  Still, it could be of use, especially in cases involving impassible or unimproveable terrain.
+
+[This comment](https://forums.factorio.com/viewtopic.php?p=462197#p462197) also makes an important note - by running pathfinding from start to end and end to start at the same time, they will meet in the middle, but if either end is e.g. an unconnectable island, that is discovered much more quickly.  This is relevant for us as that case may apply - the user trying to tell a unit to move from an island to another landmass, for example.
 
 # Potential of Different Data Structures within Dijkstra's
 
