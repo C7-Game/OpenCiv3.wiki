@@ -6,9 +6,9 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 
 ## Compiled information
 * [Summary table of alternatives](https://docs.google.com/spreadsheets/d/1HcWVv7AhfRHWaxwW6ATGz8MokiOdonJ1Z1jwg_xrH2Q/edit?usp=sharing)
-* [My original proposal document](https://docs.google.com/document/d/1Y_Vwnewfi78nOot8znd9Jt9X75DlS_KtuTUCINi6fd8/edit?usp=sharing)
+* [My original proposal document](https://docs.google.com/document/d/1Y_Vwnewfi78nOot8znd9Jt9X75DlS_KtuTUCINi6fd8/edit?usp=sharing) **[!]**
 * [Modiki: Independent Game Ideas](http://modiki.civfanatics.com/index.php?title=Independent_Game_Ideas)
-* [My curated list of relevant GitHub repos](https://github.com/stars/WildWeazel/lists/c7)
+* [My curated list of relevant GitHub repos](https://github.com/stars/WildWeazel/lists/c7) **[!]**
 
 ## Godot
 **(be aware of pre-4.0 resources)**
@@ -17,10 +17,10 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Docs: [Official docs](https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html) **[!]**
 * Site: [Official forum](https://forum.godotengine.org/)
 * Docs: [Godot Best Practices](https://docs.godotengine.org/en/stable/tutorials/best_practices/index.html) **[!]**
-* Docs: [Godot C# Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_style_guide.html)
-* Docs: [Godot GDScript Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)
+* Docs: [Godot C# Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_style_guide.html) **[!]**
+* Docs: [Godot GDScript Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html) **[!]**
 * Docs: [GDScript-C# API differences](https://docs.godotengine.org/en/latest/tutorials/scripting/c_sharp/c_sharp_differences.html) (useful for translating examples)
-* Docs: [Project Organization](https://docs.godotengine.org/en/stable/tutorials/best_practices/project_organization.html)
+* Docs: [Project Organization](https://docs.godotengine.org/en/stable/tutorials/best_practices/project_organization.html) **[!]**
 * Docs: [Project Settings](https://docs.godotengine.org/en/stable/classes/class_projectsettings.html)
 * Docs: [Your First 2D Game](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html)
 * Docs: [Godot Beginner's Guide](https://github.com/br-n518/Godot-Beginners-Guide) (unofficial)
@@ -33,7 +33,7 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Videos: [Godot Engine Tutorials](https://www.youtube.com/watch?v=ntYjl_obUDo&list=PL9FzW-m48fn1iR6WL4mjXtGi8P4TaPIAp)
 * Video: [Every Node in Godot](https://old.reddit.com/r/godot/comments/wsadfe/every_node_in_godot_video_because_nobody_will/)
 * Reference: [Godot Tutorials - List of Video and Written Tutorials](https://old.reddit.com/r/godot/comments/an0iq5/godot_tutorials_list_of_video_and_written/)
-* Video: [GodotCon Online January 2021](https://youtu.be/bjuUtddnUok?si=IU8ADA7NoCrlgiDg)
+* Video: [GodotCon talks](https://www.youtube.com/@GodotEngineOfficial/playlists)
 * Thread: [Godot guide for Unity developers](https://old.reddit.com/r/godot/comments/w0kavx/i_just_published_a_guide_for_unity_developers/)
 * Thread: [Quiver: Godot 4 indie platform](https://quiver.dev/)
 
@@ -139,7 +139,7 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 **General architecture**
 * Reference: [System Design Primer](https://github.com/donnemartin/system-design-primer)
 * Articles: [Summary of Clean Architecture](https://medium.com/@mammimia/clean-architecture-part-i-introduction-7a1b05ce3181)
-* Docs: [Refactoring Guru (OO design patterns)](https://refactoring.guru/design-patterns/catalog)
+* Docs: [Refactoring Guru (OO design patterns)](https://refactoring.guru/design-patterns/catalog) **[!]**
 * Reference: [Software Architecture books](https://github.com/mhadidg/software-architecture-books)
 * Articles: [S](https://academy.realm.io/posts/donn-felker-solid-part-1/) [O](https://realm.io/news/donn-felker-solid-part-2/) [L](https://realm.io/news/donn-felker-solid-part-3/) [I](https://realm.io/news/donn-felker-solid-part-4/) [D](https://realm.io/news/donn-felker-solid-part-5/) Principles (OO)
 * Videos: [SOLID Unity3D](https://www.youtube.com/playlist?list=PLB5_EOMkLx_WjcjrsGUXq9wpTib3NCuqg) **\***
@@ -162,7 +162,7 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Thread: [If you were designing a game like Civilization, what game mechanic would you add?](http://old.reddit.com/r/AskHistorians/comments/1inp7h/if_you_were_designing_a_game_like_civilization/)
 * Docs: [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/)
 * Reference: [YouTube channels related to game design](https://old.reddit.com/r/gamedesign/comments/qtc177/youtube_channels_related_to_game_design/)
-* Ebook: [Top 5 game derailing mistakes to avoid](https://images.response.unity3d.com/Web/Unity/%7Bddb5d46a-9c8b-4b6e-84c6-afb0c14ec24f%7D_Unity-Top5Mistakes-Ebook-v3-Reduced.pdf)
+* Ebook: [Top 5 game derailing mistakes to avoid](https://images.response.unity3d.com/Web/Unity/%7Bddb5d46a-9c8b-4b6e-84c6-afb0c14ec24f%7D_Unity-Top5Mistakes-Ebook-v3-Reduced.pdf) **\***
 
 **Feature demos**
 * Articles: [Undiscovered Worlds terrain generation](https://undiscoveredworlds.blogspot.com/2019/01/what-is-undiscovered-worlds.html)
