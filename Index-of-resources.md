@@ -314,7 +314,8 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 **Discord**
 * [Civ3 Single Player](https://discord.gg/HxeQ9nNuPf)
 * [Civ3 Multiplayer League](https://discord.gg/teVt5pt) - Suede's server
-* [Godot Engine](https://discord.gg/4JBkykG) - official
+* [Godot Engine](https://discord.gg/bdcfAYM4W9) - official
+* [Godot Cafe](https://discord.gg/4JBkykG) - unofficial
 * [C#](https://discord.gg/csharp) - huge, very active
 * [C# Inn](https://discord.gg/rCMKcUU) - project focus
 * [Code2gether](https://discord.gg/F3Z9EFadP5) - C# collaboration focus
