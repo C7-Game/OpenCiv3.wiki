@@ -30,6 +30,7 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Tutorials: [GDQuest Godot Tutorials](https://www.gdquest.com/tutorial/godot/)
 * Course: [Learn GDScript From Zero](https://gdquest.github.io/learn-gdscript/)
 * Video: [Learn the GODOT Game Engine in 50 Minutes](https://www.youtube.com/watch?v=QftpPI5iYrY)
+* Video: [The ultimate introduction to Godot 4](https://youtu.be/nAh_Kx5Zh5Q?si=2gFsdExzJHIhPF-G) **[!]**
 * Videos: [Godot Engine Tutorials](https://www.youtube.com/watch?v=ntYjl_obUDo&list=PL9FzW-m48fn1iR6WL4mjXtGi8P4TaPIAp)
 * Video: [Every Node in Godot](https://old.reddit.com/r/godot/comments/wsadfe/every_node_in_godot_video_because_nobody_will/)
 * Reference: [Godot Tutorials - List of Video and Written Tutorials](https://old.reddit.com/r/godot/comments/an0iq5/godot_tutorials_list_of_video_and_written/)
