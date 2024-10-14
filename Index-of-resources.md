@@ -29,6 +29,7 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Articles: [Multiplayer in Godot 4.0 Part 1](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-1/), [Part 2](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-2), [Part 3](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-3), [Part 4](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-4/), [Part 4.5](https://godotengine.org/article/multiplayer-in-godot-4-0-scene-replication/)
 * Tutorials: [GDQuest Godot Tutorials](https://www.gdquest.com/tutorial/godot/)
 * Course: [Learn GDScript From Zero](https://gdquest.github.io/learn-gdscript/)
+* Course: [Create a Complete Grid-Based Puzzle Game in Godot 4 with C#](https://www.udemy.com/course/create-a-complete-grid-based-puzzle-game-godot-4-c-sharp/) (paid)
 * Video: [Learn the GODOT Game Engine in 50 Minutes](https://www.youtube.com/watch?v=QftpPI5iYrY)
 * Video: [The ultimate introduction to Godot 4](https://youtu.be/nAh_Kx5Zh5Q?si=2gFsdExzJHIhPF-G) **[!]**
 * Videos: [Godot Engine Tutorials](https://www.youtube.com/watch?v=ntYjl_obUDo&list=PL9FzW-m48fn1iR6WL4mjXtGi8P4TaPIAp)
