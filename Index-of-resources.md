@@ -228,6 +228,10 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * Thread: [ZOC calculation](https://forums.civfanatics.com/threads/zones-of-control.682034/#post-16409607)
 * Thread: [Probabilities of goody huts](https://forums.civfanatics.com/threads/probabilities-of-goody-huts-c3c.93244/)
 * Reference: [Civ3 CombatCalc2](http://andjo.free.fr/civ/CombatCalc2.htm)
+* Thread: [How "demographics" are calculated](https://forums.civfanatics.com/threads/how-the-demographics-works.37033/)
+* Thread: [Conquests.ini reference](https://forums.civfanatics.com/threads/conquests-ini-settings.68520/#post-1355816)
+* Thread: [C3C corruption calculations](https://forums.civfanatics.com/threads/everything-about-corruption-c3c-edition.76619/)
+* Thread: [Research cost formula](https://forums.civfanatics.com/threads/research-cost-formula-v1-29f.29485/)
 
 **Analysis & lore**
 * Audio: [DevGameClub podcast interview with Soren Johnson](https://devgameclub.libsyn.com/dgc-ep-201-bonus-interview-with-soren-johnson) [DevGameClub]
