@@ -205,6 +205,7 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 * Article: [The only way to go fast, is to go well (Factorio)](https://factorio.com/blog/post/fff-366) **[!]** [Factorio]
 * Docs: [Freeciv Events Tutorial](https://freeciv.fandom.com/wiki/Events_Tutorial) **\*** **[!]** [FreeCiv Fandom]
 * Ebook: [official modding guide for Humankind](https://medias.games2gether.com/universes/humankind/mods/HUMANKIND_Official_Modding_Guide.pdf) **\*** [Games2Gether]
+* Thread: [ARA Modding Guide](https://forums.civfanatics.com/threads/ara-modding-guide.692514/) **\***
 * Article: [Chopping Down the Tech Tree Part One](https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-one) and [Part Two](https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-two) [Gamasutra]
 * Thread: [What are your favorite mechanics in 4X games?](https://www.reddit.com/r/4Xgaming/comments/wwqn8u/what_are_your_favorite_mechanics_in_4x_games_and/) [Reddit]
 * Thread: [How would you solve the problem of colonization cancer?](https://www.reddit.com/r/4Xgaming/comments/z3gkge/how_would_you_solve_the_problem_of_colonization/) [Reddit]
