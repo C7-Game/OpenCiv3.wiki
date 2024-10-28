@@ -252,6 +252,7 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * Thread: [What are some conceptual blindspots of the Civilization series of video games?](https://old.reddit.com/r/AskHistorians/comments/zx5j1m/what_are_some_conceptual_blindspots_of_the/) [Old Reddit]
 * Thread: [In games like Civilization... should technology need to be "maintained"?](https://old.reddit.com/r/AskHistorians/comments/sd0f30/in_pc_games_like_civilization_technology_is/) [Old Reddit]
 * Thread: [In your opinion what would the mythical Civ killer look like?](https://old.reddit.com/r/4Xgaming/comments/1aes01s/in_your_opinion_what_would_the_mythical_civ/) [Old Reddit]
+* Thread: [How would you modernize SMAC?](https://www.reddit.com/r/4Xgaming/comments/1g7i7q9/how_would_you_modernize_sid_meiers_alpha_centauri/)
 
 ## Other Civ-related projects
 
