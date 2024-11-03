@@ -233,6 +233,7 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * Thread: [Conquests.ini reference](https://forums.civfanatics.com/threads/conquests-ini-settings.68520/#post-1355816)
 * Thread: [C3C corruption calculations](https://forums.civfanatics.com/threads/everything-about-corruption-c3c-edition.76619/)
 * Thread: [Research cost formula](https://forums.civfanatics.com/threads/research-cost-formula-v1-29f.29485/)
+* Thread: [How does war weariness work?](https://forums.civfanatics.com/threads/how-does-war-weariness-work.61628/)
 
 **Analysis & lore**
 * Audio: [DevGameClub podcast interview with Soren Johnson](https://devgameclub.libsyn.com/dgc-ep-201-bonus-interview-with-soren-johnson) [DevGameClub]
