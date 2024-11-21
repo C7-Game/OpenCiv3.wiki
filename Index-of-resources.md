@@ -99,6 +99,7 @@ This page is a catch-all index of resources that may be useful to C7 developers,
 ## Development processes
 
 **Software Engineering**
+* Videos: [Git tutorials](https://www.youtube.com/watch?v=OZEGnam2M9s&list=PLu-nSsOS6FRIg52MWrd7C_qSnQp3ZoHwW) **[!]**
 * Docs: [GitHub Docs](https://docs.github.com/en)
 * Article: [A practical guide to writing technical specs](https://stackoverflow.blog/2020/04/06/a-practical-guide-to-writing-technical-specs/)
 * Videos: [Clean Code : Uncle Bob : all lessons](https://www.youtube.com/playlist?list=PLmmYSbUCWJ4x1GO839azG_BBw8rkh-zOj)
