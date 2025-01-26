@@ -1,5 +1,3 @@
-We recommend starting with the [C7 Development VM](C7-Development-VM), where much of the initial setup is already done for you.
-
 Although C7 uses Godot, an estimated 90% of the development is in C#, either using Godot libraries through code, or writing non-Godot-related code such as loading files or AI code.  Thus, having a good C# development environment set up is essential.
 
 The team has tried out three different IDE setups, each of which have their advantages and disadvantages.  This post is being expanded to explain how to get started with each, and why you might choose one or another.
