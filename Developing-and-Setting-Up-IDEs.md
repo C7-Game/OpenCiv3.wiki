@@ -22,14 +22,7 @@ The first time you check out C7 you will need to add it to Godot. From the Proje
 
 ## Visual Studio Code
 
-Once VSCode is installed, open the "Prototype" folder to which you downloaded this repository.
-
-Next, you'll need to install a few plugins from the marketplace:
-
-1. [C# for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp).  This gives you syntax highlighting, IntelliSense, Find References, and other nice IDE-like features for C#.
-2. [C# Tools for Godot](https://marketplace.visualstudio.com/items?itemName=neikeq.godot-csharp-vscode).  This gives you the ability to launch C7 from VS Code, and lets you debug it.
-
-It _should_ be possible to follow [this guide](https://github.com/godotengine/godot-csharp-vscode) to set up debugging, but we've had mixed experiences with that, so we're still figuring out exactly what the steps are.
+Once VSCode is installed, open the "Prototype" folder to which you downloaded this repository. Next, install the [C# for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp) plugin from the marketplace to add syntax highlighting, IntelliSense, Find References, and other IDE-like features for C#.
 
 ### Code formatting
 
