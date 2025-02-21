@@ -2,7 +2,7 @@ Although C7 uses Godot, an estimated 90% of the development is in C#, either usi
 
 The team has tried out three different IDE setups, each of which have their advantages and disadvantages.  This post is being expanded to explain how to get started with each, and why you might choose one or another.
 
-The tl;dr of the below is that if you have a Rider license, it is recommended as the best all-around IDE.  If you don't, we recommend starting with VS Code.
+The tl;dr is that Rider is recommended as the best all-around IDE. However, if you prefer a lightweight option, VS Code is a great alternative to get started.
 
 # Required Items, Regardless of IDE
 
