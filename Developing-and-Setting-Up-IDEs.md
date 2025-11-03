@@ -18,6 +18,8 @@ For any work done directly in Godot, you will need to use the Godot Editor. You 
 
 The first time you check out C7 you will need to add it to Godot. From the Project Manager click Import and select the location of `C7/project.godot`. Godot will automatically build the project before running it.
 
+Note that there is an [outstanding issue](https://github.com/C7-Game/Prototype/issues/793) with the Godot editor misbehaving after building the project. If you rebuild the project while running the editor, you'll likely need to restart the editor afterward.
+
 # C# IDEs
 
 ## Visual Studio Code
