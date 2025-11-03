@@ -8,7 +8,7 @@ The tl;dr is that Rider is recommended as the best all-around IDE. However, if y
 
 First, you'll need to install the [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet), version 8.0 or higher.
 
-Then you'll will need to download the Godot Editor, which is [available here](https://godotengine.org/download).  Be sure to download the .NET version (C# support) of the 4.2 release.  Either 64-bit or 32-bit will work, and contrary to Godot's website, the 32-bit version does work on 64-bit Windows.
+Then you'll will need to download the Godot Editor, which is [available here](https://godotengine.org/download).  Be sure to download the .NET version (C# support) of the 4.4 release.  Either 64-bit or 32-bit will work, and contrary to Godot's website, the 32-bit version does work on 64-bit Windows.
 
 Technically you _can_ do all your work in the Godot Editor, but its C# editing and refactoring capabilities are poor, so it's recommended that you choose a more full-fledged C# IDE as well.  You will use the Godot Editor for tasks such as wiring up Godot events on the front end and creating UI elements, but that is a small minority of the work.
 
