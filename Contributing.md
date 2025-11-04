@@ -26,7 +26,7 @@ As for the process, fork the repository first to do the work, and then open a Pu
 
 We are currently working on Pull Request guidelines, but are aiming to have feedback on small PRs within one week, especially for new contributors. This project isn't anyone's day job, so please be patient, and post that you have a PR ready for review in one of the channels above so it's more visible.
 
-For the most part we have been using Visual Studio Code for development of the C# parts of the project (thus far the majority), with the Godot editor (the latest stable version 3.x) for Godot-focused tasks and launching the project.  However, we've also had team members using [Rider](https://forums.civfanatics.com/threads/jetbrains-rider-impressions.675190/) which offers a more full-featured IDE experience.  For your first issue, if you aren't already a Rider user, Visual Studio Code + Godot is likely the way to go.
+For the most part we have been using Visual Studio Code for development of the C# parts of the project (thus far the majority), with the Godot editor for Godot-focused tasks and launching the project.  However, we've also had team members using [Rider](https://forums.civfanatics.com/threads/jetbrains-rider-impressions.675190/) which offers a more full-featured IDE experience.  For your first issue, if you aren't already a Rider user, Visual Studio Code + Godot is likely the way to go.
 
 # Team Integration
 
