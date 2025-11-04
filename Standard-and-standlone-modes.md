@@ -7,4 +7,6 @@ The standalone mode provides custom assets and allows to run the project without
 The assets come from the [repository](https://github.com/C7-Game/Assets) that is included in the main repository as a [submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules). To initialize it and fetch the assets  you need to run the following commands from the main repo root: 
 
 ```
+git submodule init
+git submodule update
 ```
