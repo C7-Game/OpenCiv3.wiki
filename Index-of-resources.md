@@ -1,4 +1,4 @@
-This page is a catch-all index of resources that may be useful to C7 developers, whether technical material, relevant discussion, or similar source code. Please add, remove, or highlight as warranted.
+This page is a catch-all index of resources that may be useful to OpenCiv3 developers, whether technical material, relevant discussion, or similar source code. Please add, remove, or highlight as warranted.
 
 **[!]** indicates recommended reading
 
