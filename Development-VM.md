@@ -1,4 +1,4 @@
-**NOTE: After the migration to Godot 4, the virtual machine was not kept up to date. The information on this page is preserved for historical reference.**
+**NOTE: After the migration to Godot 4, the virtual machine image was not kept up to date. The information on this page is preserved for historical reference.** If you would like to pursue a practical alternative, such as Vagrant, talk to us.
 
 This page describes how to set up and use `c7dev-jammy`, a virtual machine image created in VMWare to allow new C7 contributors to jump right into the development environment. This Ubuntu 22.04 VM contains all of the tools you need to build and run C7, except for Civ3 files. 
 
