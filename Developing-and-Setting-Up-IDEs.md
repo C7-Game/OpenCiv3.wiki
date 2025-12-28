@@ -1,8 +1,10 @@
-Although C7 uses Godot, an estimated 90% of the development is in C#, either using Godot libraries through code, or writing non-Godot-related code such as loading files or AI code.  Thus, having a good C# development environment set up is essential.
+Although OpenCiv3 uses Godot, an estimated 90% of the development is in C#, either using Godot libraries through code, or writing non-Godot-related code such as loading files or AI code.  Thus, having a good C# development environment set up is essential.
 
 The team has tried out three different IDE setups, each of which have their advantages and disadvantages.  This post is being expanded to explain how to get started with each, and why you might choose one or another.
 
 The tl;dr is that Rider is recommended as the best all-around IDE. However, if you prefer a lightweight option, VS Code is a great alternative to get started.
+
+Note for developers: OpenCiv3 was initially called "C7" and this name persists in many places in the source code. As of Dutch, it is still the name of the project/directory containing the Godot project file and the C# solution.
 
 # Required Items, Regardless of IDE
 
@@ -16,7 +18,7 @@ Technically you _can_ do all your work in the Godot Editor, but its C# editing a
 
 For any work done directly in Godot, you will need to use the Godot Editor. You can also build and run the project from the Editor.
 
-The first time you check out C7 you will need to add it to Godot. From the Project Manager click Import and select the location of `C7/project.godot`. Godot will automatically build the project before running it.
+The first time you check out OpenCiv3 you will need to add it to Godot. From the Project Manager click Import and select the location of `C7/project.godot`. Godot will automatically build the project before running it.
 
 Note that there is an [outstanding issue](https://github.com/C7-Game/Prototype/issues/793) with the Godot editor misbehaving after building the project. If you rebuild the project while running the editor, you'll likely need to restart the editor afterward.
 
@@ -61,15 +63,11 @@ Finally, set up code formatting. For Visual Studio Code, formatting is done with
 
 ## JetBrains Rider
 
-Rider is arguably the best IDE for developing with C# and Godot.  It has strong C# support, including refactoring, and supports debugging Godot projects with very little manual setup.  Rider (and other JetBrains products) also have, IMO, the best Git merge resolution tool in the industry.
+Rider is arguably the best IDE for developing with C# and Godot.  It has strong C# support, including refactoring, and supports debugging Godot projects with very little manual setup.  Rider (and other JetBrains products) also have, IMO, the best Git merge resolution tool in the industry. As of 2024, Rider is available under a free non-commercial license that covers open source development.
 
 Once Rider is installed, go to the Plugins area, and install the "Godot Support" plugin (the GDScript plugin is not required, nor is the Godot Theme plugin).  This will let you run Godot projects from Rider, and even better it will auto-detect the correct configuration so long as Godot is also installed.
 
-If you want to debug with Rider, you'll also need to [install DotTrace](https://www.jetbrains.com/profiler/), which is JetBrains' C# profiler/debugger.
-
-The downside is that Rider and DotTrace are commercial products, and if you are just trying out C7, it's probably not worth the cost.  But there is a 30-day free trial for both Rider and DotTrace, which is enough time to try out Rider and C7 development.  You can [download Rider here](https://www.jetbrains.com/rider/download).
-
-Once you have Rider and DotTrace installed, open C7.sln, which lives in the C7 folder of the Prototype repository.
+Once you have Rider installed, open C7.sln, which lives in the C7 folder of the Prototype repository.
 
 Then, set your Run/Debug configurations to be equivalent to the following, making sure the paths are correct locally.  These will likely default to the correct values:
 
@@ -77,7 +75,7 @@ Then, set your Run/Debug configurations to be equivalent to the following, makin
 
 ![image](https://user-images.githubusercontent.com/5287977/159544448-9863a7ba-a22c-4a10-b4ea-ad8fc9d4528f.png)
 
-You can optionally rename the "Player" configuration, but it is the one you will want to launch.  You should now be able to debug C7 from Rider.
+You can optionally rename the "Player" configuration, but it is the one you will want to launch.  You should now be able to debug OpenCiv3 from Rider.
 
 For additional discussion of Rider, please see [thread about it](https://forums.civfanatics.com/threads/jetbrains-rider-impressions.675190/) at CFC.
 
@@ -127,7 +125,7 @@ The project can be built from the Godot editor or from the command line. It is i
 One caveat of `msbuild` is that it is provided by Visual Studio. If you do not have Visual Studio installed, you can also install the [.NET SDK 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0), and invoke the equivalent `dotnet build` command instead.
 
 ## Running the Project
-Running C7 can be done by invoking `Godot` from the command line. You must first add the folder where Godot is installed to your system path. Then, invoking `godot` in the `C7` folder will run the application: `cd C7 && godot MainMenu.tscn`
+Running OpenCiv3 can be done by invoking `Godot` from the command line. You must first add the folder where Godot is installed to your system path. Then, invoking `godot` in the `C7` folder will run the application: `cd C7 && godot MainMenu.tscn`
 
 ## Running xUnit Tests
 In the project folder containing an xUnit project, run the command `dotnet test --logger "console;verbosity=detailed"`. The `--logger` value ensures that the status and name of each test being run is logged to the console.
