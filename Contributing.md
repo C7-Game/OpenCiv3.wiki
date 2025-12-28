@@ -1,8 +1,8 @@
-Are you interested in contributing to the C7 project?  Read on to get started.
+Are you interested in contributing to OpenCiv3?  Read on to get started.
 
 # Finding a Starting Issue
 
-**Note:** Since C7 is still in early development and using Civ3 assets, almost all open issues are programming tasks for C# and/or Godot developers. As the project matures we will start to see more issues for artwork, writing, QA, and more.
+**Note:** Since OpenCiv3 is still in early development, almost all open issues are programming tasks for C# and/or Godot developers. As the project matures we are starting to see more opportunities for artwork, writing, QA, and more, but they are often not captured as issues here. Let us know what you would like to work on and assign yourself roles in our [Discord server](https://discord.gg/uwxUuWhM89).
 
 We try to keep at least a handful of starter issues, which you can identify by the label [good first issue](https://github.com/C7-Game/Prototype/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).  How easy they are will depend on your background, but they should be smoother starting points than the average issue, often with somewhat more detailed descriptions.  You can also filter by additional labels, such as "art" that may help narrow down your search.
 
@@ -10,7 +10,7 @@ When you find an issue that you'd like to work on, leave a comment on it so we c
 
 # Where Discussions Happen
 
-Non-technical conversation around the game currently happens in a sub-forum of the Civilization Fanatics' Center ("CFC") titled ["Civ3 Future Development"](https://forums.civfanatics.com/forums/civ3-future-development.604/). You can sign up with an account there to join the discussion. You may then click "Watch Forum" at the top of the page to automatically be notified of any new threads.  CFC is also where long-form updates are posted, and where the original C7 creators met.
+Non-technical conversation around the game currently happens in a sub-forum of the [Civilization Fanatics' Center ("CFC")](https://forums.civfanatics.com/forums/openciv3.604/). You can sign up with an account there to join the discussion. You may then click "Watch Forum" at the top of the page to automatically be notified of any new threads.  CFC is also where long-form updates are posted, and where the original OpenCiv3 creators met.
 
 Much of the technical discussion among developers happens here on GitHub under the Discussions section. These are cross-cutting conversations about things like architecture, development process, releases, and so on. We strongly recommend you "watch" this repository to receive notifications for issues and discussions:  click the drop-down next to "Watch" at the top right, then either "All Activity" or "Participating and @mentions" + "Custom -> Discussions". This will allow you to easily keep up to date with changes and conversations that may affect your work.
 
@@ -32,4 +32,4 @@ For the most part we have been using Visual Studio Code for development of the C
 
 Once you've completed a few good contributions (three to five), we'll upgrade you to Write access to the repo, which will allow you to merge your own pull requests.  Asking questions and being engaged along the way is encouraged. Again, if you have any questions just ask a developer in one of the channels above.
 
-We're still figuring out what our process is for adding people to the C7 organization.  At first we added everyone, but that was when we knew everyone from CFC over the course of years and years.  Going forward, we'd like to follow Godot's lead in having the people added to the project be the core, long-term contributors.  We're still figuring out what the appropriate thresholds for that should be, as of July 2022.
+We're still figuring out the best criteria for adding people to the organization.  At first we added everyone, but that was when we knew everyone from CFC over the course of years and years.  Going forward, we'd like to follow Godot's lead in having the people added to the project be the core, long-term contributors.  We're still figuring out what the appropriate thresholds for that should be, as of July 2022.
