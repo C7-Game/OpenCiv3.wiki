@@ -27,6 +27,13 @@ It may also be useful to turn on the "View Whitespace" option:
 For additional questions, see the [Visual Studio Community 2019 thread at CFC](https://forums.civfanatics.com/threads/dev-visual-studio-2019-impressions.675739/).
 </details>
 
+## Building with msbuild
+
+When only doing C# development however, the project can be build by invoking either `msbuild` in the `C7` folder. The [msbuild documentation](https://docs.microsoft.com/en-us/visualstudio/msbuild/msbuild-command-line-reference?view=vs-2019) provides details on optional arguments including the `-m` flag which will build the project using multiple cores.
+
+One caveat of `msbuild` is that it is provided by Visual Studio. If you do not have Visual Studio installed, you can also install the relevant .NET SDK and invoke the equivalent `dotnet build` command instead.
+
+
 &nbsp;
 
 # Development VM
