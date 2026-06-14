@@ -1,4 +1,4 @@
-_How to set up you IDE for OpenCiv3 development._
+_How to set up you IDE for OpenCiv3 development and other useful things for OpenCiv3 developers._
 
 # Overview
 
@@ -114,28 +114,38 @@ Finally, set up code formatting. For Visual Studio Code, formatting is done with
 # Command Line Development
 
 ## Building the Project
-The project can be built from the Godot editor or from the command line. It is important to note that, an initial build from the Godot editor is required (ie. when first cloning the project) in order to build from the command line. This is because building from the command line will only build and update C# scripts, but will not include changes made via the Godot editor. Similarly, the project should be built via the editor after making changes in the editor. When only doing C# development however, the project can be build by invoking either `msbuild` in the `C7` folder. The [msbuild documentation](https://docs.microsoft.com/en-us/visualstudio/msbuild/msbuild-command-line-reference?view=vs-2019) provides details on optional arguments including the `-m` flag which will build the project using multiple cores.
 
-One caveat of `msbuild` is that it is provided by Visual Studio. If you do not have Visual Studio installed, you can also install the [.NET SDK 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0), and invoke the equivalent `dotnet build` command instead.
+The project can be built from the Godot editor or from the command line. It is important to note that, an initial build from the Godot editor is required (ie. when first cloning the project) in order to build from the command line. This is because building from the command line will only build and update C# scripts, but will not include changes made via the Godot editor. Similarly, the project should be built via the editor after making changes in the editor.
 
 ## Running the Project
-Running OpenCiv3 can be done by invoking `Godot` from the command line. You must first add the folder where Godot is installed to your system path. Then, invoking `godot` in the `C7` folder will run the application: `cd C7 && godot MainMenu.tscn`
+Running OpenCiv3 can be done by invoking `Godot` from the command line. You must first add the folder where Godot is installed to your system path. Then, invoking `godot` in the `C7` folder will run the application: 
+
+```
+cd C7 && godot MainMenu.tscn
+```
 
 ## Running xUnit Tests
-In the project folder containing an xUnit project, run the command `dotnet test --logger "console;verbosity=detailed"`. The `--logger` value ensures that the status and name of each test being run is logged to the console.
+Project unit tests are currently xUnit based. You can run `dotnet test` in any project folder containing an xUnit project. Do configure `--logger` values as below to ensure the status and name of each test being run is logged to the console.
 
-# Adding Logs Locally
+```
+cd EngineTests
+dotnet test --logger "console;verbosity=detailed"
+```
+
+# Miscellaneous
+
+## Adjusting logging
 
 Please note that this will change after [#259](/C7-Game/Prototype/issues/259) is completed.
 
 Logs are configured in the [LogManager](https://github.com/C7-Game/Prototype/blob/Development/C7/LogManager.cs) class, which is part of the C7 project.  There is a section that explains how this works; the code looks like this:
 
 ```
-		Log.Logger = new LoggerConfiguration()
-			.WriteTo.GodotSink(formatter: consoleTemplate)
-			.Filter.ByIncludingOnly("(@l = 'Fatal' OR @l = 'Error' OR @l = 'Warning' OR @l = 'Information')")	//suggested:  OR SourceContext like 'C7Engine.AI.%' (insert the namespace you need to debug)
-			.MinimumLevel.Debug()
-			.CreateLogger();
+Log.Logger = new LoggerConfiguration()
+	.WriteTo.GodotSink(formatter: consoleTemplate)
+	.Filter.ByIncludingOnly("(@l = 'Fatal' OR @l = 'Error' OR @l = 'Warning' OR @l = 'Information')")	//suggested:  OR SourceContext like 'C7Engine.AI.%' (insert the namespace you need to debug)
+	.MinimumLevel.Debug()
+	.CreateLogger();
 ```
 
 Above the code, you'll see details on how to configure it.  By default, it is configured to show 'Information' level or higher logs, and also to show debug or higher logs for any namespace you add as an approved filter for all log levels to the `Filter.ByIncludingOnly` line.
