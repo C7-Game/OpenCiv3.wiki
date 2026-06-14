@@ -41,5 +41,29 @@ mv Hawk_silent.wav Hawk.wav
 ```
 
 
+# OpenCiv3
+
+## Running OpenCiv3 on a Mac
+
+TBW
 
 
+## Troubleshooting
+
+### HiDPI
+
+Civ3 is an old game, and at least for the time being OpenCiv3 will suffer from the same asset limitations as the original game.
+
+Specifically, Civ3 has fixed-sized low-resolution assets. In order to make use of these assets, or same-scale replacements for them, the game's native resolution has to be quite low. As such, with any adjustments, the game will natively render as a tiny viewport on high pixel density screens (HiDPI).
+
+Running a low-resolution game on a high-resolution computer will always be less than ideal, but we can make the game playable by dynamically scaling the visuals at runtime. This can be done either 1) in-engine, by having Godot the scaling, or 2) by having the host platform do the scaling.
+
+OpenCiv3 is currently set to do in-engine scaling (see [https://github.com/C7-Game/OpenCiv3/pull/939]).
+
+If you want to try things out with host platform managed scaling, you can set `NSHighResolutionCapable=false` in `OpenCiv3.app/Contents/Info.plist` with the following change (thanks `njy` for [the fix](https://github.com/C7-Game/OpenCiv3/issues/876#issuecomment-3902350086)):
+
+```diff
+<key>NSHighResolutionCapable</key>
+-<true/>
++<false/>
+```
