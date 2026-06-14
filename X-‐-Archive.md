@@ -1,3 +1,36 @@
+
+# Developer Guide: Visual Studio 2019 CE
+
+**Visual Studio 2019 Community Edition is no a recommended IDE for this project. The files required to debug from VS2019 caused project cross-platform compilation problems due to relying on the old C# project structure and the Windows-only .NET 4.7 framework.  We expect there to eventually be proper Godot support in Visual Studio 2022, which will fix this problem, but for now you should use VSCode or Rider.**
+
+<details>
+<summary>VS2019 instructions</summary>
+
+It's important that you use Visual Studio **2019**, as you cannot run/debug Godot from Visual Studio 2022 yet, and 2019 was the first version to be supported.  The lack of 2022 support is due to changes made in Visual Studio, and Godot hopes to eventually support it, but for now 2019 is your friend.
+
+In the Visual Studio Installer, open the Visual Studio Build Tools, and make sure that ".NET Desktop Build Tools", including ".NET Framework 4.7.1 development tools", are installed.
+
+![image](https://user-images.githubusercontent.com/5287977/162809062-9dbd6ed1-ed43-4459-b95a-2b721af0fc3d.png)
+
+Then, go to Visual Studio 2019, and ensure that ".NET Desktop Development" (with .NET 4.7.1) and "Mobile Development with .NET" are installed, although you can uncheck the optional Android sub-component of the latter.
+
+![image](https://user-images.githubusercontent.com/5287977/162809387-849398a3-67a1-4f3a-b223-05d2950d1329.png)
+
+You'll also want to set up Visual Studio's whitespace configuration, specifically using tabs for indentation.  This can be done via Tools -> Options, with this setting:
+
+![image](https://user-images.githubusercontent.com/5287977/161607473-cd29d102-1110-49eb-a08a-a38b1ea33271.png)
+
+It may also be useful to turn on the "View Whitespace" option:
+
+![image](https://user-images.githubusercontent.com/5287977/161607509-e5daa26a-bf5d-45d7-ab18-98232cbe423f.png)
+
+For additional questions, see the [Visual Studio Community 2019 thread at CFC](https://forums.civfanatics.com/threads/dev-visual-studio-2019-impressions.675739/).
+</details>
+
+&nbsp;
+
+# Development VM
+
 **NOTE: After the migration to Godot 4, the virtual machine image was not kept up to date. The information on this page is preserved for historical reference.** If you would like to pursue a practical alternative, such as Vagrant, talk to us.
 
 This page describes how to set up and use `c7dev-jammy`, a virtual machine image created in VMWare to allow new C7 contributors to jump right into the development environment. This Ubuntu 22.04 VM contains all of the tools you need to build and run C7, except for Civ3 files. 
