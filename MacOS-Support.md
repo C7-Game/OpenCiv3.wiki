@@ -45,10 +45,91 @@ mv Hawk_silent.wav Hawk.wav
 
 ## Running OpenCiv3 on a Mac
 
-TBW
+The OpenCiv3 Mac build is a 64-bit universal executable that should run on both Apple Silicon and Intel Macs.
+
+The steps are:
+
+1. Download the latest Mac build of the game as a `.zip` file (see [Releases](https://github.com/C7-Game/OpenCiv3/releases/))
+2. Click the `.zip` file: a folder with `OpenCiv3.app` will appear
+3. Make the app runnable
+4. Set the `CIV3_HOME` environment variables
+5. Run the app by calling the binary from the app directory (to ensure relative paths to Assets work correctly)
+
+As an unsigned game, MacOS may complain bitterly, and you may have to tell it to keep the download instead of trashing it. If you try to open OpenCiv3.app without telling the OS that you trust, it may tell you that it's damaged and try to trash it. We do check that OpenCiv3 releases on the Releases page are NOT damaged.
+
+To make the app runnable, there's a few spells that need casting from the Terminal. This first one removes all extended attributes, recursively - we do this to get rid of `com.apple.quarantine`, which flags the app to the OS as "damaged". The Apple-approved fix is to get the app signed by a registered developer and notarised by Apple, a process that this project not engaged with yet.
+```bash
+cd /my/path/to/OpenCiv3
+xattr -cr ./OpenCiv3.app
+```
+You can avoid typing the path out by typing `xattr -cr` and then dragging the OpenCiv3.app icon into the Terminal window.
+
+Another thing to ensure is that the actual binary is executable:
+```bash
+chmod +x ./OpenCiv3.app/Contents/MacOS/OpenCiv3
+```
+
+Latest macOS versions want alls apps signed/notarized by Apple. The OpenCiv3 project isn't signed up with Apple's developer program, and so we can't release signed/notarized apps. As such, we require that users sign the app themselves:
+```bash
+# Sign the binary itself first
+codesign --force --deep --sign - OpenCiv3.app/Contents/MacOS/OpenCiv3 
+# Then sign the whole bundle
+codesign --force --deep --sign - OpenCiv3.app
+```
+
+
+Set the CIV3_HOME environment variable to point to the root of the original game install. You can use a symbolic link to make your life a bit easier:
+```bash
+# Adjust the paths 
+ln -s "MY_INSTALL/Sid Meier s Civilization III Complete.app/Contents/drive_c/GOG Games/Civilization III Complete/" ~/games/civ3
+cd ~/games/civ3
+
+# This should now find a file
+file ~/games/civ3/README.txt
+
+# Set (session!) environment variable
+export CIV3_HOME="/Users/MY_USER/games/civ3"
+
+# This should now find a file
+file $CIV3_HOME/README.txt
+```
+
+Finally, from that same terminal where you set `CIV3_HOME`, you should now be able to run the game with:
+```bash
+./OpenCiv3.app/Contents/MacOS/OpenCiv3
+```
+
+Using `open ./OpenCiv3.app/` or clicking the app in Finder _may_ work, but as the game makes use of relative paths, the pathing around assets when running with `open` may not always work as intended. Calling the binary directly is recommended for now. 
+
+
+## Running with Civ3 assets
+
+
+To make use of Civ3 assets from a local install, you can use the `CIV3_HOME` environment variable to point to the game files. This can be any of 1) A Good Old Games (GOG) install, 2) a Steam install (even non-functional), 3) a copy or a mounted volume of your original Civ3 CD. The Complete version of the game is the recommended one, though may have success with pre-Complete CDs as well.
 
 
 ## Troubleshooting
+
+### 'Apple could not verify "OpenCiv3" is free of malware'
+
+This means the app is in quarantine. Release it with `xattr -cr` as instructed above.
+
+### `Killed: 9` & `Unknown error: 163`
+
+Running the app from the Terminal on Apple Silicon / modern MacOS versions can throw `Killed: 9` without any other info.
+
+This is error is usually due to an unsigned or mis-signed app.
+
+```
+$ open ./OpenCiv3.app/
+
+The application cannot be opened for an unexpected reason, error=Error Domain=RBSRequestErrorDomain Code=5 "Launch failed."
+UserInfo={NSLocalizedFailureReason=Launch failed., NSUnderlyingError=0xb93048720 
+{Error Domain=NSPOSIXErrorDomain Code=163 "Unknown error: 163" UserInfo={NSLocalizedDescription=Launchd job spawn failed}}}
+```
+
+The OpenCiv3 project isn't signed up with Apple's developer program, so we can't release signed/notarized apps. As such, we require that users sign the app themselves, see signing instructions above.
+
 
 ### HiDPI
 
@@ -58,9 +139,9 @@ Specifically, Civ3 has fixed-sized low-resolution assets. In order to make use o
 
 Running a low-resolution game on a high-resolution computer will always be less than ideal, but we can make the game playable by dynamically scaling the visuals at runtime. This can be done either 1) in-engine, by having Godot the scaling, or 2) by having the host platform do the scaling.
 
-OpenCiv3 is currently set to do in-engine scaling (see [https://github.com/C7-Game/OpenCiv3/pull/939]).
+OpenCiv3 is currently set to do in-engine scaling (see [PR 939](https://github.com/C7-Game/OpenCiv3/pull/939)).
 
-If you want to try things out with host platform managed scaling, you can set `NSHighResolutionCapable=false` in `OpenCiv3.app/Contents/Info.plist` with the following change (thanks `njy` for [the fix](https://github.com/C7-Game/OpenCiv3/issues/876#issuecomment-3902350086)):
+If you want to try things out with host platform managed scaling, you can set `NSHighResolutionCapable=false` in `OpenCiv3.app/Contents/Info.plist` with the following change (Thanks **njy** for [the fix](https://github.com/C7-Game/OpenCiv3/issues/876#issuecomment-3902350086)!):
 
 ```diff
 <key>NSHighResolutionCapable</key>
