@@ -33,3 +33,18 @@ For the most part we have been using Visual Studio Code for development of the C
 Once you've completed a few good contributions (three to five), we'll upgrade you to Write access to the repo, which will allow you to merge your own pull requests.  Asking questions and being engaged along the way is encouraged. Again, if you have any questions just ask a developer in one of the channels above.
 
 We're still figuring out the best criteria for adding people to the organization.  At first we added everyone, but that was when we knew everyone from CFC over the course of years and years.  Going forward, we'd like to follow Godot's lead in having the people added to the project be the core, long-term contributors.  We're still figuring out what the appropriate thresholds for that should be, as of July 2022.
+
+# Workflow
+
+**TBW**
+
+* branch workflow
+* team vs outside contributors (mention roles & org membership)
+* code reviews
+* choosing an issue
+* kanban/project boards
+* proposing a change
+* issues vs discussions
+* scope and design decisions
+* roadmap -> milestone/project board -> issues
+* link to how to make a release
