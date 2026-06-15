@@ -104,9 +104,14 @@ Using `open ./OpenCiv3.app/` or clicking the app in Finder _may_ work, but as th
 
 ## Running with Civ3 assets
 
-
 To make use of Civ3 assets from a local install, you can use the `CIV3_HOME` environment variable to point to the game files. This can be any of 1) A Good Old Games (GOG) install, 2) a Steam install (even non-functional), 3) a copy or a mounted volume of your original Civ3 CD. The Complete version of the game is the recommended one, though may have success with pre-Complete CDs as well.
 
+
+## Making a Mac release build
+
+See [our CI build script](https://github.com/C7-Game/OpenCiv3/blob/Development/.github/workflows/export-c7.yml#L133) and [local build documentation](https://github.com/C7-Game/OpenCiv3/blob/Development/doc/build.md).
+
+&nbsp;
 
 ## Troubleshooting
 
