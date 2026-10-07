@@ -113,6 +113,31 @@ Finally, set up code formatting. For Visual Studio Code, formatting is done with
 
 # Command Line Development
 
+## Working with git submodules
+
+OpenCiv3 makes use of [git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) for certain dependencies, most notably the OpenCvi3 Assets repository. These custom assets live outside the main codebase, but in the same GitHub organisation.
+
+When setting up for the first time, run the following commands from the project root to initialise and load in the submodule dependencies:
+```
+cd OpenCiv3
+git submodule init
+git submodule update
+```
+Or you can simply start by cloning the main game repository with submodules:
+```
+git clone --recurse-submodules https://github.com/C7-Game/OpenCiv3.git
+``` 
+
+If you need to change something in the submodules, the process is a bit more involved:
+
+1. enter the relevant directory that contains the sub-repository,
+2. branch off the main (of the sub-repository! not OC3 itself!) and make your change,
+3. commit your change, still in the sub-repository, and PR it into main (of the sub-repository!),
+4. once your change is in the main of the sub-repository, then `git switch` your local copy of the sub-repository to main, and pull the latest version,
+5. with the local instance submodule now up to date, go back up to OC3, and you should see a pending submodule version update: commit this like a normal change in the main repo, and you're done!
+
+This is actually quite straightforward once you do it a couple of times. Good luck!
+
 ## Building the Project
 
 The project can be built from the Godot editor or from the command line. It is important to note that, an initial build from the Godot editor is required (ie. when first cloning the project) in order to build from the command line. This is because building from the command line will only build and update C# scripts, but will not include changes made via the Godot editor. Similarly, the project should be built via the editor after making changes in the editor.
