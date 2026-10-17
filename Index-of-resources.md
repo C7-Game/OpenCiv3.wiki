@@ -40,6 +40,8 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Thread: [Godot guide for Unity developers](https://old.reddit.com/r/godot/comments/w0kavx/i_just_published_a_guide_for_unity_developers/)
 * Thread: [Quiver: Godot 4 indie platform](https://quiver.dev/)
 * Reference: [Godot feeds on BlueSky](https://old.reddit.com/r/godot/comments/1gr57fx/for_godot_users_on_bluesky_new_twitter_heres_all/)
+* Reference: [Big list of Godot resources](https://old.reddit.com/r/godot/comments/1ixujq0/my_big_list_of_godot_resources_both_free_and_paid/)
+* Reference: [1000+ Godot learning resources](https://gdnotes.com/)
 
 **Feature demos & exercises**
 * Source: [godot-awesome-splash](https://github.com/duongvituan/godot-awesome-splash)
@@ -243,6 +245,7 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * Thread: [Research cost formula](https://forums.civfanatics.com/threads/research-cost-formula-v1-29f.29485/)
 * Thread: [How does war weariness work?](https://forums.civfanatics.com/threads/how-does-war-weariness-work.61628/)
 * Thread: [AI attitude](https://forums.civfanatics.com/threads/ai-attitude.44999/)
+* Thread: [AI GPT exchange rates](https://forums.civfanatics.com/threads/my-80k-game-journal.88786/page-3#post-16289333)
 * Thread: [Border dynamics](https://forums.civfanatics.com/threads/the-eight-laws-of-border-dynamics.106882/)
 
 **Analysis & lore**
