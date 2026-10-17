@@ -28,6 +28,7 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Article: [What's New in C# for Godot 4.0](https://godotengine.org/article/whats-new-in-csharp-for-godot-4-0/) **[!]**
 * Articles: [Multiplayer in Godot 4.0 Part 1](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-1/), [Part 2](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-2), [Part 3](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-3), [Part 4](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-4/), [Part 4.5](https://godotengine.org/article/multiplayer-in-godot-4-0-scene-replication/)
 * Tutorials: [GDQuest Godot Tutorials](https://www.gdquest.com/tutorial/godot/)
+* Tutorials: [Interactive Guides](https://qaqelol.itch.io/guides) (individual guides are free)
 * Course: [Learn GDScript From Zero](https://gdquest.github.io/learn-gdscript/)
 * Course: [Create a Complete Grid-Based Puzzle Game in Godot 4 with C#](https://www.udemy.com/course/create-a-complete-grid-based-puzzle-game-godot-4-c-sharp/) (paid)
 * Video: [Learn the GODOT Game Engine in 50 Minutes](https://www.youtube.com/watch?v=QftpPI5iYrY)
@@ -38,8 +39,9 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Video: [GodotCon talks](https://www.youtube.com/@GodotEngineOfficial/playlists)
 * Thread: [Godot guide for Unity developers](https://old.reddit.com/r/godot/comments/w0kavx/i_just_published_a_guide_for_unity_developers/)
 * Thread: [Quiver: Godot 4 indie platform](https://quiver.dev/)
+* Reference: [Godot feeds on BlueSky](https://old.reddit.com/r/godot/comments/1gr57fx/for_godot_users_on_bluesky_new_twitter_heres_all/)
 
-**Feature demos**
+**Feature demos & exercises**
 * Source: [godot-awesome-splash](https://github.com/duongvituan/godot-awesome-splash)
 * Video: [How to Make an Isometric Tilemap Godot Tutorial 3.2](https://www.youtube.com/watch?v=SteMRdOYrds&list=PLVOn2BJxcLW-3H_NXyiZfNpSOdP2ROeZN&index=21&t=268s)
 * Video: [Design and Code a Title Screen in Godot 3 (tutorial)](https://www.youtube.com/watch?v=sKuM5AzK-uA&list=PLVOn2BJxcLW-3H_NXyiZfNpSOdP2ROeZN&index=22&t=257s)
@@ -50,12 +52,15 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Source: [GDScript hex grid](https://github.com/romlok/godot-gdhexgrid)
 
 **Sample Projects**
+* Video: [Make a Game: Godot beginner tutorial](https://www.youtube.com/watch?v=LOhfqjmasi0) 
 * Videos: [Godot Mobile RPG](https://www.youtube.com/watch?v=f6RiWi32oO0&list=PL9FzW-m48fn1JgK_mavg7ym6nvchF9Yjb)
 * Videos: [Tower Defense in Godot](https://www.youtube.com/watch?v=wFdpCGbrVXI&list=PLZ-54sd-DMAJltIzTtZ6ZhC-9hkqYXyp6)
 * Videos: [Godot Action RPG Series](https://www.youtube.com/watch?v=mAbG8Oi-SvQ&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a)
 * Videos: [Learn the Godot Engine and Create a Platform Game](https://www.youtube.com/playlist?list=PLhqJJNjsQ7KEbSXHacP9eD37xyoPJz9gm)
 * Videos: [Make Your First 2D Game with Godot](https://www.youtube.com/playlist?list=PLhqJJNjsQ7KH_z21S_XeXD3Ht3WnSqW97)
 * Videos: [Dedicated Multiplayer Server](https://youtube.com/playlist?list=PLZ-54sd-DMAKU8Neo5KsVmq8KtoDkfi4s)
+* Videos: [Create a full dungeon crawler in Godot in 20h](https://www.youtube.com/playlist?list=PLT26e2jOwbdg)
+* Videos: [Godot 4 AutoBattler course](https://www.youtube.com/playlist?list=PL6SABXRSlpH9aOezTdhsq3vy8JE-QZBnX)
 * Source: [Godot Open RPG](https://github.com/gdquest-demos/godot-open-rpg)
 * Thread: [Zelda-inspired inventory system & UI](https://old.reddit.com/r/godot/comments/ue0kqd/now_opensource_dynamic_inventory_system_ui_for/)
 * Reference: [awesome-godot](https://github.com/Calinou/awesome-godot) (dated)
@@ -71,6 +76,7 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Source: [GodotSteam](https://github.com/GodotSteam/GodotSteam)
 * Source: [GodotGOG](https://github.com/pixelriot/GodotGoG)
 * Source: [FBugReporter](https://github.com/Flone-dnb/FBugReporter)
+* Source: [Yggdrasil toolkit for node trees](https://github.com/Oen44/yggdrasil)
 
 ## Programming skills
 
@@ -157,7 +163,7 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 ## Gamedev skills & resources
 **(not Godot specific)**
 
-**Game Design**
+**Game Design inspiration**
 * Videos: [GDC Vault free sessions](https://www.gdcvault.com/free)
 * Video: [Overcoming analysis paralysis through radical experiments](https://www.youtube.com/watch?v=4w6LohQ0-wk)
 * Article: [Strategy Game UI Dos and Don'ts](https://www.gamedeveloper.com/design/ui-strategy-game-design-dos-and-don-ts)
@@ -166,8 +172,9 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Docs: [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/)
 * Reference: [YouTube channels related to game design](https://old.reddit.com/r/gamedesign/comments/qtc177/youtube_channels_related_to_game_design/)
 * Ebook: [Top 5 game derailing mistakes to avoid](https://images.response.unity3d.com/Web/Unity/%7Bddb5d46a-9c8b-4b6e-84c6-afb0c14ec24f%7D_Unity-Top5Mistakes-Ebook-v3-Reduced.pdf) **\***
+* Thread: [Tactical regression instead of progression](https://old.reddit.com/r/4Xgaming/comments/1v7ljjn/no_more_turns_tactical_regression_instead_of/)
 
-**Feature demos**
+**Feature demos & exercises**
 * Articles: [Undiscovered Worlds terrain generation](https://undiscoveredworlds.blogspot.com/2019/01/what-is-undiscovered-worlds.html)
 * Videos: [Mostly Civilized: A Hex-Based 4x Game Engine for Unity](https://www.youtube.com/playlist?list=PLbghT7MmckI7JHf0pdEQ8fbPb-LoDXEno) **\***
 * Tutorials: [C# and Shader Tutorials](https://catlikecoding.com/unity/tutorials/) **\***
@@ -307,8 +314,11 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * [Master of Magic Java Rewrite](https://sourceforge.net/projects/momime/files/)
 * [VCMI Project (HOMMIII engine)](https://github.com/vcmi/vcmi)
 * [Open Realm of Stars](https://github.com/tuomount/Open-Realms-of-Stars)
+* [Open Star Ruler](https://github.com/OpenSRProject/OpenStarRuler)
 * [Star Ruler 2](https://github.com/BlindMindStudios/StarRuler2-Source)
 * [Stardrive](https://github.com/castroev/StardriveBlackBox-verRadicalElements-)
+* [OpenSE4](https://github.com/lowlevelmetal/OpenSE4)
+* [FrEee Space Empires IV remake](https://github.com/ekolis/FrEee)
 
 **Other games**
 * [Open Source Game Clones](http://osgameclones.com)
