@@ -27,7 +27,7 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Article: [Godot 4.0 feature summary](https://godotengine.org/article/godot-4-0-sets-sail/) **[!]**
 * Article: [What's New in C# for Godot 4.0](https://godotengine.org/article/whats-new-in-csharp-for-godot-4-0/) **[!]**
 * Articles: [Multiplayer in Godot 4.0 Part 1](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-1/), [Part 2](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-2), [Part 3](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-3), [Part 4](https://godotengine.org/article/multiplayer-changes-godot-4-0-report-4/), [Part 4.5](https://godotengine.org/article/multiplayer-in-godot-4-0-scene-replication/)
-* Tutorials: [GDQuest Godot Tutorials](https://www.gdquest.com/tutorial/godot/)
+* Tutorials: [GDQuest Godot Tutorials](https://www.gdquest.com/tutorial/godot/) **[!]**
 * Tutorials: [Interactive Guides](https://qaqelol.itch.io/guides) (individual guides are free)
 * Course: [Learn GDScript From Zero](https://gdquest.github.io/learn-gdscript/)
 * Course: [Create a Complete Grid-Based Puzzle Game in Godot 4 with C#](https://www.udemy.com/course/create-a-complete-grid-based-puzzle-game-godot-4-c-sharp/) (paid)
@@ -40,8 +40,8 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Thread: [Godot guide for Unity developers](https://old.reddit.com/r/godot/comments/w0kavx/i_just_published_a_guide_for_unity_developers/)
 * Thread: [Quiver: Godot 4 indie platform](https://quiver.dev/)
 * Reference: [Godot feeds on BlueSky](https://old.reddit.com/r/godot/comments/1gr57fx/for_godot_users_on_bluesky_new_twitter_heres_all/)
-* Reference: [Big list of Godot resources](https://old.reddit.com/r/godot/comments/1ixujq0/my_big_list_of_godot_resources_both_free_and_paid/)
-* Reference: [1000+ Godot learning resources](https://gdnotes.com/)
+* Reference: [Big list of Godot resources](https://old.reddit.com/r/godot/comments/1ixujq0/my_big_list_of_godot_resources_both_free_and_paid/) **[!]**
+* Reference: [1000+ Godot learning resources](https://gdnotes.com/) **[!]**
 
 **Feature demos & exercises**
 * Source: [godot-awesome-splash](https://github.com/duongvituan/godot-awesome-splash)
@@ -52,6 +52,7 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Thread: [Custom nodes/systems that I used to finish my game](https://old.reddit.com/r/godot/comments/1027zid/custom_nodessystems_that_i_used_to_finish_my_game/)
 * Source: [GDQuest Demos](https://github.com/gdquest-demos)
 * Source: [GDScript hex grid](https://github.com/romlok/godot-gdhexgrid)
+* Tutorials: [How to make an RTS game in Godot](https://gameidea.org/2024/12/13/how-to-make-an-rts-game-in-godot/)
 
 **Sample Projects**
 * Video: [Make a Game: Godot beginner tutorial](https://www.youtube.com/watch?v=LOhfqjmasi0) 
@@ -66,6 +67,7 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Source: [Godot Open RPG](https://github.com/gdquest-demos/godot-open-rpg)
 * Thread: [Zelda-inspired inventory system & UI](https://old.reddit.com/r/godot/comments/ue0kqd/now_opensource_dynamic_inventory_system_ui_for/)
 * Reference: [awesome-godot](https://github.com/Calinou/awesome-godot) (dated)
+* Reference: [24 open source games to learn from](https://github.com/100-Devs-1-Game/Our-Open-Source-Games)
 
 **Components**
 * Source: [Common scripts for Godot](https://github.com/Fractural/FracturalCommons)
@@ -79,6 +81,8 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Source: [GodotGOG](https://github.com/pixelriot/GodotGoG)
 * Source: [FBugReporter](https://github.com/Flone-dnb/FBugReporter)
 * Source: [Yggdrasil toolkit for node trees](https://github.com/Oen44/yggdrasil)
+* Source: [Energy saver addon](https://github.com/BoldBeetleGames/energy-saver-addon)
+* Source: [Godot state machine](https://antipixel-games.itch.io/antipixel-state-machine-godot)
 
 ## Programming skills
 
@@ -175,6 +179,14 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Reference: [YouTube channels related to game design](https://old.reddit.com/r/gamedesign/comments/qtc177/youtube_channels_related_to_game_design/)
 * Ebook: [Top 5 game derailing mistakes to avoid](https://images.response.unity3d.com/Web/Unity/%7Bddb5d46a-9c8b-4b6e-84c6-afb0c14ec24f%7D_Unity-Top5Mistakes-Ebook-v3-Reduced.pdf) **\***
 * Thread: [Tactical regression instead of progression](https://old.reddit.com/r/4Xgaming/comments/1v7ljjn/no_more_turns_tactical_regression_instead_of/)
+* Thread: [What are your favorite mechanics in 4X games?](https://www.reddit.com/r/4Xgaming/comments/wwqn8u/what_are_your_favorite_mechanics_in_4x_games_and/) [Reddit]
+* Thread: [How would you solve the problem of colonization cancer?](https://www.reddit.com/r/4Xgaming/comments/z3gkge/how_would_you_solve_the_problem_of_colonization/) [Reddit]
+* Thread: [What are some conceptual blindspots of the Civilization series of video games?](https://old.reddit.com/r/AskHistorians/comments/zx5j1m/what_are_some_conceptual_blindspots_of_the/) [Old Reddit]
+* Thread: [In games like Civilization... should technology need to be "maintained"?](https://old.reddit.com/r/AskHistorians/comments/sd0f30/in_pc_games_like_civilization_technology_is/) [Old Reddit]
+* Thread: [In your opinion what would the mythical Civ killer look like?](https://old.reddit.com/r/4Xgaming/comments/1aes01s/in_your_opinion_what_would_the_mythical_civ/) [Old Reddit]
+* Thread: [How would you modernize SMAC?](https://www.reddit.com/r/4Xgaming/comments/1g7i7q9/how_would_you_modernize_sid_meiers_alpha_centauri/)
+* Thread: [How would you design nomadic civilizations?](https://forums.civfanatics.com/threads/how-would-you-design-nomadic-civilizations.674131/)
+* Thread: [Games where you don't found cities](https://old.reddit.com/r/4Xgaming/comments/1wepi3b/games_where_you_dont_found_cities_but/)
 
 **Feature demos & exercises**
 * Articles: [Undiscovered Worlds terrain generation](https://undiscoveredworlds.blogspot.com/2019/01/what-is-undiscovered-worlds.html)
@@ -199,12 +211,14 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Reference: [Complete List of GameFromScratch.com tutorials](https://docs.google.com/spreadsheets/d/1qzLPtRP12_rZFFBYmew9xwbJeM0x3lXevEpSBLKiprg/pubhtml?gid=197820037&single=true)
 * Reference: [Guide To Free Game Development](https://gamefromscratch.com/guide-to-free-game-development-2016-edition/)
 * Source: [Big List of Naughty Strings](https://github.com/minimaxir/big-list-of-naughty-strings) (input validation reference)
+* Audio: [Signature Sounds](https://signaturesounds.org/) (all free/CC0, creator endorses entering dummy info to "purchase")
 
 **Libraries & tools**
 * Source: [odin-serializer](https://github.com/TeamSirenix/odin-serializer) **\***
 * Source: [LGTM JavaScript object validation](https://github.com/square/lgtm)
 * Tutorial: [Validating Data with JSON-Schema Part 1](https://code.tutsplus.com/tutorials/validating-data-with-json-schema-part-1--cms-25343) and [Part 2](http://code.tutsplus.com/tutorials/validating-data-with-json-schema-part-2--cms-25640)
 * Tool: [Scenario](https://app.scenario.com/) (AI asset generation)
+* Tool: [Sprite Builder](https://github.com/bukkbeek/sprite_builder)
 
 ## Game case studies & postmortems
 
@@ -217,8 +231,6 @@ This page is a catch-all index of resources that may be useful to OpenCiv3 devel
 * Ebook: [official modding guide for Humankind](https://medias.games2gether.com/universes/humankind/mods/HUMANKIND_Official_Modding_Guide.pdf) **\*** [Games2Gether]
 * Thread: [ARA Modding Guide](https://forums.civfanatics.com/threads/ara-modding-guide.692514/) **\***
 * Article: [Chopping Down the Tech Tree Part One](https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-one) and [Part Two](https://www.gamedeveloper.com/design/chopping-down-the-tech-tree-perspectives-of-technological-linearity-in-god-games-part-two) [Gamasutra]
-* Thread: [What are your favorite mechanics in 4X games?](https://www.reddit.com/r/4Xgaming/comments/wwqn8u/what_are_your_favorite_mechanics_in_4x_games_and/) [Reddit]
-* Thread: [How would you solve the problem of colonization cancer?](https://www.reddit.com/r/4Xgaming/comments/z3gkge/how_would_you_solve_the_problem_of_colonization/) [Reddit]
 
 ## Civilization Miscellanea
 
@@ -263,11 +275,6 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * Article: [Civilization's past and future as told by its lead designers](https://www.ign.com/articles/civilizations-past-and-future-as-told-by-its-lead-designers) [IGN]
 * Article: [Designing Civilization VI 's distinctive districts system](https://www.gamedeveloper.com/design/designing-i-civilization-vi-i-s-distinctive-districts-system) [Gamasutra]
 * Article: [City management, mayhem and Sid Meier's wisdom: Making Civilization VI](https://www.gamedeveloper.com/design/city-management-mayhem-and-sid-meier-s-wisdom-making-i-civilization-vi-i-) [Gamasutra]
-* Thread: [What are some conceptual blindspots of the Civilization series of video games?](https://old.reddit.com/r/AskHistorians/comments/zx5j1m/what_are_some_conceptual_blindspots_of_the/) [Old Reddit]
-* Thread: [In games like Civilization... should technology need to be "maintained"?](https://old.reddit.com/r/AskHistorians/comments/sd0f30/in_pc_games_like_civilization_technology_is/) [Old Reddit]
-* Thread: [In your opinion what would the mythical Civ killer look like?](https://old.reddit.com/r/4Xgaming/comments/1aes01s/in_your_opinion_what_would_the_mythical_civ/) [Old Reddit]
-* Thread: [How would you modernize SMAC?](https://www.reddit.com/r/4Xgaming/comments/1g7i7q9/how_would_you_modernize_sid_meiers_alpha_centauri/)
-* Thread: [How would you design nomadic civilizations?](https://forums.civfanatics.com/threads/how-would-you-design-nomadic-civilizations.674131/)
 
 ## Other Civ-related projects
 
@@ -278,7 +285,7 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * [Civ3 Show-And-Tell](https://github.com/JimOfLeisure/c3sat)
 * [Civ 3 Enhanced Map Replays](https://github.com/lucienmaloney/civ3mapreplay)
 
-**Other Civ**
+**Other remakes and Civ-likes**
 * [FreeCiv website](http://freeciv.org/) and [source](https://github.com/freeciv/freeciv)
 * [freeciv-android](https://github.com/zielmicha/freeciv-android)
 * [Power of Planets](https://gaborauth.itch.io/pop-e) and [client source](https://source.iotguru.cloud/svn/gacivs/)
@@ -296,6 +303,7 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 * [MaximumCiv](https://github.com/TheMaximum/MaximumCiv)
 * [civ-2d](https://github.com/seanjparker/civ-2d)
 * [PocketCiv](https://github.com/AlexMulkerrin/PocketCiv)
+* [Orbis - Tiny grand strategy](https://magistairs.itch.io/orbis)
 
 ## Other open-source projects
 
