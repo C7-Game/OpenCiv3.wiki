@@ -52,6 +52,12 @@ We are still working on PR and review guidelines. This project isn't anyone's da
 
 If this is your first contribution or you are not already listed in the [credits](https://github.com/C7-Game/OpenCiv3/blob/Development/C7/Text/credits.txt), you may add yourself to the "Developers" list in alphabetical order.
 
+Consistent formatting cuts down on PR noise. Make sure to run the dotnet linter on your submission before pushing: our whitespace linting rules get enforced at build time. You can turn the following into an alternative build configuration or a hook in your IDE: 
+
+```
+dotnet format ./C7/C7.sln whitespace
+```
+
 Once you have demonstrated consistently good work and an understanding of our vision for the game, you may be invited to [join the development team](#Team-Integration).
 
 # AI Policy
