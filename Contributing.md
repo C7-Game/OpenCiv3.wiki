@@ -4,6 +4,8 @@ Are you interested in becoming a contributor? OpenCiv3 is a public open source p
 
 OpenCiv3 is built on the open source Godot Engine available from [www.godotengine.org](http://www.godotengine.org/) and written in C# and Lua. Its source is maintained with git, and the official repository is currently hosted at https://github.com/C7-Game/OpenCiv3.git. Additional information about the project can be found at [www.openciv3.org](http://www.openciv3.org/).
 
+This repository (OpenCiv3) is the main source repository and entry point for the project. It has a git submodule [Assets](https://github.com/C7-Game/Assets) for media files used in [standalone mode](Game Assets), and third-party Godot addons are generally submoduled at their official repos. We also maintain the repo [pedia](https://github.com/C7-Game/pedia) for compiling in-game text, candidate assets, and other resources relevant to the project.
+
 # Communication
 
 Communication is key, and there are plenty of ways to do it. Questions, feedback, and suggestions are all welcome. This is a free time hobby project, so the number and speed of responses may vary.
@@ -66,7 +68,7 @@ For source code contributions **OpenCiv3 follows the [Godot Engine AI policy](ht
 
 This project is a labor of love. Enjoying the process of rebuilding a beloved game and having fun while doing it are important aspects of this project. We have a sense of how we want to approach things, what to include, and how to pace ourselves. We choose to build a big game one small piece at a time. Be mindful of how you engage with the project: don’t let an LLM loose on the codebase, don’t waste other people’s time with a wild Pull Request. Using AI to help with refactoring, debugging, tricky algorithms, or to generate code documentation or tests is fine, _as long as you understand what is going on and can explain your ideas clearly and concisely to others._ 
 
-Use of **generative AI for media assets** is discouraged, and should be limited to cases where usability demands resources which are not readily available or easily created. Before submitting genAI products, contributors should look for adequate [alternatives](https://github.com/C7-Game/pedia/wiki/Other-graphics) or consider bare essential placeholders. Any accepted files will be flagged and prioritized for replacement.
+Use of **generative AI for media [assets](Game-Assets)** is discouraged, and should be limited to cases where usability demands resources which are not readily available or easily created. Before submitting genAI products, contributors should look for adequate [alternatives](https://github.com/C7-Game/pedia/wiki/Other-graphics) or consider bare essential placeholders. Any accepted files will be flagged and prioritized for replacement.
 
 OpenCiv3 is primarily developed by and for the Civ3 modding community, as a modernized platform to showcase and extend existing mod content. Liberal use of genAI undercuts this purpose and bypasses opportunities to celebrate the work of community creators. Resources spent on genAI could be better put towards curating existing Civ3 mod assets.
 
