@@ -47,7 +47,7 @@ mv Hawk_silent.wav Hawk.wav
 
 The OpenCiv3 Mac build is a 64-bit universal executable that should run on both Apple Silicon and Intel Macs.
 
-The steps are:
+The overall steps are:
 
 1. Download the latest Mac build of the game as a `.zip` file (see [Releases](https://github.com/C7-Game/OpenCiv3/releases/))
 2. Click the `.zip` file: a folder with `OpenCiv3.app` will appear
@@ -55,28 +55,33 @@ The steps are:
 4. Set the `CIV3_HOME` environment variables
 5. Run the app by calling the binary from the app directory (to ensure relative paths to Assets work correctly)
 
-As an unsigned game, MacOS may complain bitterly, and you may have to tell it to keep the download instead of trashing it. If you try to open OpenCiv3.app without telling the OS that you trust, it may tell you that it's damaged and try to trash it. We do check that OpenCiv3 releases on the Releases page are NOT damaged.
+As an unsigned game, MacOS may complain bitterly, and you may have to tell MacOS to keep the download instead of trashing it. If you try to open the zip file or OpenCiv3.app itself without telling the OS that you trust the app, it may tell you that the download or the unzipped app is damaged and will try to trash it. We do check that OpenCiv3 releases on the Releases page are NOT damaged.
 
-To make the app runnable, there's a few spells that need casting from the Terminal. This first one removes all extended attributes, recursively - we do this to get rid of `com.apple.quarantine`, which flags the app to the OS as "damaged". The Apple-approved fix is to get the app signed by a registered developer and notarised by Apple, a process that this project not engaged with yet.
+To make the zip or app runnable, there's a few spells that need casting from the Terminal. This first one removes all extended attributes, recursively - we do this to get rid of `com.apple.quarantine`, which flags the app to the OS as "damaged". The Apple-approved fix is to get the app signed by a registered developer and notarised by Apple, a process that this project not engaged with yet.
 ```bash
+# Un-quarantine the zip
+cd /my/path/to/Downloads
+xattr -cr ./OpenCiv3_VERSION-Mac.zip # check version
+
+# Un-quarantine the unzipped app
 cd /my/path/to/OpenCiv3
 xattr -cr ./OpenCiv3.app
 ```
-You can avoid typing the path out by typing `xattr -cr` and then dragging the OpenCiv3.app icon into the Terminal window.
 
-Another thing to ensure is that the actual binary is executable:
+You can avoid typing the path out by typing `xattr -cr` and then dragging the zip file or the OpenCiv3.app icon into the Terminal window.
+
+Once the app is unzipped, ensure that the game binary is executable:
 ```bash
 chmod +x ./OpenCiv3.app/Contents/MacOS/OpenCiv3
 ```
 
-Latest macOS versions want alls apps signed/notarized by Apple. The OpenCiv3 project isn't signed up with Apple's developer program, and so we can't release signed/notarized apps. As such, we require that users sign the app themselves:
+Latest macOS versions want all apps signed/notarized by Apple. The OpenCiv3 project isn't signed up with Apple's developer program, and so we can't release signed/notarized apps. As such, we require that users sign the app themselves:
 ```bash
 # Sign the binary itself first
 codesign --force --deep --sign - OpenCiv3.app/Contents/MacOS/OpenCiv3 
 # Then sign the whole bundle
 codesign --force --deep --sign - OpenCiv3.app
 ```
-
 
 Set the CIV3_HOME environment variable to point to the root of the original game install. You can use a symbolic link to make your life a bit easier:
 ```bash
