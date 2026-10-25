@@ -45,6 +45,8 @@ Instead, we have a [Krita](https://krita.org/en/) template file.  Krita is an im
 
 ## Updating Text (only)
 
+As of Dutch, the title text is part of the scene layout. These steps are not needed unless text is re-added to the background image.
+
 If you only need to update the text, e.g. changing Preview 2 to Preview 3, you can simply open the Krita template, double-click on where it says Preview 2, and change the text.   Then go to File -> Export to create the JPG; choose JPG from the long list of exportable formats.  The default 80% quality has been a decent compromise between file size and quality.
 
 Saving and re-uploading the Krita template is not necessary in this case as it won't save anyone any time in the future, but make sure to commit the new JPG.
