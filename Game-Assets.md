@@ -18,7 +18,7 @@ As we develop our own permanent assets (as opposed to barebones placeholders) pa
 
 # OpenCiv3 Assets
 
-OpenCiv3 assets are managed in the [Assets](https://github.com/C7-Game/Assets) repository. See #563 for some discussion of our asset policies.
+OpenCiv3 assets are managed in the [Assets](https://github.com/C7-Game/Assets) repository. See its [contributing page](https://github.com/C7-Game/Assets/blob/main/CONTRIBUTING.md) and [wiki](https://github.com/C7-Game/Assets/wiki/Asset-Guidelines) for more information.
 
 ## Working with Assets submodule
 
