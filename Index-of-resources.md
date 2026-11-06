@@ -279,6 +279,7 @@ See also: [Civ3 Feature Documentation](https://github.com/C7-Game/Prototype/wiki
 ## Other Civ-related projects
 
 **Civ3 prior work**
+* [The thread that got things rolling](https://forums.civfanatics.com/threads/the-years-go-by-is-any-idea-for-a-community-civ3-clone-utterly-dead.625696/)
 * [IndieCiv subforum](https://forums.civfanatics.com/forums/independent-civ-development.441/) and [source](https://github.com/jimmyh77/IndieCiv)
 * [C3X](https://github.com/maxpetul/C3X)
 * [C3CPatchFramework](https://github.com/Antal1987/C3CPatchFramework)
