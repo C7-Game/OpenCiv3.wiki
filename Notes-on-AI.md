@@ -1,4 +1,4 @@
-_An overview of the OpenCiv3 approach to AI, some general notes on AI, and related miscellany._
+_An overview of the OpenCiv3 approach to AI, some general notes on AI, and related miscellany. This is about the in-game AI implementation. For policies on using AI for development, see [[Contributing]]._
 
 # Overview
 
