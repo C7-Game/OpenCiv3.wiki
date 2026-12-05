@@ -14,6 +14,12 @@ No, it's a whole new game! It is inspired by Civ III, the prior attempts to impr
 Not exactly, but it will very closely resemble Civ III gameplay in its default state. We hope to borrow the best of features from classic and modern 4X in a more flexible game. There may even be game modes resembling other titles as well. OpenCiv3 is something between a game and an engine, built with mods in mind.
 
 ### Then what exactly are you building? How much will it differ from Civ III?
+You could think of game remakes on a spectrum of divergence:
+
+Port/Decompilation -> Clone -> Remaster -> Remake -> Spiritual Successor -> Inspired By
+
+OpenCiv3 is somewhere between "Remaster" and "Remake": on the surface to a player, it will be very similar but look different (hopefully better) but under the hood will work quite differently. It's a whole new program written to mimic the original where it counts.
+
 Our baseline objective is to recreate the Civ III playing experience with a completely free standalone game using assets from the community. Obviously we cannot (nor want to) duplicate the exact AI behavior, nor will we be able to mimic world generation to the point of being able to reuse seeds. Otherwise, the game "out of the box" should play mechanically as similarly to Civ III as we can make it, while exposing more options, information, and "quality of life" improvements. It will look and sound different, but very recognizable.
 
 We will continue to allow you to directly import content from a local Civ III installation: the original game assets for a more authentic experience, or any saves and mods that you want to bring over. Imported content may be converted to our own formats to make it easier to reuse or improve further. We seek to be fully compatible with any content created for Civ III, and again for it to play as faithfully as possible aside from AI behavior.
