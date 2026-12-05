@@ -2,7 +2,9 @@ This is a place to collect and edit the bits of text that get reused in multiple
 
 # Elevator pitch
 
-**OpenCiv3** (formerly known by the codename "C7") is an open-source, cross-platform, mod-oriented, modernized reimagining of _Civilization III Conquests_ by the fan community. Built with the Godot Engine and C#, it has capabilities inspired by the best of the 4X genre and lessons learned from modding Civ3. Our vision is to make Civ3 as it could have been, rebuilt for today's modders and players: removing arbitary limits, fixing broken features, expanding mod capabilities, and supporting modern graphics and platforms. A game that can go beyond Civ3 but retain all of its gameplay and content.
+One-liner: **OpenCiv3** is an open-source, cross-platform, mod-oriented, modernized reimagining of _Civilization III Conquests_ built by the fan community with the Godot Engine and C#.
+
+**OpenCiv3** (formerly known by the codename "C7") is an open-source, cross-platform, mod-oriented, modernized reimagining of _Civilization III Conquests_ by the fan community. Built with the Godot Engine and C#, it has capabilities inspired by the best of the 4X genre and lessons learned from modding Civ III. Our vision is to make Civ III as it could have been, rebuilt for today's modders and players: removing arbitrary limits, fixing broken features, expanding mod capabilities, and supporting modern graphics and platforms. A game that can go beyond Civ III but retain all of its gameplay and content.
 
 _Appears in: website, main Readme, title screen (sans last sentence), CFC welcome thread_
 
